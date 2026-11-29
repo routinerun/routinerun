@@ -42,7 +42,7 @@ There is no account and no API key for the whole service: an address reaches the
 | `GET /routines`, `?match=` part of a name | Each routine's id, name, step count, whether it stays open as a list (`staysOpen`), whether several runs of it can go at once (`severalAtOnce`), and the values a run of it needs (`startsWith`) |
 | `GET /routines/{routine}` | Its `description`, its steps with theirs, its version and its written form |
 | `GET /runs` | The runs going, and the step each is on |
-| `GET /runs/{run}` | One run's steps, each done, in hand or ahead — never its notes or values |
+| `GET /runs/{run}` | One run's steps, each done, in hand or ahead — never its notes or values, except to an agent's key, which reads its routine's runs whole |
 | `GET /history`, `?days=` up to 92 and `?routine=` | Runs finished, stopped and going per routine, and the steps most often skipped or put off |
 
 A read is answered by the phone, so it needs the phone reachable; one that does not answer in about 20 seconds is `504 phone_did_not_answer`.
@@ -231,8 +231,12 @@ curl https://api.routinerun.com/v1/in/<connection id>/events \
   -d "Backup failed on nas01"
 ```
 
+## An agent's key
+
+A connection made on the phone as **An agent for one routine** has a key, `rr_…`, that works in two places: as the Bearer on the MCP server at `https://api.routinerun.com/mcp`, where it is listed `get_routine`, `list_runs`, `get_run`, `next_step`, `add_note`, `set_value` and `command_status`, and at its own script address, where it may `GET /routines`, `/routines/{routine}`, `/runs`, `/runs/{run}` and `/commands/{id}`, and `POST /runs/{run}/next`, `/runs/{run}/notes` and `PUT /runs/{run}/values/{key}`. Anything else is `403 not_for_an_agent`. It reaches the runs of that one routine, their notes and values included, and the phone refuses it anything else. It does not expire; removing the connection on the phone ends it.
+
 ## What the relay keeps
 
-The connection's address and name, when it was last used, a token for reaching the phone, and a fingerprint of the secret. Not the body of anything you send: it is passed to the phone and not kept, and Apple holds it until the phone is reachable, a day at most. A command too long for one push waits on the relay sealed under a key that goes only to the phone, until the phone takes it or the command expires: an hour for a run, a day for anything else. The phone's answer, one word, is kept for about an hour. For a routine published with `publish_routine`, the code, the connection that published it, the command that asked, and when; the routine is in iCloud's public database, not on the relay. The [privacy page](https://routinerun.com/privacy) says the rest.
+The connection's address and name, for an agent's key or a helper the routine it is for as an identifier, when it was last used, a token for reaching the phone, and a fingerprint of the secret. Not the body of anything you send: it is passed to the phone and not kept, and Apple holds it until the phone is reachable, a day at most. A command too long for one push waits on the relay sealed under a key that goes only to the phone, until the phone takes it or the command expires: an hour for a run, a day for anything else. The phone's answer, one word, is kept for about an hour. For a routine published with `publish_routine`, the code, the connection that published it, the command that asked, and when; the routine is in iCloud's public database, not on the relay. The [privacy page](https://routinerun.com/privacy) says the rest.
 
 The whole of it in OpenAPI: [openapi.json](https://routinerun.com/developers/openapi.json).

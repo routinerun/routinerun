@@ -4,7 +4,9 @@ A connection is an address another system can send to — a pager, a queue, a sc
 
 ## Making one
 
-In the app: **More › Events from elsewhere › Connections**, then **Add a connection…**, and **Any system** for a script or an automation, or **PagerDuty** for pages.
+In the app: **More › Events from elsewhere › Connections**, then **Add a connection…**, and **Any system** for a script or an automation, **An agent for one routine** for a workflow or a cloud agent that works on one routine's runs, or **PagerDuty** for pages.
+
+An agent's key reaches only the runs of the routine you picked: it reads them, their notes and values included, writes notes and values on them and moves them on, and this phone refuses anything else it sends. It works two ways: as the key of an MCP server at `https://api.routinerun.com/mcp`, given as `Authorization: Bearer` and the secret, for an agent that speaks MCP; and at the address for a script, for one that sends requests. It does not expire; remove the connection to stop it.
 
 The page that opens has the two things the other system needs:
 
