@@ -1308,6 +1308,14 @@ export default {
           "description" : "How or why, in Markdown.",
           "type" : "string"
         },
+        "agent" : {
+          "properties" : {
+            "waitsMinutes" : {
+              "type" : "number"
+            }
+          },
+          "type" : "object"
+        },
         "alarm" : {
           "type" : "boolean"
         },

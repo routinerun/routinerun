@@ -14,18 +14,24 @@ On the review step the card carries three answers instead of **Next**:
 | **Request changes…** | You write what to change. The agent gets your words with what it made, and the run waits on the review for the new version. |
 | **Reject** | The run ends here. It goes to the archive with everything it holds, and **Reopen** brings it back. |
 
-**Approve** and **Reject** are on the Lock Screen, in the Dynamic Island and on the watch too. **Request changes** needs words, so it is on the run's page, which the card opens. The Shortcuts app has **Answer a Review**, which takes the words as well.
+All three are on the Lock Screen and in the Dynamic Island too: **Approve** in place of **Next**, **Changes…** and **Reject** at the foot. **Changes…** puts up the run's notification with a field: pull it down, write what to change and press **Send**. The notification carries **Approve** and **Reject** as well. On the watch, **Changes…** asks for the same notification, and you can dictate the answer there. The Shortcuts app has **Answer a Review**, which takes the words as well.
+
+## A step the agent does
+
+A step can be the agent's rather than yours: open it and turn on **Settings → Done by an agent**. When the run gets there it waits for the agent: no **Next** anywhere, **With the agent** on the card, and a clock counting up from when the agent took it. The agent moves it on when it is done. The second step of **AI prepares, I decide** is one.
+
+An agent can also say it is working on any other step, by writing the value **@working** with a few words, such as "Writing the draft". The run waits for it the same way, with those words on the card.
 
 ## While the agent works
 
-After **Approve** or **Request changes** the run says **With the agent** and offers nothing to press. When the agent has done its part, the run moves on or comes back to the review by itself.
+After **Approve** or **Request changes** the run says **With the agent**, counts up how long the agent has had it, and offers nothing to press but **Do it myself**. When the agent has done its part, the run moves on or comes back to the review by itself.
 
 If the agent says what went wrong, or stays quiet longer than it was given, the run shows up in **In hand** under **The agent**:
 
 - **Retry** hands your answer to the agent once more. Nothing is ever retried by itself, because an agent started twice does the work twice.
 - **Do it myself**, a swipe on the row, takes the work back. After **Approve** the run moves on. After **Request changes** it stays on the review, for you to answer your own edit.
 
-How long the agent has is under the switch: **The agent has**, half an hour unless you change it.
+How long the agent has is under the switch: **The agent has**, half an hour unless you change it. **Retry** is offered only once the agent is stuck; while it works, a second start would do the work twice.
 
 ## How the agent hears your answer
 

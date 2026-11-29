@@ -1,5 +1,5 @@
 {
-  "about" : "An agent does the making and you do the deciding, from the Lock Screen if you like. It needs an assistant connected to Routine Run, such as Claude with the Routine Run connector: it reads this run, writes what it made as a note, and moves the run on. On the review you answer Approve, Request changes with a few words, or Reject, and the run waits for the agent between your answers. If it goes quiet for half an hour or says what went wrong, In hand asks you to Retry or do it yourself.",
+  "about" : "An agent does the making and you do the deciding, from the Lock Screen if you like. It needs an assistant connected to Routine Run, such as Claude with the Routine Run connector: it reads this run, writes what it made as a note, and moves the run on. While it works the run waits for it, with no Next. On the review you answer Approve, Request changes with a few words, or Reject, and the run waits for the agent between your answers. If it goes quiet for half an hour or says what went wrong, In hand asks you to Retry or do it yourself.",
   "colour" : "indigo",
   "name" : "AI prepares, I decide",
   "routineRun" : 1,
@@ -14,7 +14,10 @@
       }
     },
     {
-      "about" : "Nothing for you to do here. The agent writes what it made as a note on this run and moves it on to your review.",
+      "about" : "Nothing for you to do here, and no Next: the run waits for the agent, counting up. It writes what it made as a note on this run and moves it on to your review.",
+      "agent" : {
+
+      },
       "symbol" : "sparkles",
       "title" : "The agent makes a first version"
     },

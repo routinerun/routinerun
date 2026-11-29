@@ -88,10 +88,11 @@ function stepWritten(step) {
   if (byDate !== undefined || byValue !== undefined) deadline.from = byDate ?? byValue;
   if (Object.keys(deadline).length) out.deadline = deadline;
   // A review step's wait is said as a length, as every other length in form 2 is.
-  if (isObject(out.review)) {
-    const review = {};
-    if ("waitsMinutes" in out.review) review.waits = { minutes: out.review.waitsMinutes };
-    out.review = review;
+  for (const key of ["review", "agent"]) {
+    if (!isObject(out[key])) continue;
+    const said = {};
+    if ("waitsMinutes" in out[key]) said.waits = { minutes: out[key].waitsMinutes };
+    out[key] = said;
   }
   if (Array.isArray(out.triggers)) out.triggers = out.triggers.map(triggerWritten);
   return out;

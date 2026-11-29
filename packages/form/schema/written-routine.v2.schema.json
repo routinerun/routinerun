@@ -1659,6 +1659,33 @@
     },
     "step" : {
       "properties" : {
+        "agent" : {
+          "description" : "A step the agent does rather than the person: arriving at it, the run is held for the agent with no Next, the step's buttons that Next presses are pressed, and only the agent's own move takes it on.",
+          "properties" : {
+            "waits" : {
+              "allOf" : [
+                {
+                  "additionalProperties" : false,
+                  "minProperties" : 1,
+                  "properties" : {
+                    "days" : {
+                      "type" : "number"
+                    },
+                    "hours" : {
+                      "type" : "number"
+                    },
+                    "minutes" : {
+                      "type" : "number"
+                    }
+                  },
+                  "type" : "object"
+                }
+              ],
+              "description" : "How long the agent has before the run comes back to In hand. Left out, half an hour."
+            }
+          },
+          "type" : "object"
+        },
         "buttons" : {
           "description" : "What waits for a tap.",
           "items" : {
