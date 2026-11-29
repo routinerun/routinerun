@@ -1376,6 +1376,9 @@ export default {
         },
         "agent" : {
           "properties" : {
+            "prompt" : {
+              "type" : "string"
+            },
             "waitsMinutes" : {
               "type" : "number"
             }

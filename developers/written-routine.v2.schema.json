@@ -1728,6 +1728,10 @@
         "agent" : {
           "description" : "A step the agent does rather than the person: arriving at it, the run is held for the agent with no Next, the step's buttons that Next presses are pressed, and only the agent's own move takes it on.",
           "properties" : {
+            "prompt" : {
+              "description" : "What the phone's own model is to do here, where it is the agent; the run's values are handed to it. Left out, the agent is an assistant or a service somewhere else.",
+              "type" : "string"
+            },
             "waits" : {
               "allOf" : [
                 {

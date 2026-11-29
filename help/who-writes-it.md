@@ -48,7 +48,8 @@ Write it for that one question, or continue with your own assistant. Change it f
 - **Continue with an assistant:** to whichever app you send it to.
 
 What is sent is your sentence and, when you asked about one, that routine, step or run:
-its names, descriptions, lengths and notes. Nothing is sent until you press a button.
+its names, descriptions, lengths and notes. Nothing is sent until you press a button,
+except a step you set to be done by the phone's model, which asks when the run gets there.
 
 ## Apple's cloud has a daily limit
 

@@ -1374,6 +1374,9 @@
         },
         "agent" : {
           "properties" : {
+            "prompt" : {
+              "type" : "string"
+            },
             "waitsMinutes" : {
               "type" : "number"
             }
