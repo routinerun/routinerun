@@ -54,7 +54,7 @@ The routine's **Settings** has **Allow several at once**.
 
 ## A run with no routine
 
-The plus on Routines makes a routine: **New routine**, a name, **+ Step** for each step, then **Create**, which keeps it and opens it. **Run something new…**, under **New** in the corner on an iPad, starts a run from just a name instead, with nothing kept yet. Add steps as you go. At the end the band asks one question: whether it was worth keeping. **Keep it as a routine…** turns the run into a routine.
+The plus on Routines makes a routine: **New routine**, a name, **+ Step** for each step, then **Create**, which keeps it and opens it. **Run it once**, on the same page, starts a run from the name instead, with nothing kept yet; on an iPad it is also **Run something new…**, under **New** in the corner. Add steps as you go. At the end the band asks one question: whether it was worth keeping. **Keep it as a routine…** turns the run into a routine.
 
 ## What In hand offers to start
 
