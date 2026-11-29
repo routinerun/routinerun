@@ -14,7 +14,7 @@ Delete is offered only for an archived routine. On its page, open the ellipsis a
 
 It asks only if runs of it are still going. A bar at the foot of the screen says it was deleted, with **Undo**. Everything the routine already ran stays in History.
 
-A run is deleted the same way, once it has ended. In Runs, choose **Ended** the same way, then swipe the run or hold it and choose **Delete**. An ended run's page has **Delete** too. A run still going has to be stopped first.
+A run is deleted the same way, once it has ended. On Routines, tick **Ended** under **Show** in the **⋯** menu, then swipe the run under its routine or hold it and choose **Delete**. An ended run's page has **Delete** too. A run still going has to be stopped first.
 
 ## Recently Deleted
 

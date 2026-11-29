@@ -14,7 +14,7 @@ Whatever a run collects of its own, such as a note, a value or a renamed step, g
 
 ![Waiting on you: each step changed for this run, with Keep and Only here under it.](run-review)
 
-Finished runs can be answered too. Open the run from **Runs**.
+Finished runs can be answered too. **In hand** lists every finished run that still holds something, until it is answered; on Routines, tick **Ended** under **Show** in the **⋯** menu to see the rest.
 
 !video[A step that took longer, kept for next time.](keep-only)
 

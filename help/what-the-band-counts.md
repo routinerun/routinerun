@@ -30,8 +30,9 @@ A run started from **Something new…** counts exactly one thing: whether the ro
 ## Where you see it
 
 - As the band under the title bar, on the run's page, its steps' pages and its list of steps.
-- In **Runs**, as a number on the corner of the run's mark.
-- In the filter at the top left of **Runs**, as **Waiting on you**.
+- On Routines, as an orange line under the run: **3 waiting on you**.
+- Once the run has finished, in **In hand**, and in the count on its mark in the middle of the tab bar, until it is answered.
+- In the filter at the top left of Routines, as **Waiting on you**.
 
 ## Bringing it to nought
 

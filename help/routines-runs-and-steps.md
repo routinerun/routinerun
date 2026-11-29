@@ -54,7 +54,7 @@ The routine's **Settings** has **Allow several at once**.
 
 ## A run with no routine
 
-The plus on **In hand** or on **All Runs**, then **Run something new…**, starts a run from just a name. Add steps as you go. At the end the band asks one question: whether it was worth keeping. **Keep it as a routine…** turns the run into a routine.
+**Write it yourself…**, under the plus on Routines, starts a run from just a name: give it one and press **Start it now**. Add steps as you go. At the end the band asks one question: whether it was worth keeping. **Keep it as a routine…** turns the run into a routine.
 
 ## What In hand offers to start
 
