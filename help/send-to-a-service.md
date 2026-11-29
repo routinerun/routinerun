@@ -1,8 +1,9 @@
 # Send to a service
 
 When a step is reached, it can post to Discord, message you on Telegram, push through
-Pushover or Google Chat, ping a Healthchecks.io check or start a Zap — without you
-reading anybody's documentation.
+Pushover or Google Chat, ping a Healthchecks.io check, start a Zap or wake a Claude Code
+routine — without you reading anybody's documentation. The last is for an agent: see
+[An agent prepares, you decide](https://routinerun.com/help/an-agent-prepares).
 
 ## Setting one up
 

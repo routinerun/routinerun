@@ -1,0 +1,29 @@
+{
+  "id": "claudecode",
+  "service": "Claude Code",
+  "says": "Wake a Claude Code routine",
+  "summary": "Starts one of your Claude Code routines through its API trigger, with the run, the step and your answer.",
+  "docs": "https://platform.claude.com/docs/en/api/claude-code/routines-fire",
+  "fields": [
+    {"key": "text", "example": "run: {runID}; step: {stepNumber} {step}; decision: {param:@verdict}; note: {param:@note}"}
+  ],
+  "secrets": [
+    {"name": "claudecode", "is": "The routine's trigger id, which starts with trig_", "where": "On claude.ai/code: open the routine, add an API trigger, and copy the part of its URL between /routines/ and /fire."},
+    {"name": "claudecode-token", "is": "The trigger's token, which starts with sk-ant-oat01-", "where": "In the same window, when the API trigger is made. It is shown once, and it can start this one routine and nothing else."}
+  ],
+  "request": {
+    "method": "POST",
+    "url": "https://api.anthropic.com/v1/claude_code/routines/{secret:claudecode}/fire",
+    "headers": {"Authorization": "Bearer {secret:claudecode-token}", "anthropic-version": "2026-10-21", "Content-Type": "application/json"},
+    "body": {"text": "{field:text}"}
+  },
+  "sends": "The run's id, the step, your answer and your note, to the Claude Code routine you named.",
+  "hosts": ["api.anthropic.com"],
+  "samples": [
+    {
+      "fields": {"text": "run: 1\ndecision: approve"},
+      "url": "https://api.anthropic.com/v1/claude_code/routines/{secret:claudecode}/fire",
+      "body": "{\"text\":\"run: 1\\ndecision: approve\"}"
+    }
+  ]
+}

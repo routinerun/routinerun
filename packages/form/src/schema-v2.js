@@ -780,6 +780,62 @@ export default {
           "type" : "object"
         },
         {
+          "description" : "starts one of your Claude Code routines through its API trigger, with the run, the step and your answer",
+          "properties" : {
+            "claudecode" : {
+              "additionalProperties" : false,
+              "properties" : {
+                "secret" : {
+                  "type" : "string"
+                },
+                "text" : {
+                  "type" : [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                }
+              },
+              "required" : [
+                "text"
+              ],
+              "type" : "object"
+            }
+          },
+          "required" : [
+            "claudecode"
+          ],
+          "type" : "object"
+        },
+        {
+          "description" : "starts one of your Claude Code routines through its API trigger, with the run, the step and your answer",
+          "properties" : {
+            "preset:claudecode" : {
+              "additionalProperties" : false,
+              "properties" : {
+                "secret" : {
+                  "type" : "string"
+                },
+                "text" : {
+                  "type" : [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                }
+              },
+              "required" : [
+                "text"
+              ],
+              "type" : "object"
+            }
+          },
+          "required" : [
+            "preset:claudecode"
+          ],
+          "type" : "object"
+        },
+        {
           "description" : "posts a message to a Discord channel through the channel's webhook",
           "properties" : {
             "discord" : {
@@ -1252,6 +1308,16 @@ export default {
               {
                 "required" : [
                   "ifttt"
+                ]
+              },
+              {
+                "required" : [
+                  "claudecode"
+                ]
+              },
+              {
+                "required" : [
+                  "preset:claudecode"
                 ]
               },
               {
