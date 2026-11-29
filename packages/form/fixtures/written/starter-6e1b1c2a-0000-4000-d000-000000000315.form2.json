@@ -1,0 +1,100 @@
+{
+  "colour" : "teal",
+  "description" : "For a leak or a sensor going off: the first hour and the two days after. Add a date called Leak found to the run's values and the drying step comes 48 hours later. Put your plumber and your insurer's claims number on the run's values. Make it do more: a Home scene that closes a smart valve, on step 1, and a photo of the main valve in a note.",
+  "name" : "A leak",
+  "notes" : [
+    "Not legal or insurance advice: your policy and your insurer decide."
+  ],
+  "routineRun" : 2,
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "description" : "The main valve, or the one at the appliance. Add a date called Leak found to this run's values, with the time it started.",
+      "title" : "Shut off the water"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Autility%7D",
+          "title" : "Call the utility"
+        }
+      ],
+      "description" : "If water is near power, keep out of it and call the utility. Do not go in to find out.",
+      "title" : "Water near outlets or the panel: stay out",
+      "values" : {
+        "utility" : ""
+      }
+    },
+    {
+      "description" : "Then photos of the ceiling, the floor and what got wet. Add them to a note on this step.",
+      "title" : "Video every wet wall before moving anything"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Aplumber%7D",
+          "title" : "Call the plumber"
+        },
+        {
+          "open" : "tel:%7Bparam%3Aclaims%20line%7D",
+          "title" : "Call the claims line"
+        }
+      ],
+      "description" : "And the neighbour or the condo association below, if there is one.",
+      "title" : "Call the plumber and the insurer",
+      "values" : {
+        "claims line" : "",
+        "plumber" : ""
+      }
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : 2,
+          "value" : "Leak found"
+        }
+      },
+      "description" : "EPA: in most cases mold will not grow if wet things are dried within 24 to 48 hours.",
+      "notes" : [
+        "[EPA: mold and moisture](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)"
+      ],
+      "title" : "Water out, fans and dehumidifier on",
+      "triggers" : [
+        {
+          "question" : "Is anything still wet?",
+          "when" : {
+            "every" : {
+              "hours" : 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "buttons" : [
+        {
+          "copy" : "I need approval for emergency work after a water leak. Please confirm in writing what is covered.",
+          "title" : "Copy the email"
+        }
+      ],
+      "description" : "Many policies cap emergency repairs without the insurer's approval. Write your policy's figure, and ask by email before going over it.",
+      "title" : "Ask in writing before spending more",
+      "values" : {
+        "cap" : ""
+      }
+    },
+    {
+      "description" : "Write them here. Photograph each receipt into a note.",
+      "title" : "Claim number, adjuster and every receipt",
+      "values" : {
+        "adjuster" : "",
+        "claim number" : ""
+      }
+    },
+    {
+      "description" : "The plumber, the valve, where a second sensor should go.",
+      "title" : "Keep what worked"
+    }
+  ],
+  "symbol" : "drop.triangle"
+}

@@ -1,0 +1,115 @@
+{
+  "about" : "Logistics only. Add a date called Procedure to the run's values, with your arrival time: the steps come before it, and a moved appointment moves them all. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
+  "colour" : "teal",
+  "name" : "Colonoscopy, the week before",
+  "routineRun" : 1,
+  "steps" : [
+    {
+      "about" : "First add a date called Procedure to this run's values, with your arrival time. Then book someone your practice accepts, usually an adult. It asks every evening until it is confirmed.",
+      "buttons" : [
+        {
+          "open" : "sms:%7Bparam%3Adriver%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
+          "title" : "Text the driver"
+        }
+      ],
+      "byValue" : {
+        "days" : -14,
+        "value" : "Procedure"
+      },
+      "title" : "Ride home booked",
+      "values" : {
+        "driver" : ""
+      }
+    },
+    {
+      "about" : "Iron, blood thinners, diabetes medicines, GLP-1 medicines. Write each answer. Do not stop anything on your own.",
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Apractice%7D",
+          "title" : "Call the practice"
+        }
+      ],
+      "byValue" : {
+        "days" : -7,
+        "value" : "Procedure"
+      },
+      "title" : "Medicines to pause: call and ask",
+      "values" : {
+        "answers" : "",
+        "practice" : ""
+      }
+    },
+    {
+      "about" : "The sheet says when the low-fibre food starts, often 3 to 5 days before.",
+      "byValue" : {
+        "days" : -5,
+        "value" : "Procedure"
+      },
+      "title" : "Pick up the prep kit"
+    },
+    {
+      "about" : "From the time on your sheet.",
+      "byValue" : {
+        "days" : -1,
+        "value" : "Procedure"
+      },
+      "title" : "The day before: clear liquids"
+    },
+    {
+      "about" : "At the time on your sheet. Change the hours to match.",
+      "byValue" : {
+        "days" : -0.4583333333333333,
+        "value" : "Procedure"
+      },
+      "tellMe" : "alarm",
+      "title" : "First half of the prep"
+    },
+    {
+      "about" : "Counted back from your arrival time, so a moved slot moves the alarm. Set the hours your sheet says.",
+      "byValue" : {
+        "days" : -0.20833333333333334,
+        "value" : "Procedure"
+      },
+      "tellMe" : "alarm",
+      "title" : "Second half of the prep"
+    },
+    {
+      "about" : "At the cut-off your sheet gives.",
+      "byValue" : {
+        "days" : -0.125,
+        "value" : "Procedure"
+      },
+      "title" : "Nothing more by mouth"
+    },
+    {
+      "about" : "The medicine answers are on the run, for the desk.",
+      "buttons" : [
+        {
+          "open" : "sms:%7Bparam%3Adriver%7D&body=Leaving%20now.",
+          "title" : "Text the driver"
+        },
+        {
+          "copy" : "{param:answers}",
+          "title" : "Copy the medicine answers"
+        }
+      ],
+      "byValue" : {
+        "days" : -0.041666666666666664,
+        "value" : "Procedure"
+      },
+      "title" : "Leaving: text the driver, bring your answers"
+    },
+    {
+      "about" : "What the doctor said and when to come back.",
+      "byValue" : {
+        "days" : 7,
+        "value" : "Procedure"
+      },
+      "title" : "Results, and the next one",
+      "values" : {
+        "results" : ""
+      }
+    }
+  ],
+  "symbol" : "calendar.badge.clock"
+}

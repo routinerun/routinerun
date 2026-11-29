@@ -94,6 +94,8 @@ A trigger comes once for each date. If it has already come and you then move the
 
 A run counted from the date moves with it: its steps' times, a step put off and the moment it comes back. A time that had already passed and that the move puts ahead again is owed again, alarm and all.
 
+Some steps only count so close to their date: a vet's certificate issued in the ten days before a flight, a test taken in the three days before an appointment. On the step, **Settings → By a time → Counts only within** says how close. If the step is done earlier than that, or the date moves and leaves a step already done outside it, **In hand** asks under **A date moved**, and so do the run's page and the step's page: **Do it again** brings the step back into the run, and a swipe to **Still good** says it counts. It is asked again only if the date moves again.
+
 If the run was started from the date — planned from it, or started by a trigger counted from it — and the date then slips later, the run began before it would begin now. In hand asks under **A date moved**: **Until then** puts the run down until its new start, with everything it has gathered, and it comes back on its own. Swipe for **Keep going** to leave it as it is. Nothing restarts. If the slip is small enough that the new start has already passed too, nothing is asked.
 
 ## Linking a date to your calendar

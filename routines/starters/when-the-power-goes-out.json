@@ -1,0 +1,151 @@
+{
+  "catalogue" : {
+    "dependsOn" : [
+
+    ],
+    "firstShelf" : false,
+    "group" : "home",
+    "licence" : "CC-BY-4.0",
+    "number" : 14,
+    "order" : 14,
+    "release" : 10,
+    "shortcuts" : [
+
+    ],
+    "slug" : "when-the-power-goes-out",
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=lVbbbtw2EP0VQoCbBNDK9sZoigWKwKmRokidBqmDPAR54IojibAkqiRldWv4n_oN_bKeISVZa8dwvA-rXZGcy5k5Z3id5KY2vU02yY7q2gxJmihyudWd16bF61OlhBRKehK5rGtS4oMZyArTe-GN8BUJ27fPnLiSdU8uFYP2VXjtdUPhR63LyjsxUOs34UVhtSopFQ0pneuWhGwVXhL9A8POU-dEbnD4JBXrk7B48pOoEKYTsvDYo30mPnAAMNb2zZawUhgrdtgjeq9r7Xdp_NdV0jYy37GZVOhCOFg27NPDZBOid8K0nCRd6ZzGc67vulpzou29JDNxLi8JUQhlRGMsbXDaVcb6PAQF00o3LpwDlkRtSML3Nrr63QwjiudGEb_hpMVxBvRb2RBg_1xR9NuFfaUhx5DzBuPJJZsvyVtd9havpSXx5SNJtctKc_XMfX1eed-5zeHhMAyZnRYOg6UVjMiS3ItMvDc-VkDWQipOHWm4y5i-MrkHoGYGUDtg_gs6wMVc6G-UtCXi7nC6bGWdAlrh5FUselcBZCC2lR4V22XJ1zSxcI5yf-zRWOs0CZVGJtfJtvfetPG36Yj7zlO9OXj1ppNWNgcvT8eiHrw6AwRe-5pB4nCCs3E1uUnn865xy_OFbHTNx3_YGrX7-aKig_VRQARP7fCF2DI8PvMCIMX3H--yhbMLZBy7N5hKbr7epcpbbZ0HlI8QRrunMCbUqdJtKbYEfgZiwIDpUYS-Rd7chpXkvqJluB-pQz9iMR3rNUI1Rp8m0XuyuU7GV5sEbyck8eeG0Xy8MhNRHijNtPwNvH6LZIzZ3aVjqA2wsdpHTCL_TTF1lKipADowglVQALC2EalUdOCFE-9RsSUk52OzR56zk9EU77G6LCEjIdG_AMwUoxvNM82Z2q1Yj6Gw_0kdosnXMDRUDNJ1QldsGD_C5mRzfHPDCNyiPqUxrjP4M1YT-grkrcGYUCVrGn4qucP2o-z4xzuf0TgOzw3HVu6APgsFa1ZeG0dq1GNxSay8hTEKXVaroKhyy317EqPMxOe5HJ6ajqyEplEmLiqL1uSd4XRQQO7JbZA-nD_679-3IpqDPrBhP5ippDaAmy217cunP89ONyGiaNLJAiVmHRXUkC2pzXf7Qlc47bLeKRnEjg-t-JDfHfJjFV6gfIxnucJzhSbhHmZcDiebmtwhO12xCK5mIyvVWz622PaCBW3qrBGfjWC1XYy4fZpFlIHEE9g1ja8H2DUtj-x6qFuOn9gbgHvnolpNhZ1ndSguhl2PDtmCr4S8Su4ENJIuFjNLu3hwJg6rIsZy39bMzqBzEqIWnRmm2aAdxSmzlx38FGwFRcFgWlJ6PSO_Hx8PJvdQIWbQHqfZ-vuAOxVFj5inK8xEpJk-0-1lVnplsOiqntUZTKmLVTAQ7iXhCBJ7PpfjxUPEWyAx-ZhuWCGSO_0Xo3ukAb_j8rA3ZmY56SaAwpb7cn_qIZkSE3J9JAoiaAWgDkjEK8WgW2UGiMwF7kk81UxRTJVHl_WYYODgMudfqWUkTPDqtMLdrWXdFWwJZpNY3L2Z4_mO40SQZ_FyrEscpNxesnXIYukkToAxu63ML18_Oi7ubH5oJLzkkXA_xIv9IrsQ12AhjeGqFyQ0E59caIcm5akX72wNgWsgWJBXbgIWzjD88WfixzK1M8oB2m1XcrkB8bdwe7OcVnCBaogeswMTutJ5dUs_Zh7FAZKJd6zfw75gxHHahtsU7jvLeG63c8poFtuSCp3kds3W1NiCb5-5Wroqufkf"
+  },
+  "colour" : "yellow",
+  "description" : "Add a date called Power out to the run's values, with the time the lights went: the fridge, medicine and freezer steps come 4, 24 and 48 hours after it. Put the numbers for your utility, your pharmacy and, if someone at home runs on a device, your supplier on the run's values. Make it do more: a shortcut that dims the screen and turns on Low Power Mode on step 1.",
+  "name" : "When the power goes out",
+  "notes" : [
+    "Figures are [Ready.gov's](https://www.ready.gov/power-outages). Not medical advice: ask your doctor or pharmacist. Calls and texts need a signal, so save the phone's battery."
+  ],
+  "routineRun" : 2,
+  "steps" : [
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Autility%7D",
+          "title" : "Call the utility"
+        },
+        {
+          "open" : "sms:%7Bparam%3Afamily%7D&body=The%20power%20is%20out.%20We%20are%20OK.",
+          "title" : "Text the family"
+        }
+      ],
+      "description" : "First add a date called Power out to this run's values, with the time the lights went. Nothing below comes round until it has one.",
+      "title" : "Report it, and tell the family",
+      "values" : {
+        "family" : "",
+        "utility" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Asupplier%7D",
+          "title" : "Call the supplier"
+        }
+      ],
+      "description" : "If something at home runs on power, write the hours of battery left. If there is nothing, press Next.",
+      "title" : "Medical device on battery",
+      "triggers" : [
+        {
+          "question" : "Is there more than 2 hours left on the device?",
+          "when" : {
+            "every" : {
+              "hours" : 1
+            }
+          }
+        }
+      ],
+      "values" : {
+        "battery hours" : "",
+        "supplier" : ""
+      }
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : 0.16666666666666666,
+          "value" : "Power out"
+        }
+      },
+      "description" : "Ready.gov: a closed fridge keeps food cold for about 4 hours. Write the temperature. Throw out food that has been at 40°F or above for two hours or more.",
+      "notes" : [
+        "[USDA: keep food safe in an emergency](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/emergencies/keep-your-food-safe-during-emergencies)"
+      ],
+      "title" : "4 hours: read the fridge",
+      "values" : {
+        "fridge °F" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Apharmacy%7D",
+          "title" : "Call the pharmacy"
+        }
+      ],
+      "deadline" : {
+        "from" : {
+          "days" : 1,
+          "value" : "Power out"
+        }
+      },
+      "description" : "Ready.gov says to throw out medicine that should be refrigerated if the power is out more than a day, unless the label says otherwise. Call the pharmacy before you do.",
+      "title" : "24 hours: medicine that needs the fridge",
+      "values" : {
+        "pharmacy" : ""
+      }
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : 2,
+          "value" : "Power out"
+        }
+      },
+      "description" : "A full freezer keeps for about 48 hours with the door shut, a half-full one about 24 (Ready.gov). Write the temperature.",
+      "title" : "48 hours: the freezer",
+      "values" : {
+        "freezer °F" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "https://www.ready.gov/power-outages",
+          "title" : "Ready.gov: power outages"
+        }
+      ],
+      "description" : "At least 20 feet from doors and windows. Turn it off before refuelling.",
+      "title" : "Generator outside, never indoors"
+    },
+    {
+      "description" : "It asks every 3 hours until you answer.",
+      "title" : "Is the power back?",
+      "triggers" : [
+        {
+          "question" : "Is the power back?",
+          "when" : {
+            "every" : {
+              "hours" : 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "description" : "The temperatures you wrote are above. Use them, not your memory, for the food and the medicine.",
+      "title" : "Decide with the readings"
+    },
+    {
+      "description" : "Battery hours, fuel used, which medicine needed cold. Keep what should be there next time.",
+      "title" : "Keep what you learned"
+    }
+  ],
+  "symbol" : "bolt.slash"
+}

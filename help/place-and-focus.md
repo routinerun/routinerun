@@ -30,7 +30,7 @@ A Focus of your iPhone's can wear one through its Focus filter. **Put it on a Fo
 
 A Focus of Routine Run's can also be turned on in the app, with no Focus of the iPhone's at all:
 
-- The moon in the corner of **In hand**, or **Focus…** in the **⋯** menu of Routines, Runs or Steps. Pick one and how long: until you turn it off, an hour, three hours, or until the end of today.
+- The moon in the corner of **In hand**, or **Focus…** in the **⋯** menu of Routines or All Runs. Pick one and how long: until you turn it off, an hour, three hours, or until the end of today.
 - **Focus on** a tag: swipe right on it in **More → Tags**, or press and hold it for **Focus on** or **Everything but**.
 - **Add to a Focus…** in a routine's or a run's **⋯** menu: **Only this, now**, **Everything but this, now**, a **New Focus…** with it in, or **Shown** or **Hidden** in each Focus you have. A run is in a Focus through its routine. A run whose routine was only made for it is added on its own.
 - **Several at once**: in Routines or Runs, **⋯ → Select**, tick them, and press **Focus…** in the bar at the foot. A Focus that says different things about them says **Some**, and an answer is given to all of them. **Only these** and **Everything but these** ask for the new Focus's name first, filled in with what their names begin with. **Tag…** beside it puts a tag on all of them: a tick means every one has it, a dash means some do, and pressing it gives it to all or takes it from all.
@@ -41,7 +41,7 @@ A Focus can leave things out as well as keep them: **Hidden in the app** on its 
 
 Turned on this way, it narrows the lists, the widgets and the watch, and nothing else. Whatever is going keeps going, and what may reach you is still up to your iPhone's Focus. It stays on with the app closed. The capsule over each list says which Focus is on. Tap it to see everything for a while; press and hold it for **Another Focus…** or **Turn off the Focus**.
 
-The switcher at the foot of Routines, Runs and Steps shows up to three of your Focuses and **…** for every one. Press one to turn it on, and press it again to turn it off; the one that is on is filled in its colour. Press and hold one for its name and **Delete…**. Focuses that share a mark appear one at a time: the one that is on, or the one you used last. **Keep as a Focus** in the filter sheet turns what you narrowed to into a Focus.
+The switcher at the foot of Routines shows up to three of your Focuses and **…** for every one. Press one to turn it on, and press it again to turn it off; the one that is on is filled in its colour. Press and hold one for its name and **Delete…**. Focuses that share a mark appear one at a time: the one that is on, or the one you used last. **Keep as a Focus** in the filter sheet turns what you narrowed to into a Focus.
 
 When a Focus of your iPhone's wears one, the one you choose in the app goes over it, and turning that off goes back to the iPhone's. Pressing it off shows everything until the Focus ends, and pressing it again goes back to it.
 

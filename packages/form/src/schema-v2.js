@@ -1445,6 +1445,27 @@ export default {
           ],
           "description" : "How far ahead it is said as well. Left out, a day ahead for anything more than a day off."
         },
+        "window" : {
+          "allOf" : [
+            {
+              "additionalProperties" : false,
+              "minProperties" : 1,
+              "properties" : {
+                "days" : {
+                  "type" : "number"
+                },
+                "hours" : {
+                  "type" : "number"
+                },
+                "minutes" : {
+                  "type" : "number"
+                }
+              },
+              "type" : "object"
+            }
+          ],
+          "description" : "How long before its time the step still counts, for something only good so close to it: a certificate, a test. Done earlier, or left behind by a date that moves, the run asks whether it still counts. Left out, any time before."
+        },
         "within" : {
           "allOf" : [
             {
@@ -1758,6 +1779,33 @@ export default {
           "description" : "How many times it is done in all.",
           "minimum" : 1,
           "type" : "integer"
+        },
+        "review" : {
+          "description" : "A step the person answers rather than does: what an agent prepared, answered Approve, Request changes with a note, or Reject. The answer is written on the run as the values @verdict and @note, and the step's buttons that Next presses are pressed with it.",
+          "properties" : {
+            "waits" : {
+              "allOf" : [
+                {
+                  "additionalProperties" : false,
+                  "minProperties" : 1,
+                  "properties" : {
+                    "days" : {
+                      "type" : "number"
+                    },
+                    "hours" : {
+                      "type" : "number"
+                    },
+                    "minutes" : {
+                      "type" : "number"
+                    }
+                  },
+                  "type" : "object"
+                }
+              ],
+              "description" : "How long the agent has before the run comes back to In hand. Left out, half an hour."
+            }
+          },
+          "type" : "object"
         },
         "symbol" : {
           "type" : "string"

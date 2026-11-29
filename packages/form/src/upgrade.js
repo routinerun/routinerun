@@ -70,6 +70,13 @@ function stepWritten(step) {
     deadline.warn = { hours: out.warnHours };
     delete out.warnHours;
   }
+  // A window is days far more often than hours ("ten days before arrival"), so it is said
+  // in days wherever it is a whole number of them, as the app writes it.
+  if ("windowHours" in out) {
+    const hours = out.windowHours;
+    deadline.window = typeof hours === "number" && hours > 0 && hours % 24 === 0 ? { days: hours / 24 } : { hours };
+    delete out.windowHours;
+  }
   if ("byMinutesFromStart" in out) {
     deadline.within = { minutes: out.byMinutesFromStart };
     delete out.byMinutesFromStart;
@@ -80,6 +87,12 @@ function stepWritten(step) {
   delete out.byValue;
   if (byDate !== undefined || byValue !== undefined) deadline.from = byDate ?? byValue;
   if (Object.keys(deadline).length) out.deadline = deadline;
+  // A review step's wait is said as a length, as every other length in form 2 is.
+  if (isObject(out.review)) {
+    const review = {};
+    if ("waitsMinutes" in out.review) review.waits = { minutes: out.review.waitsMinutes };
+    out.review = review;
+  }
   if (Array.isArray(out.triggers)) out.triggers = out.triggers.map(triggerWritten);
   return out;
 }

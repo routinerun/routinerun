@@ -1,0 +1,102 @@
+{
+  "about" : "Add a date called Power out to the run's values, with the time the lights went: the fridge, medicine and freezer steps come 4, 24 and 48 hours after it. Put the numbers for your utility, your pharmacy and, if someone at home runs on a device, your supplier on the run's values. Make it do more: a shortcut that dims the screen and turns on Low Power Mode on step 1.",
+  "colour" : "yellow",
+  "name" : "When the power goes out",
+  "routineRun" : 1,
+  "steps" : [
+    {
+      "about" : "First add a date called Power out to this run's values, with the time the lights went. Nothing below comes round until it has one.",
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Autility%7D",
+          "title" : "Call the utility"
+        },
+        {
+          "open" : "sms:%7Bparam%3Afamily%7D&body=The%20power%20is%20out.%20We%20are%20OK.",
+          "title" : "Text the family"
+        }
+      ],
+      "title" : "Report it, and tell the family",
+      "values" : {
+        "family" : "",
+        "utility" : ""
+      }
+    },
+    {
+      "about" : "If something at home runs on power, write the hours of battery left. If there is nothing, press Next.",
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Asupplier%7D",
+          "title" : "Call the supplier"
+        }
+      ],
+      "title" : "Medical device on battery",
+      "values" : {
+        "battery hours" : "",
+        "supplier" : ""
+      }
+    },
+    {
+      "about" : "Ready.gov: a closed fridge keeps food cold for about 4 hours. Write the temperature. Throw out food that has been at 40°F or above for two hours or more.",
+      "byValue" : {
+        "days" : 0.16666666666666666,
+        "value" : "Power out"
+      },
+      "title" : "4 hours: read the fridge",
+      "values" : {
+        "fridge °F" : ""
+      }
+    },
+    {
+      "about" : "Ready.gov says to throw out medicine that should be refrigerated if the power is out more than a day, unless the label says otherwise. Call the pharmacy before you do.",
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Apharmacy%7D",
+          "title" : "Call the pharmacy"
+        }
+      ],
+      "byValue" : {
+        "days" : 1,
+        "value" : "Power out"
+      },
+      "title" : "24 hours: medicine that needs the fridge",
+      "values" : {
+        "pharmacy" : ""
+      }
+    },
+    {
+      "about" : "A full freezer keeps for about 48 hours with the door shut, a half-full one about 24 (Ready.gov). Write the temperature.",
+      "byValue" : {
+        "days" : 2,
+        "value" : "Power out"
+      },
+      "title" : "48 hours: the freezer",
+      "values" : {
+        "freezer °F" : ""
+      }
+    },
+    {
+      "about" : "At least 20 feet from doors and windows. Turn it off before refuelling.",
+      "buttons" : [
+        {
+          "open" : "https://www.ready.gov/power-outages",
+          "title" : "Ready.gov: power outages"
+        }
+      ],
+      "title" : "Generator outside, never indoors"
+    },
+    {
+      "about" : "It asks every 3 hours until you answer.",
+      "title" : "Is the power back?"
+    },
+    {
+      "about" : "The temperatures you wrote are above. Use them, not your memory, for the food and the medicine.",
+      "title" : "Decide with the readings"
+    },
+    {
+      "about" : "Battery hours, fuel used, which medicine needed cold. Keep what should be there next time.",
+      "title" : "Keep what you learned"
+    }
+  ],
+  "symbol" : "bolt.slash"
+}

@@ -1,0 +1,71 @@
+{
+  "colour" : "blue",
+  "description" : "For when a walk-in cooler reads warm: one run per alarm. Add the date and time it first went warm to the run's values, and your chef's and refrigeration company's numbers. Your health department's rules decide what is kept; the 41°F and the four hours here are the FDA Food Code.",
+  "name" : "The walk-in alarm",
+  "routineRun" : 2,
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "description" : "What the sensor says, and since when if anybody knows.",
+      "title" : "Write down the reading",
+      "values" : {
+        "first reading °F" : "",
+        "warm since" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Achef%7D",
+          "title" : "Call the chef"
+        }
+      ],
+      "description" : "The chef, or whoever can be in the kitchen soonest.",
+      "title" : "Wake whoever is closest",
+      "values" : {
+        "chef" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Arefrigeration%7D",
+          "title" : "Call refrigeration"
+        }
+      ],
+      "description" : "Say the unit, the reading and since when.",
+      "title" : "Call the refrigeration company",
+      "values" : {
+        "refrigeration" : ""
+      }
+    },
+    {
+      "description" : "Meat, dairy, cooked rice and sauces first. Write the highest reading.",
+      "title" : "Probe the warmest food",
+      "values" : {
+        "probe °F" : ""
+      }
+    },
+    {
+      "description" : "Into the reach-ins, or onto ice. Keep the walk-in door shut.",
+      "title" : "Move what you can"
+    },
+    {
+      "description" : "It asks every 30 minutes until you answer.",
+      "title" : "Back at 41°F or below?"
+    },
+    {
+      "description" : "Within four hours of the first warm reading, by your inspector's rules. Write what was thrown out and about what it cost, for the insurer.",
+      "title" : "Decide what goes",
+      "values" : {
+        "cost" : "",
+        "thrown out" : ""
+      }
+    },
+    {
+      "description" : "The readings, the times, what went. This run is the record.",
+      "title" : "Keep the record"
+    }
+  ],
+  "symbol" : "thermometer.snowflake"
+}

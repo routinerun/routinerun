@@ -1457,6 +1457,14 @@ export default {
           "minimum" : 0,
           "type" : "number"
         },
+        "review" : {
+          "properties" : {
+            "waitsMinutes" : {
+              "type" : "number"
+            }
+          },
+          "type" : "object"
+        },
         "startBy" : {
           "description" : "Begun by: a time of day, or a date and time.",
           "pattern" : "^(([01]?[0-9]|2[0-3]):[0-5][0-9]|[0-9]{4}-[0-9]{2}-[0-9]{2}([ T][0-9]{2}:[0-9]{2}(:[0-9]{2})?)?)$",
@@ -1499,6 +1507,10 @@ export default {
         "was" : {
           "minimum" : 1,
           "type" : "integer"
+        },
+        "windowHours" : {
+          "minimum" : 0,
+          "type" : "number"
         }
       },
       "required" : [

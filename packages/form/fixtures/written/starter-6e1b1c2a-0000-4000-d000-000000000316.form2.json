@@ -1,0 +1,152 @@
+{
+  "colour" : "teal",
+  "description" : "Logistics only. Add a date called Procedure to the run's values, with your arrival time: the steps come before it, and a moved appointment moves them all. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
+  "name" : "Colonoscopy, the week before",
+  "notes" : [
+    "Your practice's instructions come first. Practices differ on food days and dose times, so every time here is yours to change."
+  ],
+  "routineRun" : 2,
+  "steps" : [
+    {
+      "buttons" : [
+        {
+          "open" : "sms:%7Bparam%3Adriver%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
+          "title" : "Text the driver"
+        }
+      ],
+      "deadline" : {
+        "from" : {
+          "days" : -14,
+          "value" : "Procedure"
+        }
+      },
+      "description" : "First add a date called Procedure to this run's values, with your arrival time. Then book someone your practice accepts, usually an adult. It asks every evening until it is confirmed.",
+      "title" : "Ride home booked",
+      "triggers" : [
+        {
+          "question" : "Is the ride home confirmed?",
+          "when" : {
+            "at" : "19:00"
+          }
+        }
+      ],
+      "values" : {
+        "driver" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Apractice%7D",
+          "title" : "Call the practice"
+        }
+      ],
+      "deadline" : {
+        "from" : {
+          "days" : -7,
+          "value" : "Procedure"
+        }
+      },
+      "description" : "Iron, blood thinners, diabetes medicines, GLP-1 medicines. Write each answer. Do not stop anything on your own.",
+      "title" : "Medicines to pause: call and ask",
+      "values" : {
+        "answers" : "",
+        "practice" : ""
+      }
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : -5,
+          "value" : "Procedure"
+        }
+      },
+      "description" : "The sheet says when the low-fibre food starts, often 3 to 5 days before.",
+      "title" : "Pick up the prep kit"
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : -1,
+          "value" : "Procedure"
+        }
+      },
+      "description" : "From the time on your sheet.",
+      "title" : "The day before: clear liquids"
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : -0.4583333333333333,
+          "value" : "Procedure"
+        },
+        "tellMe" : "alarm"
+      },
+      "description" : "At the time on your sheet. Change the hours to match.",
+      "title" : "First half of the prep"
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : -0.20833333333333334,
+          "value" : "Procedure"
+        },
+        "tellMe" : "alarm"
+      },
+      "description" : "Counted back from your arrival time, so a moved slot moves the alarm. Set the hours your sheet says.",
+      "title" : "Second half of the prep"
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : -0.125,
+          "value" : "Procedure"
+        }
+      },
+      "description" : "At the cut-off your sheet gives.",
+      "title" : "Nothing more by mouth"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "sms:%7Bparam%3Adriver%7D&body=Leaving%20now.",
+          "title" : "Text the driver"
+        },
+        {
+          "copy" : "{param:answers}",
+          "title" : "Copy the medicine answers"
+        }
+      ],
+      "deadline" : {
+        "from" : {
+          "days" : -0.041666666666666664,
+          "value" : "Procedure"
+        }
+      },
+      "description" : "The medicine answers are on the run, for the desk.",
+      "title" : "Leaving: text the driver, bring your answers"
+    },
+    {
+      "deadline" : {
+        "from" : {
+          "days" : 7,
+          "value" : "Procedure"
+        }
+      },
+      "description" : "What the doctor said and when to come back.",
+      "title" : "Results, and the next one",
+      "triggers" : [
+        {
+          "question" : "Have you had the results?",
+          "when" : {
+            "at" : "10:00"
+          }
+        }
+      ],
+      "values" : {
+        "results" : ""
+      }
+    }
+  ],
+  "symbol" : "calendar.badge.clock"
+}

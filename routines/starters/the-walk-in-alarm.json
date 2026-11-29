@@ -1,0 +1,101 @@
+{
+  "catalogue" : {
+    "dependsOn" : [
+
+    ],
+    "firstShelf" : false,
+    "group" : "work",
+    "licence" : "CC-BY-4.0",
+    "number" : 17,
+    "order" : 17,
+    "release" : 10,
+    "shortcuts" : [
+
+    ],
+    "slug" : "the-walk-in-alarm",
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=jVXtaiNHEHyVZsHkDqSVHRsuKD-Cz8ZcSC4XcgYTDv-Y3WlpB-3ObGZmvQijd8oz5MlSPSOdtY4O8sNGOx_d1dXVNc9F7Vo3-GJZVO3AxazQHGpv-micxeKd8zQ2bEnRqNrN3FiqnWvZk2elAxZ9tyRnmfxgqce6arFU0rXWFBsmrSKTsvgwHZOJtDI-RBrZxnSZokvncP27QE8KIMIsXdgCFtUNr7Au355X3qzZK4EGFF2v7BZ7dugq9qGkP-VCw6qNDWnulY8dsuCEH1oOWKqNZlSjIplAG-7jjyn11cU_f99ljPhapSj4FxDLAzv-ZP3u9prunNN04zSXIMqqjsHQPfYO1KTaZctFDsXyS_GrC4Hcaop9SdqEWnmNIlo9b7jVyIrIqnJPBzgrEN-5lFtZusqIMjHa1YNUJmy--fLbDd1--PCZ1oPRytY8o9pEY9dTwPTD_Or8qry4eHzTxNiH5WIxjmOp-6a0tW6aUK7d04Ltk_HOSnDVzjOVixY1zHs3sp8fcszZrlsTmoXr2b59u6fe2NBzHZ0H5XUD-qlTW9S6WrEvi8dZ4d0AZPzHAGV9PysCP4GR9jp-QshiGf3AWIzcC3XPr4T4IG2TPgS2AdwEtd3TEQyuZ5GaFVa2ldNb2lg3BmlTNLGVPj14AyVqN9qsN8gXLOFA1lyxfC6yNPc7hC7gGg4kmaYs8r3bzZ6LaojR2YxTOMBG5HZ59u49ZKe6s8trEe7Zu9sjADeqbVNq2Sp2j69H7X6_NaM0c07YoRrNrzA3GfTGxFrqDA4TF-KkPLXhr7cg7xptw5FJfSnx_y9hItoTtUz2TxT0Gd0X1IM1cXZM-qu2ladIOjntk2qm6Q9lTSF8ZIXUWhm_nYlxbRg-YursSEENNXwhdb2krA9J3Zh1wy9COIb3u3dVPiSikEMyuBNYfTqyF88JSD_bg-Oxqhu4RkgNd7IMZCX9wtzvU2RX0U703gyTfn8Uq0heBp8UmRQnUkVSYRNINLGly3PqjB3gTOhING26qGwYZTpfAr9X9YYQNtsQMlfcuvEnOQG6wXeWzF8o95AmTOBW3wwgzRaKEh75scdTLC_Pd7vd438reDCxQcgjT4aZJpfOr4hM5r5NM6q2-c049qFk_YfmJrpGJXC9-ADsKAkBvotf-WGIkEmAZsR_JRGCDX7K0O3RQ7J2gD-ZMdzOtvGS5BtKuH-ZiJDnQ95I_Mw4YcIl3TcmpKfVhL1oauf1MZqvcslbaQ7DtqtcKxONJ6xzHUdUEOCIqxY2Uez-BQ"
+  },
+  "colour" : "blue",
+  "description" : "For when a walk-in cooler reads warm: one run per alarm. Add the date and time it first went warm to the run's values, and your chef's and refrigeration company's numbers. Your health department's rules decide what is kept; the 41°F and the four hours here are the FDA Food Code.",
+  "name" : "The walk-in alarm",
+  "notes" : [
+    "Loss of refrigeration: discard cold-held food above 41°F for more than 4 hours, and document it ([NC DHHS guidance, citing FDA Food Code 8-404.11](https://www.dph.ncdhhs.gov/environmental-health/loss-power-guidance-english/open)). Your inspector's chart may differ."
+  ],
+  "routineRun" : 2,
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "description" : "What the sensor says, and since when if anybody knows.",
+      "title" : "Write down the reading",
+      "values" : {
+        "first reading °F" : "",
+        "warm since" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Achef%7D",
+          "title" : "Call the chef"
+        }
+      ],
+      "description" : "The chef, or whoever can be in the kitchen soonest.",
+      "title" : "Wake whoever is closest",
+      "values" : {
+        "chef" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "tel:%7Bparam%3Arefrigeration%7D",
+          "title" : "Call refrigeration"
+        }
+      ],
+      "description" : "Say the unit, the reading and since when.",
+      "title" : "Call the refrigeration company",
+      "values" : {
+        "refrigeration" : ""
+      }
+    },
+    {
+      "description" : "Meat, dairy, cooked rice and sauces first. Write the highest reading.",
+      "title" : "Probe the warmest food",
+      "values" : {
+        "probe °F" : ""
+      }
+    },
+    {
+      "description" : "Into the reach-ins, or onto ice. Keep the walk-in door shut.",
+      "title" : "Move what you can"
+    },
+    {
+      "description" : "It asks every 30 minutes until you answer.",
+      "title" : "Back at 41°F or below?",
+      "triggers" : [
+        {
+          "question" : "Is the walk-in back at 41°F or below?",
+          "when" : {
+            "every" : {
+              "minutes" : 30
+            }
+          }
+        }
+      ]
+    },
+    {
+      "description" : "Within four hours of the first warm reading, by your inspector's rules. Write what was thrown out and about what it cost, for the insurer.",
+      "title" : "Decide what goes",
+      "values" : {
+        "cost" : "",
+        "thrown out" : ""
+      }
+    },
+    {
+      "description" : "The readings, the times, what went. This run is the record.",
+      "title" : "Keep the record"
+    }
+  ],
+  "symbol" : "thermometer.snowflake"
+}
