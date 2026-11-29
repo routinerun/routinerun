@@ -1,0 +1,30 @@
+{
+  "id": "githubactions",
+  "service": "GitHub Actions",
+  "says": "Start a GitHub workflow",
+  "summary": "Starts a workflow in your repository with the run and your answer.",
+  "docs": "https://docs.github.com/en/rest/actions/workflows#create-a-workflow-dispatch-event",
+  "fields": [
+    {"key": "branch", "example": "main"},
+    {"key": "text", "example": "run: {runID}; decision: {param:@verdict}; note: {param:@note}"}
+  ],
+  "secrets": [
+    {"name": "githubactions", "is": "The repository, as owner/name", "where": "The part of the repository's address after github.com/."},
+    {"name": "githubactions-token", "is": "A fine-grained personal access token, which starts with github_pat_", "where": "On GitHub: Settings, Developer settings, Fine-grained tokens, Generate new token. Only select repositories: this one. Repository permissions: Actions, Read and write. It can start and cancel that repository's workflows and cannot push code."}
+  ],
+  "request": {
+    "method": "POST",
+    "url": "https://api.github.com/repos/{secret:githubactions}/actions/workflows/routine-run.yml/dispatches",
+    "headers": {"Authorization": "Bearer {secret:githubactions-token}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json"},
+    "body": {"ref": "{field:branch}", "inputs": {"run": "{runID}", "step": "{step}", "text": "{field:text}"}}
+  },
+  "sends": "The run's id, the step's name and your message, to the workflow in the repository you named.",
+  "hosts": ["api.github.com"],
+  "samples": [
+    {
+      "fields": {"branch": "main", "text": "decision: approve"},
+      "url": "https://api.github.com/repos/{secret:githubactions}/actions/workflows/routine-run.yml/dispatches",
+      "body": "{\"inputs\":{\"run\":\"{runID}\",\"step\":\"{step}\",\"text\":\"decision: approve\"},\"ref\":\"main\"}"
+    }
+  ]
+}

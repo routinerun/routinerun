@@ -734,7 +734,7 @@ export default {
           "type" : "object"
         },
         {
-          "description" : "starts one of your Claude Code routines through its API trigger, with the run, the step and your answer",
+          "description" : "starts one of your Claude Code routines with the run and your answer",
           "properties" : {
             "claudecode" : {
               "additionalProperties" : false,
@@ -762,7 +762,7 @@ export default {
           "type" : "object"
         },
         {
-          "description" : "starts one of your Claude Code routines through its API trigger, with the run, the step and your answer",
+          "description" : "starts one of your Claude Code routines with the run and your answer",
           "properties" : {
             "preset:claudecode" : {
               "additionalProperties" : false,
@@ -842,6 +842,78 @@ export default {
           },
           "required" : [
             "preset:discord"
+          ],
+          "type" : "object"
+        },
+        {
+          "description" : "starts a workflow in your repository with the run and your answer",
+          "properties" : {
+            "githubactions" : {
+              "additionalProperties" : false,
+              "properties" : {
+                "branch" : {
+                  "type" : [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                },
+                "secret" : {
+                  "type" : "string"
+                },
+                "text" : {
+                  "type" : [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                }
+              },
+              "required" : [
+                "branch",
+                "text"
+              ],
+              "type" : "object"
+            }
+          },
+          "required" : [
+            "githubactions"
+          ],
+          "type" : "object"
+        },
+        {
+          "description" : "starts a workflow in your repository with the run and your answer",
+          "properties" : {
+            "preset:githubactions" : {
+              "additionalProperties" : false,
+              "properties" : {
+                "branch" : {
+                  "type" : [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                },
+                "secret" : {
+                  "type" : "string"
+                },
+                "text" : {
+                  "type" : [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                }
+              },
+              "required" : [
+                "branch",
+                "text"
+              ],
+              "type" : "object"
+            }
+          },
+          "required" : [
+            "preset:githubactions"
           ],
           "type" : "object"
         },
@@ -1282,6 +1354,16 @@ export default {
               {
                 "required" : [
                   "preset:discord"
+                ]
+              },
+              {
+                "required" : [
+                  "githubactions"
+                ]
+              },
+              {
+                "required" : [
+                  "preset:githubactions"
                 ]
               },
               {

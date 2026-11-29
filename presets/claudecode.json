@@ -2,10 +2,10 @@
   "id": "claudecode",
   "service": "Claude Code",
   "says": "Wake a Claude Code routine",
-  "summary": "Starts one of your Claude Code routines through its API trigger, with the run, the step and your answer.",
+  "summary": "Starts one of your Claude Code routines with the run and your answer.",
   "docs": "https://platform.claude.com/docs/en/api/claude-code/routines-fire",
   "fields": [
-    {"key": "text", "example": "run: {runID}; step: {stepNumber} {step}; decision: {param:@verdict}; note: {param:@note}"}
+    {"key": "text", "example": "run: {runID}; decision: {param:@verdict}; note: {param:@note}"}
   ],
   "secrets": [
     {"name": "claudecode", "is": "The routine's trigger id, which starts with trig_", "where": "On claude.ai/code: open the routine, add an API trigger, and copy the part of its URL between /routines/ and /fire."},

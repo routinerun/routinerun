@@ -39,8 +39,8 @@ THE FORM (version 2):
 - "tellMe" in a deadline: optional, how the time reaches me: "alarm", "notification", "calendar" (an event in my day) or "reminders" (a reminder with a box to tick). Left out, a done-by on a time of day rings an alarm and everything else is a notification. For a deadline days off, "reminders" is usually what I want.
 - "warn" in a deadline: optional, how far ahead to tell me as well — {"hours": 24} for the day before, {"hours": 0} for never. Left out, anything more than a day off is said the day before.
 - "window" in a deadline: optional, for a step that only counts so close to its date — {"days": 10} for a vet's certificate that must be issued within ten days of the flight. If it is done earlier, or the date moves and leaves it outside, the app asks whether it still counts or should be done again. Left out, any time before counts.
-- "review" on a step: optional, {} or {"waits": {"minutes": 30}}: I answer what an agent made with Approve, Request changes and a note, or Reject, written on the run as @verdict and @note; "waits" is how long the agent has before I am asked again.
-- "agent" on a step: optional, the same shape: a step an agent does, the run waiting with no Next until it moves on; with "prompt", the phone's own model does it.
+- "review" on a step: optional, {} or {"waits": {"minutes": 30}}: I answer what an agent made, Approve, Request changes with a note, or Reject (@verdict, @note).
+- "agent" on a step: optional, the same shape: an agent does the step, with no Next until it moves on; with "prompt", the phone's own model does it.
 - "startsFrom": optional, when it should offer to start counted from a named date: [{"date": "Departure", "days": -3, "at": "19:00"}], or in minutes from the date's own time: {"date": "Go out", "minutes": -120} is two hours before.
 - "followUp" on a step: how I usually put this step down when I am waiting on somebody — {"days": 2, "at": "10:00", "workdays": true, "soonerIf": "reply"} comes back in two working days at ten, or as soon as something arrives with "reply" in it. Only that step is put aside; the rest of the run goes on. Add "wholeRun": true only when nothing after it can be done without the answer. Give it to a step that sends a message, an application or a request; leave it out everywhere else.
 - "asksWhatToKeep": false for a routine that is a list of errands rather than a template — today's jobs, this week's shopping, a one-off plan. Left out, a run of it asks at the end which of the things it collected belong to the routine from now on, which is the point of a routine I keep improving and a chore with one answer for a list of errands. Decide it from what I described rather than asking me.
@@ -81,8 +81,9 @@ THE ACTIONS, and these are the only ones — each is one word and what it is abo
 - {"ntfy": {"topic": "my-topic", "text": "Time to leave", "title": "Routine Run"}} — pushes a message through ntfy, to a topic I name
 - {"pagerduty": {"action": "acknowledge", "key": "{param:incident}"}} — triggers, acknowledges or resolves a PagerDuty incident; trigger needs a summary
 - {"ifttt": {"event": "leaving_home", "values": ["{instance}"]}} — fires an IFTTT webhook event with up to three values
-- {"claudecode": {"text": "run: {runID}; step: {stepNumber} {step}; decision: {param:@verdict}; note: {param:@note}"}} — starts one of your Claude Code routines through its API trigger, with the run, the step and your answer
+- {"claudecode": {"text": "run: {runID}; decision: {param:@verdict}; note: {param:@note}"}} — starts one of your Claude Code routines with the run and your answer
 - {"discord": {"text": "{instance} is done"}} — posts a message to a Discord channel through the channel's webhook
+- {"githubactions": {"branch": "main", "text": "run: {runID}; decision: {param:@verdict}; note: {param:@note}"}} — starts a workflow in your repository with the run and your answer
 - {"googlechat": {"text": "{instance} is done"}} — posts a message to a Google Chat space through its webhook
 - {"healthchecks": {}} — tells a Healthchecks.io check that this happened, so it can say when one day it did not
 - {"pushover": {"text": "{instance} is done"}} — pushes a notification to your devices through Pushover; "title" may be left out
