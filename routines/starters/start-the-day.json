@@ -1,0 +1,59 @@
+{
+  "catalogue" : {
+    "dependsOn" : [
+
+    ],
+    "firstShelf" : true,
+    "group" : "dayEnds",
+    "licence" : "CC-BY-4.0",
+    "number" : 9,
+    "order" : 9,
+    "release" : 10,
+    "shortcuts" : [
+
+    ],
+    "slug" : "start-the-day",
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=fVLBbtswDP0VQtcaAdZjbt0OuxRo0RboodiBselYqE0aFFU3CPLvo5RgcItgN5F6eu_xUcfQyihZwzaIIu8pNKGj1GqcLQp7-2URmCJnowTIHdigRLDLZsJpA7_jB0E0QLA4UUV41crkcBPoozcOkv08iaosGxdgnMiZnw3VnI-gw4O3VbJFpqfssrdNSEZzCtu3Y7iI1XMrmc0f70dMiZI_s2hjobv5AbUZTn--z_CTelFyV31P1MDuXBbleRCmDTwqpQTO4BdA2A5nqs2K_hWN9N9b5IMNkffh1Hz1JzMVxRbHNMiyXRE8-A38wpG4Q71i8nVAg5g8sk_qmprkMtDF5x5nj1_d6otXmhkWjJaq3xIvnoM0mUH6enRqIl5PcC_yXoFS8v5unMUKqNB7JFCnO0OLKdz5ctZpaLS6904WvjLMQ0n1DnznXHnKbLNKl9vyL-oXKqxXAR1wWcpK7b-ming6TDsZHZkya0wUTn8B"
+  },
+  "colour" : "orange",
+  "description" : "Two minutes and three buttons. Give it a time and it comes to find you tomorrow.",
+  "name" : "Start the day",
+  "routineRun" : 2,
+  "steps" : [
+    {
+      "buttons" : [
+        {
+          "count" : {
+            "key" : "glasses",
+            "on" : "step"
+          },
+          "title" : "+1 glass"
+        }
+      ],
+      "description" : "Before coffee, before the phone. Press +1 for each glass.",
+      "title" : "Water, before anything"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "calshow:",
+          "title" : "Open Calendar"
+        }
+      ],
+      "description" : "What is fixed, and where the gaps are. The run waits for you at the top of the screen.",
+      "title" : "Look at today"
+    },
+    {
+      "buttons" : [
+        {
+          "note" : "The one thing today is about",
+          "title" : "Write it down"
+        }
+      ],
+      "description" : "One. A morning that produces three is a morning that produced none.",
+      "title" : "The one thing today is about"
+    }
+  ],
+  "symbol" : "sunrise"
+}

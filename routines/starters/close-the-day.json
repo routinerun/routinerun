@@ -1,0 +1,50 @@
+{
+  "catalogue" : {
+    "dependsOn" : [
+
+    ],
+    "firstShelf" : true,
+    "group" : "dayEnds",
+    "licence" : "CC-BY-4.0",
+    "number" : 10,
+    "order" : 10,
+    "release" : 10,
+    "shortcuts" : [
+
+    ],
+    "slug" : "close-the-day",
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=dZFBT8MwDIX_ipVz1QPHXTkgISQQTOKAOKSN11pr7SpxVk3T_jtO2YDBODV17Pe-5xxcK4Pk6FaOOFAnrnIBUxtpUhK28noWGImzYoIGNxLRPqGGO9ohkIIHpRHBcyh_rYzWpwIbk4O9ZDuPEqPMgDtk4q42B_YjmvTtIAlBe4Tg91aOkpUYn7P53lQuKU7Jrd4Orsmqwp9nmbBgtX5IvcwrG1PSocg92g3c-gE5-OiO77-T3OekXzg1rM03ZobZkyawYAuu1wVIZQLZLEeTQOT6h9GDyHZpPGm5Y3XJyKKlrzhsKJrrYLEWvfPEt9hrJF0WGWTmK9Tr8_6S-migM2lvS0_IitxaBG-Q0Ug9WzlgS8kG6z8O-j9Mwb80fbFnnE22jFlQSmCRFgl7-ygyVpAEOlR7r67AN77dlrbrBE-9FMus552eVJa4aT82MljXKDZVUiZ3_AA"
+  },
+  "colour" : "indigo",
+  "description" : "Two minutes before bed. Give it a time and it comes to find you tomorrow evening.",
+  "name" : "Close the day",
+  "routineRun" : 2,
+  "steps" : [
+    {
+      "buttons" : [
+        {
+          "open" : "calshow:",
+          "title" : "Open Calendar"
+        }
+      ],
+      "description" : "Just tomorrow. The run waits for you at the top of the screen.",
+      "title" : "Look at tomorrow"
+    },
+    {
+      "buttons" : [
+        {
+          "note" : "The first line of tomorrow",
+          "title" : "Write it down"
+        }
+      ],
+      "description" : "Tomorrow starts with a sentence rather than a decision.",
+      "title" : "Write the first line of tomorrow"
+    },
+    {
+      "description" : "Somewhere that is not the bedroom, so getting it back is a decision.",
+      "title" : "Phone out of the bedroom"
+    }
+  ],
+  "symbol" : "moon.stars"
+}

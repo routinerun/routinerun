@@ -3,7 +3,7 @@
     "dependsOn" : [
       "Notifications"
     ],
-    "firstShelf" : true,
+    "firstShelf" : false,
     "group" : "dayEnds",
     "licence" : "CC-BY-4.0",
     "number" : 2,

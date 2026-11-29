@@ -1,0 +1,33 @@
+{
+  "about" : "Two minutes before bed. Give it a time and it comes to find you tomorrow evening.",
+  "colour" : "indigo",
+  "name" : "Close the day",
+  "routineRun" : 1,
+  "steps" : [
+    {
+      "about" : "Just tomorrow. The run waits for you at the top of the screen.",
+      "buttons" : [
+        {
+          "open" : "calshow:",
+          "title" : "Open Calendar"
+        }
+      ],
+      "title" : "Look at tomorrow"
+    },
+    {
+      "about" : "Tomorrow starts with a sentence rather than a decision.",
+      "buttons" : [
+        {
+          "note" : "The first line of tomorrow",
+          "title" : "Write it down"
+        }
+      ],
+      "title" : "Write the first line of tomorrow"
+    },
+    {
+      "about" : "Somewhere that is not the bedroom, so getting it back is a decision.",
+      "title" : "Phone out of the bedroom"
+    }
+  ],
+  "symbol" : "moon.stars"
+}

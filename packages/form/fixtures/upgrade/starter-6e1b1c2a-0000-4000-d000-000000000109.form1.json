@@ -1,0 +1,39 @@
+{
+  "about" : "Two minutes and three buttons. Give it a time and it comes to find you tomorrow.",
+  "colour" : "orange",
+  "name" : "Start the day",
+  "routineRun" : 1,
+  "steps" : [
+    {
+      "about" : "Before coffee, before the phone. Press +1 for each glass.",
+      "buttons" : [
+        {
+          "count" : "glasses",
+          "title" : "+1 glass"
+        }
+      ],
+      "title" : "Water, before anything"
+    },
+    {
+      "about" : "What is fixed, and where the gaps are. The run waits for you at the top of the screen.",
+      "buttons" : [
+        {
+          "open" : "calshow:",
+          "title" : "Open Calendar"
+        }
+      ],
+      "title" : "Look at today"
+    },
+    {
+      "about" : "One. A morning that produces three is a morning that produced none.",
+      "buttons" : [
+        {
+          "note" : "The one thing today is about",
+          "title" : "Write it down"
+        }
+      ],
+      "title" : "The one thing today is about"
+    }
+  ],
+  "symbol" : "sunrise"
+}
