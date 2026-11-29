@@ -40,7 +40,7 @@ Your answer is written on the run as two values, **@verdict** and **@note**. Two
 - **It reads the run.** An assistant connected to Routine Run, such as Claude with the Routine Run connector, looks at the run and finds the answer there. See [Connect Claude, ChatGPT and others](https://routinerun.com/help/assistants).
 - **A button sends it.** A button on the review step marked to be pressed with **Next** is pressed with every answer, so a webhook to your agent's own address carries `{param:@verdict}` and `{param:@note}` in its body. See [Send to a service](https://routinerun.com/help/send-to-a-service).
 
-The agent answers the same way: it moves the run on, writes a note or a value, or says what went wrong by writing the value **@problem**.
+The agent answers the same way: it moves the run on, writes a note or a value, or says what went wrong by writing the value **@problem**. Its notes are signed with its name, **In hand → The agent** says what it wrote until you open the run, and when its new version is ready for your review, a notification brings it with **Approve**, **Reject** and a field for what to change.
 
 ## Waking a Claude Code routine
 
