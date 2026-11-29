@@ -9,6 +9,8 @@ The first screen is one page: a background to pick, and one button that starts a
 - **Just let me look.** Nothing starts. Routines opens empty, with three short routines to try, **Ask an AI to write it with you** and **Starter routines**.
 - **Already use it on another device? Bring it from iCloud.** Shown where iCloud is available. Your routines come down from iCloud instead.
 
+![The first screen: a row of backgrounds, Start the day · 2 min, and Just let me look.](first-launch)
+
 ## Walking it
 
 1. Read the step. Most steps carry a button: **+1 glass** counts, **Open Calendar** opens Calendar and the run waits at the top of the screen, **Write it down** writes a note on the run.
