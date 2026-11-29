@@ -55,6 +55,7 @@ they describe; a page that is wrong is a bug, and an issue is the way to say so.
 |---|---|
 | [Describe it](describe-it.md) | How do I get an AI to write or change a routine? |
 | [Connect Claude, ChatGPT and others](assistants.md) | How do I let an assistant read and move my routines? |
+| [An agent prepares, you decide](an-agent-prepares.md) | How do I let an agent do the work and keep the decision for myself? |
 | [Who writes it](who-writes-it.md) | Which model writes it, and where does what I type go? |
 | [Ask how anything works](ask-about-the-app.md) | How do I ask how the app or the method works? |
 | [The Ask shortcut](the-ask-shortcut.md) | Why does it want a shortcut, and how do I add it? |

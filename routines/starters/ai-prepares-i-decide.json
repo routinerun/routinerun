@@ -1,0 +1,53 @@
+{
+  "catalogue" : {
+    "dependsOn" : [
+
+    ],
+    "firstShelf" : false,
+    "group" : "work",
+    "licence" : "CC-BY-4.0",
+    "number" : 18,
+    "order" : 18,
+    "release" : 10,
+    "shortcuts" : [
+
+    ],
+    "slug" : "ai-prepares-i-decide",
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=fVTLbtswEPyVhc6CDz36FuRkIGiApLeiB0pcWawlrkNSZo3A_95ZUnGcNOhRy33MzM7qtellkiU028Z56_bStI3l2Ad3TE48wneezJ59IiscKY1Mszk4vyfjLZ1lQbxELffOIt7SEGQuoQfpD_TcB2ZPbijJkzvwhnaJPLON6EEmRheTwYBevOc-saUk9CRLcp7pafEtxaUfkUj3k1ksU3ZpLANukt6qJWzJJQpsrKJ1kYJ2yMElwM-jSfo8G7RBQ0NeEreFyyynlSAqSPyGHn395JPjXOAbHzMHujseA7JbeuKXhSOgj8bvtb8iMzQgPUuwsSUJSPoNYHXIW_tsXIo04FUjVeCOU1apMCiskyK0GhTwXsV_WRynUjSaaVDxRk3FdzTnlVzWTjmILmKHBB1q4iEW-Korp3DWEqwNfXVW5GnYYO_ezKwL39Ex8NEEBvxd3SvjOVSxoXWz_dY2kU8czHSXHn2PshQWRjDxMTbbn6-fTLSrSp7MtDB4TpJbctg9RcBlNFBEKcu2kgBOmAz6Ktc8ylzFK297EUuTCChVM_24CliXDlZXB0JqZRbPcycTcCT-kzbd0nWTMkouTcr42ZzXuddWEcpOtqBAYsENXq9NFxwPKGkul_Yzye8Cv-EwFPSqNkQeOXwA-V8nwnZX096YEnn6INUa1Y8feEWs6zAB4jup94lKQgcMLsCq2FpUvP_iv7r6zai1vDcBpCuIJW0-e76mq0U5xQqwWL-Ee5lR2Rn8B9bT8DiNFcIqTT0PYm_j7c4qS2h-ueHZj9wfZnDdRDbTDdsHGILU_jeyfkHxXZRyMUiE1lY8YJQOolYsSAsRyZ74rAwYS-Wy1cF5F8cP6iPlBsq9YtTW2dTezeXXV6u6_AU"
+  },
+  "colour" : "indigo",
+  "description" : "An agent does the making and you do the deciding, from the Lock Screen if you like. It needs an assistant connected to Routine Run, such as Claude with the Routine Run connector: it reads this run, writes what it made as a note, and moves the run on. On the review you answer Approve, Request changes with a few words, or Reject, and the run waits for the agent between your answers. If it goes quiet for half an hour or says what went wrong, In hand asks you to Retry or do it yourself.",
+  "name" : "AI prepares, I decide",
+  "routineRun" : 2,
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "description" : "In the value below, in a sentence or two: what to make, for whom, and what good looks like. The agent reads it from the run.",
+      "symbol" : "text.bubble",
+      "title" : "Say what the agent should make",
+      "values" : {
+        "brief" : ""
+      }
+    },
+    {
+      "description" : "Nothing for you to do here. The agent writes what it made as a note on this run and moves it on to your review.",
+      "symbol" : "sparkles",
+      "title" : "The agent makes a first version"
+    },
+    {
+      "description" : "Approve, and the agent carries it out. Request changes, and it gets your words and comes back with a new version here. Reject ends the run.",
+      "review" : {
+
+      },
+      "symbol" : "checkmark.seal",
+      "title" : "Look at what it made"
+    },
+    {
+      "description" : "The agent says it is done. Look once with your own eyes before you finish.",
+      "symbol" : "eye",
+      "title" : "Check it was done"
+    }
+  ],
+  "symbol" : "sparkles"
+}
