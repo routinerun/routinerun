@@ -8,7 +8,7 @@ In the app: **More › iCloud and storage › iCloud**, then **Use iCloud**. Do 
 
 The first time, a copy of everything on the device is kept on it, and what is already in iCloud is joined with what is here. Nothing is replaced.
 
-On a new device, the first screen offers **Already use it on another device? Bring it from iCloud**. That brings your library instead of starting with new routines.
+On a new device, the first screen offers **Already use it on another device? Sync from iCloud**. That brings your library instead of starting with new routines.
 
 ## What travels
 
