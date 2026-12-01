@@ -12,6 +12,21 @@ they describe; a page that is wrong is a bug, and an issue is the way to say so.
 | [Routines, runs and steps](routines-runs-and-steps.md) | What is the difference between a routine and a run? |
 | [Keep or Only here](keep-or-only-here.md) | What do I do with what a run changed? |
 
+## Setting a routine up
+
+The pages a starter's **How to set this up** button opens, one for each thing a step needs
+that the app cannot make for you. The button opens the page over the step, so closing it
+puts you back where you were.
+
+| Page | Question it answers |
+|---|---|
+| [A Home scene for a step](home-scene.md) | How do I make the Home scene a step runs? |
+| [Turning on a Focus from a step](focus-from-a-step.md) | How does a step turn on Do Not Disturb or another Focus? |
+| [A shortcut a step runs](a-shortcut-by-name.md) | How do I add a shortcut, or make one that opens an app? |
+| [Writing to Health](health.md) | How do I let a step write water to Health? |
+| [Reminders from a step](reminders.md) | How do I let a step add a reminder? |
+| [When they write back](check-in-by-message.md) | How does a run waiting on somebody move on when they reply? |
+
 ## Runs
 
 | Page | Question it answers |

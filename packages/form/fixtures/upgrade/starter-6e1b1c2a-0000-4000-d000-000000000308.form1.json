@@ -9,6 +9,12 @@
     },
     {
       "about" : "Runs the scene called Leave Home.",
+      "buttons" : [
+        {
+          "open" : "https://routinerun.com/help/home-scene",
+          "title" : "How to set this up"
+        }
+      ],
       "does" : [
         {
           "scene" : "Leave Home"

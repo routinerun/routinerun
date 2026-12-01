@@ -25,6 +25,12 @@
     },
     {
       "about" : "Put it somewhere other than your memory, so the thread does not go cold.",
+      "buttons" : [
+        {
+          "open" : "https://routinerun.com/help/reminders",
+          "title" : "How to set this up"
+        }
+      ],
       "does" : [
         {
           "reminder" : {

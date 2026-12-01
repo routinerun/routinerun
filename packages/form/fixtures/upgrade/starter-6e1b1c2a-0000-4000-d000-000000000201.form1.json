@@ -17,6 +17,10 @@
       "buttons" : [
         {
           "shortcut" : "Focus On via Routine Run"
+        },
+        {
+          "open" : "https://routinerun.com/help/focus-from-a-step",
+          "title" : "How to set this up"
         }
       ],
       "title" : "Turn a Focus on"

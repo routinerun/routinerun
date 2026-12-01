@@ -12,6 +12,13 @@
       "title" : "Say what it was for, in three words"
     },
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/reminders",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Deciding not to is a real answer and it ends the thing.",
       "does" : [
         {

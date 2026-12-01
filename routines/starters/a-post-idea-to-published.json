@@ -14,7 +14,7 @@
     ],
     "slug" : "a-post-idea-to-published",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZJBb9swDIX_iqCzF2Q7bbll3aWXrtgG7DDsQFt0LFQWPUquYQT573tSitYbAvhg0yTfx0eebSdBZrUHK0rxxLaxkUbG99FMknJjvGMyWcw0t8GngR1SVObsI3-boz18aGziZ1YKx_w1dijNOjOCmadkD7_O1nHq1E_ZC9LtfW_yQNkENDA-GTeH0CDEVe8tQtEhik885W83ME2MjFFGjrkg9R45QNkBKfscCvZP9ZlrgaD_VaR2pRaZ9tKcX1O_KPW5_G3JhRWKIdTChdbSvbxydLXk3xEeBGDxVJKc7MwdgNCje0JgFFVZXuBL1JmBQm8Wj-YtoNpnL3MqxMrkgJdg0tlGyZ-5Fy1c-0-H_R6yr6DfA_OEecB6g-a-jheZNKyYAfTFMBXK77qAKEi3Bt3NuaL1XmHmREonpWm40fjHi4llk2ZghTM-DyZKdagM3Jhl8N1Q9JdhLVZSevp_OJxYhNi4YXi83tLteR7nupQEV5eqCrdZy9FEs-JWzchwGftK1x1hVohhEwwXJJuTGBy1KxQlVk9QecStsBarPUTef9y_0RxjWqoAG-UpePTBZs8-pkw46Iu9XH5v_Ntse1tjS1Jax1YCstKfmZR3uIPdxLHzwV7-Ag"
+    "web" : "https://routinerun.com/r?w=1&d=bZNPb9swDMW_iqCzl2Q7bbll7WG9bMU2YIdhB9mmY6GyqElUDSPId9-T8qdZUcAHm6bI3yOfDrpjxznqreZo_J50o72ZCN87FThJo2xPRgmrkFtn00g9UiJnsZ6-Z6-3Hxqd6JmicTv55jsclZgJQaGQ9Pb3QfeUumiDWEa6fhiUjEaUQwFlk-qzcw1CVPu9RIzvEcUnnvK3G8kEQsbEE3kpSINFDlBWQBIrrmD_ilaoHmDUPzWpVU2LTH1sDtfU-2gGKX9b07sFHZ2rB2ezlOrllXxfj_wv4SsDzO9LUs8rdQcg1OieEJg4Rp7P8CXaq9G4Qc0WxVtAtc-WcyrEkUwPvIQhHbRn-UwDx8K1-bTdbND2CvrDEQXoAesbNA9VnicT3QINoC8Di2zkXecQBentgO6yVLTBRgwzmGj20YTxjcI_z0Msm1QjRUzGyqg81wkVwY2aR9uNpf88LmWUJj29FgeLeTSbbhgeT1666GmzCPuTWazfhXDxEAcqIKNISNv1-my7mP2q42k9kgvrSBNcQDHdlP-CDWA3ieTkoBz08U_zSt1jrrtPWN5cxWGpFIs3vVpwJdREWCZskU5WwEihCQsnDJtF7Vnh7vRFbIlV-AtM2ahFk_cfNy9UO5_m2oBUpOAs6gDyYH0Sg3tz1McCeV3Tjaluz1QlaZladshKf7OJtILdVhhVZ50-_gM"
   },
   "colour" : "orange",
   "name" : "A post, idea to published",
@@ -45,6 +45,13 @@
       "title" : "Publish it"
     },
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/reminders",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Put it somewhere other than your memory, so the thread does not go cold.",
       "does" : [
         {

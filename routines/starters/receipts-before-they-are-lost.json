@@ -14,7 +14,7 @@
     ],
     "slug" : "receipts-before-they-are-lost",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=ZVBNT8MwDP0rVs7RNDih3ia4cAKNI-KQNaa1SO0qcVdVVf87zoaGEKckzvP7Wl0rSabsGtdlXJx3HAa01xFbpFGLhxN-SkbQHhcIdklS1HBZJiXG48Suufeu4BlzSAd94db2NU9oQ8WxuOZ9dRFLm42PxODumVUgAIsiCBs1FahYb6PZw9xTQiAFGxPDYv6gDxx3cIB89VXnAUZpv_ACC7cP7YMaukAnjDszqqSpJnrtRaXLYeyN2m1-vf28hcU0bc0kZ9u0vL4KaJ8RYZYcywX_N8QTthSJuxoDLM-Pi5AgcJkx2xErI3Istb0ak7vqKApeW8k4EEe09ldHxnm33z_sfx0_pkCDUTSwEhcN1uzmtu3jP8KDZIjVENa6YKaUqi9XwWUZTpIMHaXdnQnnz6vo9g0"
+    "web" : "https://routinerun.com/r?w=1&d=XZHNTuwwDIVfxco6mpnLCnU3ggV3BYIlYpFpTBOR2lHiUlWjvjvOlD-xSuIc29-xz6bnxFMxnRkKLsYaciPq6xF7jFmqhRO-ckGQgAs4vSSuorrCk0TCx4lMd2VNxXcsLh3lnnrNlzKhBgVzNd3z2XisfdF6kVVu_pMwOCAWBCYtHSs0rdXQbGEOMSFEAQ1HgkX5IDjyOzhC2bha3EHm_g0vMvf9IcGJqisMTLhTUImSmqOHwMJDcTloabPa8_fPk1u0p6Zpy1kz1a9tDSQURJi5-HrRnyYRps1QpGPOXz45Y7MVRHLt9vvP0ZSJdj2P-4Ap7wuOkTyW-ovojmfQQVSUbQRTNuuL_TOrW-yjjzS0aTX1p1mXwFGdsejhGziSr21JrRQNzbhn3Fi_epuucZvu3-FwffjBuEkujlqig3OkKk4XuJq1kfxVWOACvgFh2wrMMaXGdcGuy3jipGrP_e494vy6NV0_AA"
   },
   "colour" : "grey",
   "name" : "Receipts, before they are lost",
@@ -29,6 +29,13 @@
       "title" : "Say what it was for, in three words"
     },
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/reminders",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Deciding not to is a real answer and it ends the thing.",
       "does" : [
         {

@@ -14,7 +14,7 @@
     ],
     "slug" : "out-and-the-house-off",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fVBNS8RADP0rYbwOPSziYc-yKIqCHjyIh2kn3Q47nZRJaiml_91MFXYR9Ji8l_eRxTQUacxmb65urm93h4OxxiM3OQwSKOn-CdEzOLijHoEbTAiNixE9PKL7xG1fwX0Ls-owHAkZ6hlcIukwQ3I9Wmg6l44IQYASSOcEWHBQktcpMEyUT2rChRG40hDlTt2fR7E_NISORkagtlU80ygh4cuoGXfWFDk2-_fFZHReAdZJy6U25F7pEiQWvbeQPE18IVmb1S6_Oqsqb_BffcuXtOhmuHH06Ayb9ePs-IpyEV4IYuFtpv9HfcCZLUzFW38wdJS-hXnua4pKaMNxzFgp41R5HFwWHc36BQ"
+    "web" : "https://routinerun.com/r?w=1&d=fZFBS8NAEIX_yrBeYwpFPOQmSKkoCnrwIB42yaRZmuwsO7OGUPrfnSQtFkGPs_PyvjcvB1NRRymawlzd3tyvNxuTmRq5ii6II6_vz4g1g4Ut9QhcoUeobNdhDU9ov3B-z-GhgVF9GHaEDOUI1pO0GMHbHjOoWut3CE6APEhrBVgwqKjWyTEMFPcK4UnhONcQ03dKf0mSnWQILSVGoKbRfaQkzuNr0ozrzEx2bIqPg4loa12wTnqcb1zsVS5Ousnv3fmaBr6wLM0xO5gyiZBfHJy_C8EUEhNmhgJOLbQigYvV6oSNyecV9asWu7BqtYHruZkL0JYGEAJGWS5MwRw_f3er6XmO8Vev09_QQudYC6EwP-vZ8Qx8m0nnkhTdTbr5uP8recSRMxgmtnYdWvKLMY99SZ0KGrdLEXNV7PMag42iozl-Aw"
   },
   "colour" : "#64D2FF",
   "description" : "Needs a Home scene called Leave Home. If yours goes by another name, change it on that step and this works as it is.",
@@ -26,6 +26,13 @@
       "title" : "Windows and the hob"
     },
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/home-scene",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Runs the scene called Leave Home.",
       "does" : [
         {

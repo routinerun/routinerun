@@ -15,7 +15,7 @@
     ],
     "slug" : "into-deep-work",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=dVLNbtRADH4VK-dlhZC4LEdKoQeKVK3UA-LgZBxiNWuPZjwbRdVKPARPyJPgSbpQtuIUJbG_P3-PTaejltTsmlhSHKnZNIFylzgaq_jn_UBgA6cA2SiClSQZVOBK4VYNrjj7pxYmtgEQ-kQEedBkXbENXGtXMnwRODLCnRZjIbgrsoFp4G5wYFphte8pZTAFDAFYnMFpMW7hIx8J2JZRwQP5KKCov6YneF-qqnwCbdlzdSwOi2ELN-YDfKjgidApZy1nsR2m8A4yrVsOM-EDLQPcL3xxqD8mHkdoCXrsCIJOsvWQqhRP50Z8LZA7mDQ9-Pe0mnSPze7NpqnmcrP7-niR6n3Vega2VAhwtUgSqkNPPK-G_Olu1xnRqXIb21jJ7xMbLVtVZiYxko6a0-aSbY9t9ki6sQTyTD7kSB3jOM4ecZufQ74fNbuII6XZJcj3fzSwLdhtMVNZXZ1P7av_u3Vz-nbZqU8oIdebw68fP1evqXit8E91nmva1-Pi07F9_6W_WkRxOpu3cLs8q2QEKYfWaxJJvdmQcfbmBLfSapj9krRYP7AUI7fz9vVfzmvuHeT86yXjZw6vzoFXrr6areBcg65VMb-sGaWXB6sV8v5TWruWTWOksMSU50Oro0-2CVm2Q61wTNqzr59-Aw"
+    "web" : "https://routinerun.com/r?w=1&d=dVPLbtVADP0VK-v7QEhsLisElHZBkapKXSAWk4xDrObaoxlPo6iqxEfwhXwJdtIrSgurKDP2OcfHZ-6bTkapuTk0qeY0YrNpIpYuU1IStuPrAUEHyhGKYgKtmQsIwweBS1H4QMWOWphIBwjQZ0Qog2Ttqm7gTLpa4AvDHQW4kqrECFeVNzAN1A0GjCus9D3mAioQYgRiYzDakHbwie4QSJdSDke0Uggs9psf4a3JVVlF0KXP1BEbbIg7uFAroKODZwxGOUs9ie1Cjm-h4NplMFO4xaWA-oUvDX4x0ThCi9CHDiHKxDszyaWYOxdsbRFtgknyrZ3ndUibsTm83jQ-XGkOX--fuXrjWk_AmitCWEdEjj6hOV7Wgexr0641LJNzK-no5DeZFJcul1mQFbnD5mHznO06tMUs6cYa0Tz5WBJ2FMZxNovb8hTy_SjFRNxhnk0Cf_9LA-mC3VZV4XWq06qt9X-7XnqI36XUHHyKTSMJXdWgmsphv3-0LFfedXLcDzimfe9g2z7LcRu2buITjecy-bJ8b4tNNTUP357H9jxwLB4r-PXj51pnBMW2fpL8dOxrz094zJPwPyz0rLOp1HkHl8vXXQnA9dhaEhOKPR4oYbZwRnOrlThbWHBx90hcFc2xN6_-cJ5RbyCnq5eMnyluTzt1rt79dHDyXXoa1cKjivllJjyl9sQwr3EuKilhXGwq87GV0SrbHIh3g7-SlKUna3_4DQ"
   },
   "colour" : "purple",
   "description" : "The third step turns on Do Not Disturb with a free shortcut, Focus On via Routine Run, which the step offers to add in one tap. Give it the name of another Focus to turn that one on instead. Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -34,6 +34,11 @@
       "buttons" : [
         {
           "shortcut" : "Focus On via Routine Run"
+        },
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/focus-from-a-step",
+          "title" : "How to set this up"
         }
       ],
       "description" : "Hands off — this runs a shortcut.",

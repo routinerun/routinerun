@@ -13,6 +13,12 @@
     },
     {
       "about" : "Deciding not to is a real answer and it ends the thing.",
+      "buttons" : [
+        {
+          "open" : "https://routinerun.com/help/reminders",
+          "title" : "How to set this up"
+        }
+      ],
       "does" : [
         {
           "reminder" : {

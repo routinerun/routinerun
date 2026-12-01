@@ -15,7 +15,7 @@
     ],
     "slug" : "good-night-house",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=dZFBa8MwDIX_ivA5lNHdehsMtl3G2I6jBzdWYrPECpZDKCX_fc_uStfBbon19PQ96WRaGWROZmdCdKEX0xjH2qYw5SARz6_MTsnSs4xM2nJkau0wsKMnEUevofd5Qy8dHWGj1AsrHY5ko2TPiaIduaHW29gzhUwSKXubSTNPEDn8BaVF0heGaFEE3QCi9GF6nRHLjIa8zMooJZlziPw-A2_bmOKkZvd5-gOOusL9X-iGFh9aj3mAYpKuivF57qp57TSRzn3PmvVXSLT82ClUSBB74kGvQYtBSXCOC3mBLLEc1lNZK9QlYOUx674xOeShPH9wriY1MzlZolmbk0lsHaIrPHC42IU0mmvTowjgylIXHFMWrT2X6puvMQEkBTP1wLWLPVKXZKzDDuxuOh4Gm0ZSoHSSLjip7IBGthEbxJFv371MXNQ1jB7HgwwwGkXiRrNNWmhTwELTeQ2LZ9zqZGyGbLvd3d-Zdd2v3w"
+    "web" : "https://routinerun.com/r?w=1&d=dZJBb9swDIX_CqGzlwzZzbcCBdZdiqI9Dj0oFm0Js0RBpGEEgf_7KDlB2wG7yRbJ994nXs1AMy3F9CYkFyYynXHIQwlZAiX9_YzoGCw8UUTgARPCYOcZHfwkcvAcJi8H-DXCRccwTIQM5wvYROKxQLIROxi8TRNCEKAE4q0AC2YtcvoVGFYqf1SEa0Xgg5qofareNFLV6MDTwqhXhRYJCV8XtXfqTJ3Epv99NedFhNJ-DukhZ9NLWbAzlLFG8SKZ--PxNqAs6TBQPHqc89FrvG8tnipIkLmqP9EKQsAou80lm-39X0Dqg_X6v3A6WH0YvObS8Ag0tmI97l2Nq80ZeJkmZOFPMLXlNo61Si2kCXDmD6B1QCW1Y9XyCqPic_oMjcMe6Qay-WkR7gnfWjTc2YKjNZmtu5qC1ikh1hm6IGkMJX7C8kik5urjrbo0tHLrud---BYzVXJqs0xq1672AmOh2MTO6L50PMy2xEZ5pHK3UyoDiGiTEtRl-vrf65PW6haGL_FMsw6KROnAYgtXtyUo0LJjWH3dgKuxomWnU__ju9m29-0v"
   },
   "colour" : "indigo",
   "description" : "Needs a Home scene called Good Night. If yours goes by another name, change it on that step and this works as it is.",
@@ -23,6 +23,13 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/home-scene",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Runs the scene called Good Night, which is one of the ones the Home app suggests. If yours is called something else, change the name on this step.",
       "does" : [
         {

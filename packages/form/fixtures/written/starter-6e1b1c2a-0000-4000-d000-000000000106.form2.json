@@ -5,6 +5,13 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/home-scene",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Runs the scene called Good Night, which is one of the ones the Home app suggests. If yours is called something else, change the name on this step.",
       "does" : [
         {

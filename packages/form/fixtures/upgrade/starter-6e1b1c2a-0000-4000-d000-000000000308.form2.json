@@ -8,6 +8,12 @@
       "title" : "Windows and the hob"
     },
     {
+      "buttons" : [
+        {
+          "open" : "https://routinerun.com/help/home-scene",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Runs the scene called Leave Home.",
       "does" : [
         {

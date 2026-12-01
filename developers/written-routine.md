@@ -22,6 +22,7 @@ And it says every setting a starter carries, because the starters are form 2 fil
 - a step's `timeUp`, what happens when its minutes run out: `{"advances": true, "reminds": false, "does": [{"say": "Walk"}]}`, with `tellMe` as in `deadline`. Left out, it says so and stays;
 - `pass` beside an action in `does`, `timeUp.does` or `buttons`, for which times through the step it happens on: `"firstTime"`, `"afterTheFirst"`, `"lastTime"`, `"everyTimeButTheLast"`, or `{"kind": "onlyOn", "value": 3}` and `{"kind": "everyOther", "value": 1}`. Left out, every time;
 - `actionButton: true` on a button the Action button may press too;
+- `inApp: true` beside an `open` whose address is an `https` page, which then opens over the step, and closing it comes back to the step. A reader that does not know it opens the same page in Safari;
 - `{"note": {"text": "…", "kind": "written"}}` for a note the step writes itself rather than asks for, and `{"count": {"key": "reps", "on": "step"}}` for a count kept on the step rather than the run;
 - the routine's `comesRoundAgain`: `"atOnce"`, `{"after": {"days": 1}}` or `{"spaced": "days"}`, with `"from": "started"` or `"firstStep"` where the gap is not counted from the run finishing.
 

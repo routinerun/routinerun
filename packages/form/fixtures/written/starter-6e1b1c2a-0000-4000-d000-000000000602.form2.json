@@ -1,6 +1,6 @@
 {
   "colour" : "green",
-  "description" : "For an iPhone with an Action button, with Routine Run's In hand control on it: Settings › Action Button › Controls. Start this in the morning, and every press of the side button adds one — reps, glasses, laps, anything you would otherwise have to open the phone to write down. The number is on the run, and Keep carries it up to the routine.",
+  "description" : "For an iPhone with an Action button, set to Routine Run's Do the One Thing: Settings › Action Button › Shortcut. Start this in the morning: its card goes on the Lock Screen, and every press of the side button adds one to the run whose card is there — reps, glasses, laps, anything you would otherwise have to open the phone to write down. If you swipe the card away, the pin at the foot of the run's page puts it back. The number is on the run, and Keep carries it up to the routine.",
   "name" : "Count it without looking",
   "routineRun" : 2,
   "steps" : [
@@ -9,9 +9,14 @@
         {
           "actionButton" : true,
           "count" : "count"
+        },
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/action-button",
+          "title" : "How to set this up"
         }
       ],
-      "description" : "Nothing else is on the button while this run is pinned, so it cannot go wrong in a pocket. The count is a value called count on this step: open the run to read it, change it by hand if you miscounted, and press Next when the day is done.",
+      "description" : "Nothing else is on the button while this run's card is on the Lock Screen, so it cannot go wrong in a pocket. The count is a value called count on this step: open the run to read it, change it by hand if you miscounted, and press Next when the day is done.",
       "symbol" : "number",
       "title" : "Every press adds one"
     }

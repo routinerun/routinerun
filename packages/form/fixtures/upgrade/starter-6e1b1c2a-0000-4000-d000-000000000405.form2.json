@@ -5,6 +5,12 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "open" : "https://routinerun.com/help/health",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Then this writes it to Health, so the total is somewhere other than your memory.",
       "does" : [
         {

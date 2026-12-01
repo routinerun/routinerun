@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "The Action button, set to Do the One Thing"
     ],
     "firstShelf" : false,
     "group" : "handsFree",
@@ -14,10 +14,10 @@
     ],
     "slug" : "the-button-one-press-at-a-time",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=nZVNjuM2EIWvUtAmG8GLWXrX-QMGmBk0phsIgiALWipbhCmWQlKtGIMGcoicJsfJSfKqKLvd3TPJICvLEll89dWr4qemkyBzaraNj70_SNM2Pecu-al4iXj9oyRykfztIJFp8WXQvzedfqbdXIrEDd3OhcrA1EksSQLhky-09ymXLd1xKT4eMv39x1_njd_aRnvzXd2TW40Q6W2kwcWe5thzoo8yYy_Txxmn3BWXNBIW-kzTXDI56lzq9bwTsqB30h3prkvMsaVl8N1AWLkMrsqrcsl12Gmn_1nPnFb5k-XYy4I1kDAlztk-ZN_zJdkfHMLmwhONLh0zZRkZiqCr9_s9J46ltf2j5EKy1wgjuZAFbx5YleL0DUhHNzIQ31-ktaQC6rnQ7Kh4rGgbiR0WljRz26SKBESa7Zu2USG52f7yqakh6rMzzJXyeWN2JzsMRHxN60UVf4Ywl1jR6FcrnyW6aR7bz8dMqqKJ_HtpHn99aZ3vhaIUVDJoWVw8GaUN3ZwzXOtghJWnX2tfmRGCG6zBgdrkY-S-gkUmip1AguDe_qmSCjjbpiIWQ6XVHOhebbBmvgwSmFBVt72qfC4aeBlQQ_Wvz1qkfBp3EpBOntgdOW0WyNm8wZfiS9D63X7OJ4bsv0ryr_isUpXU3gdWswPnpTxJW-KdyJH2aFHIdfvCaUE75Ksl3yCEO7ARspTWxvqASLnStM7Qh7VLikxo5DmiOBo113arsfDWB-OLGtTG2nGHBshaNF-eA_tthp02CL2ZOHY-XDF7W9C5kZbkkZH5IlvjfRU2U4cgBofzl9jVZoY0deF161GtmI4onRrAt_f4qs2WDQlri68m7fsaCYZy9ODCjDHnQuB1PnBe3fdkrszFhhkFN9WHQ3DZCC0ONWorXkTQcVpNLEdrjZ_UxBfPDw5SosyHoV3VfFA7mz_PfWPD7hn2OI87Tq9ZV2pfx3c6nX39WuXZJ9Yz_3M0WH2uZmhZZEPv8WjjfZHa4jvBbTPCaIOb4KB6-0TZSX86i2ltDlyGJpR765Tga8nsWuiCn3aiF0Udy-cZYVZwkGFGj6fa-diVmdeKFkqMap8oueeUe-k22I-fK9L3i6xmvprkRugL9qzZw5_DChZnvby5XLCLhB84nSoz1V47Z_EhwONnR19dclEWyxYZCNjly8XqI2K4y8xcHWQxdfgj3f5yx-6TjLYQTe7mrFCU0OKeNINWL6-NfPtkV6zY--jz8Ixf51MXGPwKGuEK4Y0OopqmmlYBnc8yH10CrLfWlOSQ3Di6HbY__gM"
+    "web" : "https://routinerun.com/r?w=1&d=jVbLbuQ2EPyVhi65KDKwx8nJQRLsAsnGWBsIgiAHjtQaESORCklZERYG8hH5mnxOviTVTWksPxbxxZIpslldXdU9n4va934KxaGwrrEnX5RFw7EOdkzWOyz_4AMZR_am845ptqmTf69r-UzHKSXvKrrlRDbRNFJrQ0wHWUjWnSL9-9c_2-ZvdbOu3HY-pHpKJaWOHX3n5Uk_44K7Dsdocg0H-uQnBGH6NMkVyQQJiZ020jilSIZqExpCzAUp0I--PtNtHZhdCYyNxswIydTYj6cshcnR3PnI-TiiYTXwN2RbCURxtiNLOmY2iyKk0SJE0tfW-0S-3SJ9BSzmxBkQzhxNfa6QBbLCUj6szDV-dopqDBz1Soq24QuF35u6o5h4pMGEc6ToB05KRmPbFvhcylkNPm4ABjJ99Fi5Z0WOOKifMwOjcHeX7EsSAPleZGEoWewoC-9qbExh4rIImWtQXRzelYUAicXht89FDpHfjRYy13E7GM2il4HGzORzbfwKYCbwxr4KRBOtiofy9ZhBUBSO_0y6xbrrcdy--ZHlY5fSGA9XVytunKhqP1x13I9XOeTXGQDyTDb1wsh7P1PyFDllEU1j8fD7c71Diw4VnlwvcjJu0SJUdL0RuFOSlgvS6KQuj5p4pq518wt5gjkpMyEDggcbOOPv7AcpaNSKpuwMoSJzBmmhhCvTuKeHUhs2h53SYpLAs2haFGmjiCIuw9H3yC-ObM4cqtncc_Vux87Na7pU_v9PAvtyveBTlZGpa23P4lrwyzszVqDGn2GsoKZrE4cZ1O39urlMGNKU1g7xEZHizuzysvo0-ZFqP7lsSxNzyXMsrNo-e90sYApHjgz5AB2qaNNTwv6YIN8KoStIr7b9jrMPCVVGvYNFRiqUqEZ_E22KDkGUHI5f4i43D0ATWe6tTrliyK6V9gf6WouvYu6olLC0lFW1TZMjQVCG7k0_iT77ntd-xHFV36O4YJPc_Hoz5pdTb6IyNBvUqMz0IoIMhSxif1av_CIiFpQdRIY_gOL8dOrKFc1HkbPqczOS2uIJ7W4ajhxecp1Zexu_47Lp-iXKTSfqmbe1otfrs-vZafYV_YRXnVOzzxY_eszMAULrzAgF5Rnq_NE3ywam1D5wadJAbtUpvc0l0_lW93Y8emkqeQxsPUKlYABDhe6W7HxtdLxWNFFgVHuhYJ6y3Pi6wnk8dkzfzX4V825yKENfkGfOHvrsVmJxVwlfWejPxmww0-vg4nsOS-ZMsGfnzLbvofFN0bu57dCyJVtkII0_0oe121qHGObSM1cFaUwZNki3ufxYaIMfdCNMbqYopAhDs3nEDLYa_1LIN49yxY7WOhu7J_zVNtQ9g78EI-wovJZGlNMU0QpB212qo0uAdUqOwZ-CGQZzxPGH_wA"
   },
   "colour" : "indigo",
-  "description" : "For an iPhone with an Action button. Put the control on it first: Settings › Action Button › Controls, then In hand under Routine Run. Starting this puts a card on your Lock Screen, which is what the button acts on — then put the phone down and press the side button. Each step marks something different, and most of them also move you on.",
+  "description" : "For an iPhone with an Action button. Set it up first: Settings › Action Button › Shortcut, then Do the One Thing under Routine Run. Starting this puts a card on your Lock Screen, and the button acts on the run whose card is there; if you swipe it away, the pin at the foot of the run's page puts it back. Then put the phone down and press the side button. Each step marks something different, and most of them also move you on.",
   "name" : "The button, one press at a time",
   "once" : true,
   "routineRun" : 2,
@@ -31,9 +31,14 @@
         {
           "actionButton" : true,
           "run" : "next"
+        },
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/action-button",
+          "title" : "How to set this up"
         }
       ],
-      "description" : "Do not unlock anything. A press acts on the step in hand of the run you have pinned, and says so out loud — then moves you to the next step. That is the whole idea: the phone stays where it is.",
+      "description" : "Do not unlock anything. A press acts on the step in hand of the run whose card is on the Lock Screen, and says so out loud — then moves you to the next step. That is the whole idea: the phone stays where it is.",
       "symbol" : "speaker.wave.2",
       "title" : "Press the side button"
     },

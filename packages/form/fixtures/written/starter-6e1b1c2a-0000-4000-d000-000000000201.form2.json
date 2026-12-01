@@ -16,6 +16,11 @@
       "buttons" : [
         {
           "shortcut" : "Focus On via Routine Run"
+        },
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/focus-from-a-step",
+          "title" : "How to set this up"
         }
       ],
       "description" : "Hands off — this runs a shortcut.",

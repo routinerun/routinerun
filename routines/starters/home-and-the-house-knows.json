@@ -14,7 +14,7 @@
     ],
     "slug" : "home-and-the-house-knows",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fZE9bhwxDIWvQqgWtnDpzl0MBC6SACmCFNoZzkjwrDgQORksFgv4EDmhT-In2gmcAEkzPxL5-L3HSxhkka2F2yAt1ZlDDCPr0MpqRSqOH5hHpUQf5MSkA1emIS0Lj3TXWvnBfnGg-4nO0FGahZWOZ0pVLHOjmk4cachdnIqRVLKcjNR4RdGIv6K0S3vEFO0VRQ-g6H0Y39XjWx1Tlk2ZHqvsipImm5XKnzZw3sTQFTXcfrv85QD36t3_oo-05zJkr3GbaV1JpolhZ89cuzNStg63re-8ZgD_1yecdaruZ0QuDucUwHoHEK7fY7BiSz__WOZs6pYzJxicwzVefl9_zhDCIEkW6Zhmen76SbDk9HtC8HhEAlXfQj8cRZpL_BnL11bMYA5hegALu8_UEJQVCKqBAeMP9AUqS9G-GtIszZzOV4XRmPeWLyLAR-P-RKPv8Rf3XT374ev2e3ImeK0rEI48SXsdr1AdZa8eiZ5PR1nQ7Hs_TKAK1xc"
+    "web" : "https://routinerun.com/r?w=1&d=fZLBrtMwEEV_ZeR1aCWW2XUHEmIBSCwQCyeZxtZLPZZnQlRVlfgIvpAv4drpQw8k2ESOPb73zvHc3CiLrMX1TopPM7vOTaxjidmiJGy_Z56UPL2RC5OOnJhGvyw80amU-I3bwYHenukKHaVZWGm4kk9igQslf-GOxlDFKRpJIgveSI0ziib8RaVNyhNctFZEPSBFvQf7qt496piCrMr0lGRTlBRZLSb-sCLn685VRXX9l5sbVjNJ-zqmU86ut7Jy5yRz7SmYZe2Px4dAWdNhlMsx8JKPAYavWp9wsGjLnmIjE1K2Pe6a3f3r36SQQ1vKf1HqaAtxDK2m4fQ5k5zPDGxb4FQJNg9AWPMLpgFg_ssTkWr3ldsE_q3xvYfevQjQQj_39C7OwbShDezBYXb37vb7-GOAEIzEW0eDn-nn9x-Ellr6zeOB8ekIqepr181JpDSJP7F8LtEMzeHRGoCFW5--AJRFCKohA-wP9AkqS9Q6AqRBirV0bSRgDb8HXyDAonD94mKbl-fcp3Rtm_uUVXJ4uADSiDDwWcpur1CdZEsNiV4vgyx1MOp8Hc5I5e6_AA"
   },
   "colour" : "orange",
   "description" : "Needs a Home scene called Arrive Home. If yours goes by another name, change it on that step and this works as it is.",
@@ -22,6 +22,13 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/home-scene",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Runs the scene called Arrive Home, which the Home app offers when you set it up. If yours has another name, change it on this step.",
       "does" : [
         {

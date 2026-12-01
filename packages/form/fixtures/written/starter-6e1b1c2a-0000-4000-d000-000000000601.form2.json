@@ -1,6 +1,6 @@
 {
   "colour" : "indigo",
-  "description" : "For an iPhone with an Action button. Put the control on it first: Settings › Action Button › Controls, then In hand under Routine Run. Starting this puts a card on your Lock Screen, which is what the button acts on — then put the phone down and press the side button. Each step marks something different, and most of them also move you on.",
+  "description" : "For an iPhone with an Action button. Set it up first: Settings › Action Button › Shortcut, then Do the One Thing under Routine Run. Starting this puts a card on your Lock Screen, and the button acts on the run whose card is there; if you swipe it away, the pin at the foot of the run's page puts it back. Then put the phone down and press the side button. Each step marks something different, and most of them also move you on.",
   "name" : "The button, one press at a time",
   "once" : true,
   "routineRun" : 2,
@@ -14,9 +14,14 @@
         {
           "actionButton" : true,
           "run" : "next"
+        },
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/action-button",
+          "title" : "How to set this up"
         }
       ],
-      "description" : "Do not unlock anything. A press acts on the step in hand of the run you have pinned, and says so out loud — then moves you to the next step. That is the whole idea: the phone stays where it is.",
+      "description" : "Do not unlock anything. A press acts on the step in hand of the run whose card is on the Lock Screen, and says so out loud — then moves you to the next step. That is the whole idea: the phone stays where it is.",
       "symbol" : "speaker.wave.2",
       "title" : "Press the side button"
     },

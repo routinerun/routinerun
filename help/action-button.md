@@ -12,7 +12,7 @@ One press opens In hand: what is going, what comes back, and what to start. It n
 
 In the Settings app: **Action Button › Shortcut**, then **Do the One Thing** under Routine Run.
 
-A press acts only on a run you have **pinned**, that is going (not paused, not put off until later). On that run's current step, it does the actions marked for the button, in the order they are written. Nothing else is ever done from a pocket.
+A press acts only on a run you have **pinned**, that is going (not paused, not put off until later). Pinned means its card is on the Lock Screen. Starting a run puts its card there; if you swipe the card away, press the pin at the foot of the run's page to put it back. On that run's current step, it does the actions marked for the button, in the order they are written. Nothing else is ever done from a pocket.
 
 To mark an action:
 
@@ -47,7 +47,7 @@ Choose **Do the One Thing** for the watch's Action button. It follows the same r
 
 ## When it goes wrong
 
-**The press opened the app instead.** Nothing was pinned, or the step has nothing marked. In hand says "Nothing is pinned, so the Action button leaves these alone" when that is the reason.
+**The press opened the app instead.** Nothing was pinned, or the step has nothing marked. A run stops being pinned when its card is swiped off the Lock Screen, and none is pinned while Lock Screen cards are turned off for Routine Run. In hand says "Nothing is pinned, so the Action button leaves these alone" when that is the reason.
 
 **It did the wrong run.** Only pinned runs are reached. Unpin the ones you are not watching.
 

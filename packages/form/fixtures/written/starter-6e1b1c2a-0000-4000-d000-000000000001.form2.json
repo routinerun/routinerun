@@ -6,6 +6,13 @@
   "severalAtOnce" : true,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/on-call",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "The alert, not the channel it landed in. What is the check, and what value tripped it.",
       "minutes" : 2,
       "title" : "Read what actually fired"

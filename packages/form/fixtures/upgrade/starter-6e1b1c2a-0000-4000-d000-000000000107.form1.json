@@ -6,6 +6,12 @@
   "steps" : [
     {
       "about" : "Runs the scene called Good Morning. Light first is most of the difference in winter.",
+      "buttons" : [
+        {
+          "open" : "https://routinerun.com/help/home-scene",
+          "title" : "How to set this up"
+        }
+      ],
       "does" : [
         {
           "scene" : "Good Morning"

@@ -7,6 +7,12 @@
   "steps" : [
     {
       "about" : "The alert, not the channel it landed in. What is the check, and what value tripped it.",
+      "buttons" : [
+        {
+          "open" : "https://routinerun.com/help/on-call",
+          "title" : "How to set this up"
+        }
+      ],
       "minutes" : 2,
       "title" : "Read what actually fired"
     },

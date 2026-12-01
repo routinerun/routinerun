@@ -28,6 +28,13 @@
       "title" : "Publish it"
     },
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/reminders",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Put it somewhere other than your memory, so the thread does not go cold.",
       "does" : [
         {

@@ -15,7 +15,7 @@
     ],
     "slug" : "a-glass-of-water",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=XY_BasMwDIZfRXjXMLKy7pDboJSex2CH0YOXqrGpbRVJIYSQd5-S7DB6M7-k7_88uZYS9ewa9_T2etgdj65yF5SW410jFcu_OCoKoG8DdMmLgBKc0CcNFQwhWuzlZmlAuEYWBY0ZISpcCOXZeMVnNND73zldYfCKbBOmXmPBj96KdpUTxbu45nt6UPgMWIwfBYZNxuD_JITWciX1CWxJKOMQkBHIcrahLzDaLyFjJh4Xp8VtbQorxDWT85n6ola329e2kaiz92Y6z-fKadS0_OPAsdxMwS2hjPmHkqUXprtdKceuQ97YJlFW8kJ9qZu6NlL1mO-3_Dz_Ag"
+    "web" : "https://routinerun.com/r?w=1&d=XZDBagIxEIZfZUivi65Se9ibIOK5FHooHuI6boJJJiQTFhHfvZNdC8XLEv7J_vN9uaueHJWkOvX28b5b7_eqUWfMfbKRLQXJv5NlzIC6NzA4nTMwwQG1Y9PAaKzEOl8lNQgXmzIDW49gGc6EeSF9QXuUou3zd7rAqBmTTBIVtgE_iyxaNyozxqy6n7s6FWYK89mGbYyq41SwURSxQhnmmLvl8lmQSlj05JcGXZRPZZN2tuzq4gONlTmjoBmboUT1OL5qfhkM83ichUXgn2imSZCJtQO5lMnjaDAhkORJhjrATV4SPHpKt-pd_SeDJ1F3V9pTCSzr1ptWbjga5Dy_xqMy_SHvkg1XQZhA882fyEl6ThSrV7LDgGnuFogwNdfWVdu1rTQ1r_lmzo-PXw"
   },
   "colour" : "#64D2FF",
   "description" : "Writes each glass to Health, which asks the first time it does.",
@@ -23,6 +23,13 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/health",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "Then this writes it to Health, so the total is somewhere other than your memory.",
       "does" : [
         {

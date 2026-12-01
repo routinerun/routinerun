@@ -1480,6 +1480,10 @@ export default {
               "description" : "The Action button may press it too, with nobody looking.",
               "type" : "boolean"
             },
+            "inApp" : {
+              "description" : "Beside \"open\" only: an https page opens over the step, and closing it comes back to the step. Left out, it opens in Safari.",
+              "type" : "boolean"
+            },
             "label" : {
               "type" : "string"
             },
@@ -1645,6 +1649,10 @@ export default {
         },
         {
           "properties" : {
+            "inApp" : {
+              "description" : "Beside \"open\" only: an https page opens over the step, and closing it comes back to the step. Left out, it opens in Safari.",
+              "type" : "boolean"
+            },
             "pass" : {
               "$ref" : "#/$defs/pass"
             }

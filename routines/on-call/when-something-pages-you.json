@@ -15,7 +15,7 @@
     ],
     "slug" : "when-something-pages-you",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=bZNBaxwxDIX_iphLL9sJ5NBCckqhob00kC3kUHrQejQ7Zj32YMs7WUL-e5-cbRtCYFk8tiw9fXp-6lwKqebuqssydJtukOKyX9SniL2tctZCuxN5LRJGWieJdMIFWnjv4554WT4Uikn96B3bNco1FmLaTimrq7jOVdP8crZ6negbxyEIfT1KVPIRuTdI7N1EUWQo5O-2dPn5mhDflp-sIhXTglhTMyFDTzlV9VFQr3dpvpgkLBcpfnQcApUprYXw19N3SFA_Sy6UhVHFsjUhTI7zcE1FFMWENNHKB2kBfiSdhJbJDlaPlDuhkZ3QkNbYA1XkWcDowZCUNItOBgRcpFgGRJwF3lewvNx0RY6SOdzoXXS4qbkKNlWW0l39enqD_ieKc5AMNqDbtDi0HSUYgwAAMgBeTw8TA0s5R4g7bAiHAIrtI4eKtpB1sWg12bOPVaU0Reo1WA_3wucb7LSC34lGb4Z43rzVdVdRPdVhAx5jygatutY5x1ND0GPAsEpqAAu6QBBjnQVDCQPa2aXBZmjzOPriFdqKB5PWQ5F89Fjv0fWuFi_ZVGNyA1AW6IZlI9TN3X_9Wz6ZNXE9Gx3fJh3eUb9NrUaUR6UFjoDF8LOtnJTpEM01Nsx_El-g_S104ywkyLAXnLxT4Edam5mDnIUw7Stkmw3tc8WjmGhu4DDOVlo9asEaxV5IM2cGE-JRJa8waHmt4KGdmQdfBmbxhv1g2Sc8R4mYwTvKviRzvM0ilhXFetp6VRucvbMmDkZ7XerWP7a3mXJ7cBaETM-_YdrTvEsBITsJod8xcHTPfwA"
+    "web" : "https://routinerun.com/r?w=1&d=fVRNaxsxEP0rw156cdeQQwvJKYWW9NJAXMih9KDVznqFtZKQRt6YkP_eN7JTQgkFY2RpPt6898bPnY0-1txdd5nHbtONXGx2SVwMuNuJyVJoOJGTwn6ideZAJyRQMnsX9mRS-lAoRHGTs0bTKNdQyNBujllsRbqpEpfz2-pkpjsTRs_09chByAXU3qCwszMF5rGQu9_R1ecbQnw7ftKOVBQLYhXNjAo95VjFBUa_3sZlO7NP2xg-WuM9lTmuhfDV03dAELdwLpTZoItWa0AMWZPHGyosaMYkkVZz4BbgJpKZKc36sDqUHJgmY5nGuIYeVAWzMDh6VEpKXFhmJQS8cNEKiLgAfKjg8mrTFT5yNv5W7oNFpuTKuBROpbv-9dwNVSSG89mF25ReQ2JiFWMWSeV6u_3P2OgpTrzCuourzqOjAVihmrqX3__q-xMTGs8ZAkDCNrAFt4G9Eu3BMo9QqKfH2YD7colge9gQHqEaro_GV3CHqkmjRblZXKjCpY39iuiBzSXDWKlAe6LJqeteNs__4Lqv6B7ruAHpU8yqTLWNXhNOjeceLoIfY1OpYAoEGZwzQ3k_YpwhjmoUFf3oihNgKw7EtxkK56PDeY-ph1ocZ0UNe4xgtgA39iIA3fKG0Z05qf-RnpUd1-zk30G_i61H4CehBNvBx_joVY5i6BDUmuqYvxDPpL02urUa4nncM17eafAjrm1jPF-AGNpXwFav688VmzfT0oiDnK21OPSC_4quYduADE7ITMJ5xRaUtwge25sa_SyYxivtB60-Y-c5QIN3kH2JulaqRSgrmvW0cyIqnC5zAwejvW31zT21P4CY21ZrECqpVctpGaJHyMDe94MBHd3LHw"
   },
   "colour" : "red",
   "description" : "Starts by itself when your paging app's notification runs a Shortcuts automation with Handle Event in it, which needs iOS 27; on iOS 26 you start it by hand. routinerun.com/help/on-call shows how. Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -24,6 +24,13 @@
   "severalAtOnce" : true,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "inApp" : true,
+          "open" : "https://routinerun.com/help/on-call",
+          "title" : "How to set this up"
+        }
+      ],
       "description" : "The alert, not the channel it landed in. What is the check, and what value tripped it.",
       "minutes" : 2,
       "title" : "Read what actually fired"
