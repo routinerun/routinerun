@@ -5,17 +5,21 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "symbol" : "exclamationmark.circle",
       "title" : "What went out that you did not expect"
     },
     {
       "description" : "The one question that pays for itself. It is never nothing.",
+      "symbol" : "creditcard.trianglebadge.exclamationmark",
       "title" : "Anything charging you for a thing you stopped using"
     },
     {
+      "symbol" : "calendar",
       "title" : "What is due before the next one of these"
     },
     {
       "description" : "Five changes is a budget nobody keeps. One is a habit by March.",
+      "symbol" : "slider.horizontal.3",
       "title" : "One change, not five"
     }
   ],

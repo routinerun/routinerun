@@ -14,7 +14,7 @@
     ],
     "slug" : "physio-three-times-a-day",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=dZFBbtwwDEWvQmhtGE6DAsn0Au0qRdNdkQXHpm0ismhIVB1jMHcPpUnaTtFutKAeyf8_T64XLzm6gzv6TK5xA6U-8qoswYrfZwJ6odhzogRJFjrKsMOEPwl2yQ2gghqjcyR7eTHK6rCx9yD2EzfrhIVTauGLporEBJGwn99InQGhxzh8gkQKEmyQwIbPdQXwWDesc_moc48EI_YEg2yhNckBFzKtX-c9sTRXWhAG3A2JkpUDfctm6kPjktKa3OHH6S-7j142v7dQbK_CQYFT3R4xTNRAkItdGkeJWnZHWgnVZt10jVNWT2-pjRxTNePOzen_WKJewvCLWzhkJeO69uNv8LP4oe71-MfMa-kPJR2JQ1FMQfI0FxsliY3oOYGMNdl35HI0DpNFtNbgyrFwZVuAvWb0fgdM1mhOi9F3LY-4wywbsMJIXt35yeLcl6N4-xx5ypHaXkywHae0RZ4mu3gNe5vJpJ4cqrHd3eG2c-fi5Kp-c3vo_lm_v_BP51c"
+    "web" : "https://routinerun.com/r?w=1&d=fVLBjtQwDP0VK-eq6rJCguEH4ARiuaE9eFK3sTaNq8SlW43m33E6C8ysVlxycJ6f33v2yXmJsmR3cMe4kGtcT8VnnpUlWfFHIKBnyp4LFSgy0VH6DUb8RbDJ0gAqqGE0ZLKXJ0NZHVaOEcR-8mqdMHEpLXzRskNygUzowwtSAyB4zP0nKKQgyYgEVnzaRwAP-4Q51I-d90gwoCfoZU2tSU44kWn9FrbC0txoQehxM0iWRTnR98VMvWtcUZqLO_w8vbL7EGWNWwvV9iycFLjs0zOmkRpIcrFLwyBZ6-xMM6Ea111ntNt0lGg8A49LpnaI9MxHjqxVg7JGesl04Fx2q-7cnP5P4sUezciJ0_iKppCX1P_lmTgtSsbTte-viIrKvKL6cNX9WWK_W4l4JeQ2ja81cMl9DYGSLGOoydRwV6KnAjLsy_oDudyBibTU530Xdf84sw1ArwvGuAEWa7Twanb_nNo22zJZUDcOH3CDICuwwkBR3fnxrXTMiN1Bbcs8jnZc-17XQGbh5FAN23043HfuXB3e1O_uD92b9Y8X_OP5Nw"
   },
   "colour" : "blue",
   "description" : "The exercises somebody gave you, at the three times you will otherwise miss. Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -24,18 +24,22 @@
     {
       "description" : "Slowly. The point is the range, not the effort.",
       "repeats" : 10,
+      "symbol" : "figure.flexibility",
       "title" : "The first one"
     },
     {
       "repeats" : 10,
+      "symbol" : "figure.core.training",
       "title" : "The second one"
     },
     {
       "minutes" : 0.5,
+      "symbol" : "stopwatch",
       "title" : "Hold the last one"
     },
     {
       "description" : "One word is enough. Three weeks of one word is the thing a physiotherapist actually asks for.",
+      "symbol" : "face.smiling",
       "title" : "Say how it felt"
     }
   ],

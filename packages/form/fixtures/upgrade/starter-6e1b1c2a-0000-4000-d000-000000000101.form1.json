@@ -6,19 +6,23 @@
   "steps" : [
     {
       "minutes" : 1,
+      "symbol" : "drop",
       "title" : "Water, before coffee"
     },
     {
       "about" : "Neck, shoulders, hips. Long enough to count, short enough that you do it.",
       "minutes" : 3,
+      "symbol" : "figure.walk",
       "title" : "Move for three minutes"
     },
     {
       "about" : "Not the inbox. The inbox is somebody else's list of what your morning is for.",
+      "symbol" : "book",
       "title" : "Read only what you chose to read"
     },
     {
       "about" : "One. A morning that produces three is a morning that produced none.",
+      "symbol" : "target",
       "title" : "Name the one thing today is about"
     }
   ],

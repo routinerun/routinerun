@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "work",
@@ -14,33 +14,77 @@
     ],
     "slug" : "reading-somebodys-code",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZI9b9wwDIb_CqGli-Gh423pHCDAtVvRgWfTJ-Fk0RWlM4wg_72kHBeXNpstfrwvH_LVDRy5ZndyS81LJNe5hDPp_5lwDOkKwjNdeNy-CAw8WkLmWkKic03u9LVzQnfKGJ_KSxq0sORK-lhoEXf6-epGkiGHpQTWdPeNJs4ExROMYZp6eILBY7raExYYmQRW-woFhohhFggC2JIpUyqQ6R5ohSnzDJwe6xKXXu2VUOIxwN5L1TYQ3KypZbq37l9fP9SQxzjBzHJoCMgtLB1gGpvhFm9yU0ijtLfilZFowQ4rGYum8cFJTSr9iaoRAwXyd2Sr7HSsx2ePy0LJsJC1MR5r5nQ1hUwLYZG2hw9za15Zg-7jf9HvCmL1YfDA03s_hN-VxOJt2D3a3jO1SA_nA0nBGNWh0YZb4jXsTg71Z8L7vt-B59kWtnGFlWvUvpg-p0BmZceZiRRALaBnOdp5vO-7cSfDHpq2cTeLVmVnYOA3u9PGB0OxOKcdki2HRDHpuacp5PnBsOHYjDrKTZUzXCIPN_f2S494my8crcrTXZH3kabS62JWzKNEFN8fkRyuXmf7Aw"
+    "web" : "https://routinerun.com/r?w=1&d=fVTBbtswDP0VwZddAqPtMZeixS4DChRoext6oG3aFixLniTHM4L--x6lOEu6YrdENMnHx_d4LGpn3OyLfTHNfjJc7IqGQ-31FLWzeH62rPxs1cReeT5oXnaKghrJroqicrZm-b-6WfV0YOUmtqV6CAM3KvY8quBGjr223X1-3auFdFSt8zle91wPQWmrmOpejc5bfKxmG7WRL9DGhoV9qd56NKxRLkhHUtZF3eqaBOkOfRQZ4xbkuMBq6dkq9KEwhBJTWRoZ47wwNVJeUFWuWb8FVGxkbO_mqC2_zJj6blcEPrAn8xCfMWGxj35mPEaeQrH_efxE0iNjHBa0qtFti_kxFtlOnoC5cYC8yC8Aqg3pEfPKBPIxe7bxRK1qvRvB6WUephT8YR0rZ9Ar8u9YktGdNdxGRKKOZhstd0msBVqlndQoPnafEb8Bak-mBd9h6x5UGPSE9dq0uhxPQFptm5De0iYDEjKNVlhKPa4wTobWS2SzrOILFMJtUsJGjlTaZVGdn3uaoKlw3iiYW7yznXT0PDHFkDe2dR-ps7pdga8zFMJnilAiLhpL_RfPKzhbeg0ZuvbUitSvmYPEEy85mt49p0ipXjb2IgQI8LIyNVi36AzyenXVXFXJZxuoJxbfCLnQ9ihiEDMtbjZoRzbzVs0xOpu1FzgW-2Mx8Ips8N_oOunA4e_DNHl3kNnO9f8-_T_10bh6uEzcHo5F8ugPK6lUwScI4iYgMVszw8q_ERKXIGaoYpn6yblBUUdaElJsfydFz99DXTr0Fxnf4YDi4x3lpdPtzf7mBlGR2ioQGlrR8RZIt9VIjm4ur4VwuB2seyTLzQnP9vVk-2zoS5K-OE0Jwr_X0LUnJ3hmaHWOChe0Ec-fTJwsw-IYnbQglhHJSJZ4Ow0iKJKU0VHizl5JJTE-kh_KwGQu1CISXcUkOGzo7lWVt_R-nXyAQ0o5ECWmWcg3AVboyy3idddDWH8A"
   },
   "colour" : "purple",
+  "description" : "One run per review, as many at once as you have open. Asked them something? Asked: wait for them checks in each morning until they answer. That comes as a notification, so allow those when it asks.",
   "name" : "Reading somebody's code",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "Before the diff. A change that does what it claims is a different review from one that does not.",
+      "symbol" : "text.alignleft",
       "title" : "Read what they say it does"
     },
     {
       "description" : "The half most reviews skip, and the half that finds the things reading never does.",
+      "symbol" : "play",
       "title" : "Run it"
     },
     {
       "description" : "Once for what it does, once for what happens when it is wrong.",
       "repeats" : 2,
+      "symbol" : "magnifyingglass",
       "title" : "Read it twice"
     },
     {
       "description" : "Say which of it is a question and which is a request. Reviews stall on not knowing.",
+      "symbol" : "text.bubble",
       "title" : "Leave the comment you would want"
     },
     {
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "verdict",
+            "to" : "Approve"
+          },
+          "title" : "Approve"
+        },
+        {
+          "set" : {
+            "key" : "verdict",
+            "to" : "Block"
+          },
+          "title" : "Block"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Look again",
+                "step" : 2
+              },
+              {
+                "answer" : "finish",
+                "label" : "Done"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 1
+            },
+            "question" : "Did they answer your review?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Asked: wait for them"
+        }
+      ],
       "description" : "One of the three, out loud. A review that ends in nothing is the one everybody is waiting on.",
-      "readiness" : "confirm",
+      "symbol" : "checkmark.seal",
       "title" : "Say yes, ask, or block"
     }
   ],

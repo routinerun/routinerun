@@ -6,18 +6,22 @@
   "steps" : [
     {
       "about" : "So the part of you that keeps rehearsing it can stop.",
+      "symbol" : "note.text",
       "title" : "Put tomorrow somewhere you will find it"
     },
     {
       "minutes" : 10,
+      "symbol" : "fork.knife",
       "title" : "Kitchen to zero"
     },
     {
       "about" : "Somewhere that is not the bedroom, so getting it back is a decision.",
+      "symbol" : "iphone.slash",
       "title" : "Screens down"
     },
     {
       "about" : "Small counts. The day mostly was small.",
+      "symbol" : "star",
       "title" : "One thing that went right"
     }
   ],

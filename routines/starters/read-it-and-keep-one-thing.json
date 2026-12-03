@@ -14,7 +14,7 @@
     ],
     "slug" : "read-it-and-keep-one-thing",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=ZZLNjtUwDIVfxcq6uguWw4rFSCAhQDOMWCAWbus20U3jynEJ1dWVeAiekCfBSe8gflb9iXP8nWNf3MCRN3F3ro8buc6NlAcJqwZO9vONZtCwkGQQwsHDzhuUoB4QBpTxJWRS4ESgDAXP1ArCBOoJVl8PSogReoIJB4KRSzpZl4QLmfwD4QhBAdMIZ6L1UPIhzVYjvGlI9LAZyIvOZfpKgvGVvk-D3VXZyH4qrdndfb78w_3ahE0lN-XKEjErrCg4C67-BB8LwxLSppTBkxgZDcE0oHiyemmXEn1T0EJJd0CrKSzmPGh1cLvc0DRorHYez2GpdqYgWd21u_w-eTa6Cq8kcW-HfyO_Y8sB8rYsKLsB-lsSR-S8xREyGkdvsVQpCzzzQj2Pu0EzeMyQTEOOVpXxufsnCUrNUc03mx-qGf7PcG8R71WFjlBmtkRql9I-f37_UREt886C5ZbTbUodsAAWbORogDVJe5oFe8NgezSxVChpo6Fs0bmqYRbf0qRPaY22IeMf2B8Oo0fvY_FslaaQqj93_WLj35eeo5WOPJzUpnVacE5h2k10tpFnd_0F"
+    "web" : "https://routinerun.com/r?w=1&d=ZVLNjtQwDH4VK-eqB47LiQMSSAjQwooD4uC2bhtNGncdh1CNRuIheEKeBKcdYBZObdMvn78fn13PgbO4O9eFTK5xA6Ve_Kqeox2-1gTqF5IEQtjPsHGG4nUGhB5leA6JFDgSKEPBE-0AP4LOBOtcfxQfAnQEI_YEA5fY2pSICxn9PeEAXgHjACei9WCafZwMI5zVR7rPJuRZ4xJ9JcHwQt_F3u6qZLJDpTW5u8_nf3S_MmJjSTtz1RIwKawoOAmucwsfC8PiY1ZKMJOYMuq9cUCZyfCyX4r0TUELRd0ADVNYzLnX6uB6-ZC2LR0HG0tbjVC9huruw8kv1d3oJam7NOe_wI75dIP8ncMqvJKEbQc_dfSWLSZIeVlQNtM_X4M6GuEcBkhoMjtLrVJZH4kX6njYzBPDjAmiccgxqlr4o0bNZ_uYWW_VfxKvtMdQS0kWAtXg_1f20nrZKjcdSU5sMdbZZf_8-f1HFW5FNdYG7-Feq22ABbDg7gdNdo3fnmbM3tDb8o0sVarsfVKyvF3lMONvaNSHuAZbq-GJGTE-q71FES5t3bgbV--PdA5pxzLbeo4-1lDc5csN0cB9uyez4BT9uNnMydYoucsv"
   },
   "colour" : "blue",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -25,18 +25,22 @@
     {
       "description" : "Headings and the last paragraph. Two minutes here decides whether the next twenty are worth it.",
       "minutes" : 2,
+      "symbol" : "eye",
       "title" : "Skim it first"
     },
     {
+      "symbol" : "book",
       "title" : "Read it properly"
     },
     {
       "description" : "Not a summary. The thing you would say about it to somebody who has not read it.",
+      "symbol" : "text.quote",
       "title" : "Write the one sentence"
     },
     {
       "description" : "Every note here goes somewhere — a step, another routine, or away. That is what this waits for.",
       "readiness" : "nothingLeftUnplaced",
+      "symbol" : "tray.and.arrow.down",
       "title" : "Put it where you will find it"
     }
   ],

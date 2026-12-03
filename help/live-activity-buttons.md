@@ -33,6 +33,8 @@ Open the routine, then **Settings**. Under **Live Activity**, switch **Next**, *
 
 Turn Next off for a step that something else finishes, such as a shortcut writing a value.
 
+The step's buttons come in the order they are written. To change it, open the step's page and drag a button in **Buttons**, under **Group by**: **By kind**. Or hold a button, there, under **Waiting first** or on the run's card, and press **Arrange buttons…**. On a run the order is that run's own, and **Keep** writes it into the routine.
+
 A red button was marked to think about first. A small badge means the [Action button](action-button.md) may do it too.
 
 ## When it goes wrong

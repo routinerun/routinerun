@@ -6,14 +6,17 @@
   "steps" : [
     {
       "about" : "Commit, save, send the draft. Nothing sits open overnight.",
+      "symbol" : "flag.checkered",
       "title" : "Land what is half done"
     },
     {
       "minutes" : 10,
+      "symbol" : "bolt",
       "title" : "Answer anything that takes under two minutes"
     },
     {
       "about" : "The whole point: tomorrow starts with a sentence rather than a decision.",
+      "symbol" : "pencil.line",
       "title" : "Write the first line of tomorrow"
     }
   ],

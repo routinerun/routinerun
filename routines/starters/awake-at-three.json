@@ -14,7 +14,7 @@
     ],
     "slug" : "awake-at-three",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZJBa8MwDIX_ivBllxBGj70NBqMwNtgOO4wdHFttRGMr2EpCKPnvk9OuG2U3W5ae3vfwyTjueEhmayh6OrCpTLQB9f4w2SOCFZA2IWo98SAU8W2IZrupTBbss9l-nozH7BL1Qqwv5jVCb3tMwAlaTFjDTiAL9xkapHgACx1zDxwdAglQhswBp9Kru-xaiSwwqy9VsL7W5ULSFVcfiQTB8xS1t_QXRe0Eq9Ouxanc1cdS3fraFeEaXvg849GRR38FhNZmwFF95yGNNOqT4yjWCUwkLURFL0aSGtJjVnTNLu4phT_2HlfVC5Zw4JR4usv_2HmeiwtZqe0ataBVgLzSrDk06kFlzsmUakeX3hrer5F5CtWa4IVr6LoKGuuOZTBes9Egx_kG4GTsXjCVQ6A4CGptc78svzxPKDD0QPuCVBJqUDVlwigz_MwsX_ob5tBwpxOBOdZZbNL6Nw"
+    "web" : "https://routinerun.com/r?w=1&d=bZFBa9wwEIX_yqBLL8aEHPcWKIRASaE99FBykKXZ9RB5xkijNWbZ_96Rs1lM6E0aSe997-nigiSp2R0ccaSTuM6xn9D2T4t_R_AKOmZEm2epSoy_KrvDY-eK4lzc4e_FRSwh06wkduJ-Msx-xgySYcSMPbwoFJW5wIDEJ_CQRGYQDgikQAWKTLi0u-bltwmLwmpcpuBjb-ZlnQZJJj8jB0p9MhIbK2lqsH8yKUKUhU2iyTQjEwBvomHEpe0N79p9xX1pfj28ysebiIEixntuGH0BPFucUvOZznYUhNUHhYV0BDaOxpeN05bFGrFK-Uh52lOXypnKnvj7ZnQrQGWSnGX5Vv5D-GNtYLr147dPUfSWqWwBt8YGwzKZjw7bNNHtbg-_7-VGmrqt61vUmlIHgw_v7SHf67LKz-uXTBfnj4q5LSbiqmizx4frdRfxSKdqv13Uc9zlfEaFOgMdW9RW5oDmpQuyrvCpdX3bCU0i3GSyzf8B"
   },
   "colour" : "indigo",
   "name" : "Awake at three",
@@ -22,11 +22,13 @@
   "steps" : [
     {
       "description" : "On paper or here. It stops being a loop once it is somewhere that is not your head.",
+      "symbol" : "pencil.line",
       "title" : "Write down the thing you are chewing on"
     },
     {
       "description" : "It is. Nothing decided at three has ever survived contact with nine.",
       "readiness" : "confirm",
+      "symbol" : "sunrise",
       "title" : "Decide it is tomorrow's"
     },
     {
@@ -36,6 +38,7 @@
           "minutes" : 20
         }
       },
+      "symbol" : "figure.stand",
       "title" : "Get up if it has been twenty minutes"
     }
   ],

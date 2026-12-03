@@ -12,20 +12,24 @@
         }
       ],
       "description" : "Just tomorrow. The run waits for you at the top of the screen.",
+      "symbol" : "calendar",
       "title" : "Look at tomorrow"
     },
     {
       "buttons" : [
         {
+          "nextWhenDone" : true,
           "note" : "The first line of tomorrow",
           "title" : "Write it down"
         }
       ],
       "description" : "Tomorrow starts with a sentence rather than a decision.",
+      "symbol" : "pencil.line",
       "title" : "Write the first line of tomorrow"
     },
     {
       "description" : "Somewhere that is not the bedroom, so getting it back is a decision.",
+      "symbol" : "iphone.slash",
       "title" : "Phone out of the bedroom"
     }
   ],

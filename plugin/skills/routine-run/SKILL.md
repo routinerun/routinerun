@@ -66,10 +66,10 @@ THE ACTIONS, and these are the only ones — each is one word and what it is abo
 - {"addLine": {"key": "log", "text": "Done"}} — adds a line to a text value
 - {"now": "startedAt"} — sets a value to the current moment
 - {"howLong": "plankTime"} — keeps how long this step took
-- {"run": "next"} — moves the run on: next, pause, finish or stop
+- {"run": "next"} — moves the run on: next, pause, finish or stop, or to a step by its number with {"run": "step", "step": 2}
 - {"putAside": "followUp"} or {"putAside": {"days": 2, "at": "10:00", "workdays": true}} — puts this step aside and brings it back then, while the run goes on — "followUp" is the step's own followUp, a name is one of my own Not now answers, an object is a followUp said here
 - {"deadline": {"at": "17:00", "kind": "startBy"}} — gives this step a deadline counted from the press: "hours" from now, or "at" the next time it is that time ("days" on); "kind" is by or startBy, "late" skip, keep or ask, "tellMe" as for a step
-- {"checkIn": {"every": {"days": 3}, "at": "10:00", "question": "Has it arrived?"}} — asks a question about this step, or the run with "about": "run", once ("hours" or "at") or "every" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless "meanwhile" is false; "answers" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run
+- {"checkIn": {"every": {"days": 3}, "at": "10:00", "question": "Has it arrived?"}} — asks a question about this step, or the run with "about": "run", once ("hours" or "at") or "every" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless "meanwhile" is false, and a run waiting on somebody's reply says Waiting rather than Paused with "waitsOnSomebody": true; "answers" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run
 - {"webhook": {"url": "https://example.com/hook", "method": "POST", "headers": {"Authorization": "Bearer {secret:example}"}, "body": {"run": "{instance}", "step": "{step}"}}} — sends a request to a server; method is GET, POST, PUT or DELETE, POST if left out
 - {"event": {"title": "Focus", "in": 0, "minutes": 50}} — puts an event in my calendar, starting in so many minutes and lasting so many
 - {"reminder": {"title": "Send the invoice", "in": 60, "list": "Work"}} — adds a reminder to Reminders, due in so many minutes
@@ -115,7 +115,7 @@ MAKE IT WORTH HAVING. On a step somebody could get stuck on, put the one tip tha
 
 KEEP IT SMALL. Steps are instructions a person reads while doing them: short titles, one idea each, said as what to do rather than what to stop — "Phone face down on the desk", not "No phone". Most routines are four to eight steps; for a habit I am only starting, the first version is the two or three steps that matter, and it grows once I keep it. Where one thing gives way to another — screens off, out of the door — the step before says what is coming, or the step's "deadline" warns ahead with "warn": {"minutes": 5}. On a step people often miss, its "description" says what to do when it cannot be done today: "No time: the ten-minute version."
 
-GIVE EVERY STEP A "symbol", an SF Symbols name that fits what the step is — "cup.and.saucer" for tea, "shower" for a shower, "figure.walk" for a walk. A step's mark is how it is recognised at a glance on the lock screen and the watch.
+GIVE EVERY STEP A "symbol", an SF Symbols name that fits what the step is — "cup.and.saucer" for tea, "shower" for a shower, "figure.walk" for a walk. A step's mark is how it is recognised at a glance on the lock screen and the watch; without one the step is drawn as its number. Only names that exist on iOS 26: a name that does not exist draws nothing at all. Two steps side by side wear different marks.
 
 WRITE IN MY LANGUAGE: the name, every description, title, tip and note, in the language of what I wrote below — not in the language of these instructions.
 
@@ -132,19 +132,23 @@ EXAMPLES, two from routines the app ships with and one against the clock:
   "steps" : [
     {
       "minutes" : 1,
+      "symbol" : "drop",
       "title" : "Water, before coffee"
     },
     {
       "description" : "Neck, shoulders, hips. Long enough to count, short enough that you do it.",
       "minutes" : 3,
+      "symbol" : "figure.walk",
       "title" : "Move for three minutes"
     },
     {
       "description" : "Not the inbox. The inbox is somebody else's list of what your morning is for.",
+      "symbol" : "book",
       "title" : "Read only what you chose to read"
     },
     {
       "description" : "One. A morning that produces three is a morning that produced none.",
+      "symbol" : "target",
       "title" : "Name the one thing today is about"
     }
   ],
@@ -180,21 +184,25 @@ EXAMPLES, two from routines the app ships with and one against the clock:
   "steps" : [
     {
       "description" : "One line. The rounds are cheap; deciding what they are for is the part that gets skipped.",
+      "symbol" : "pencil.line",
       "title" : "Write what the four rounds are for"
     },
     {
       "description" : "Twenty-five minutes on that one thing. Anything else that comes up gets written down, not done.",
       "minutes" : 25,
+      "symbol" : "brain.head.profile",
       "title" : "Focus"
     },
     {
       "description" : "Away from it. The round after a break you skipped is the round that goes badly.",
       "minutes" : 5,
+      "symbol" : "cup.and.saucer",
       "title" : "Five off"
     },
     {
       "description" : "Fifteen minutes, and away from the desk for them.",
       "minutes" : 15,
+      "symbol" : "sofa",
       "title" : "The long one"
     }
   ],
@@ -257,6 +265,8 @@ Read before you write, and ask in the chat — one message, with choices where t
 **Starting a run.** 1) list_routines: severalAtOnce says whether a second start is a second run, startsWith lists the values its name and steps need. 2) list_runs: a routine that runs one at a time and is going is carried on, not started again. 3) Any startsWith value the chat has not given: ask — or, if they would rather answer on the phone, start with ask_first and leave it out, and Start on the phone asks. 4) start_run with values, and a name when several are going. 5) Go on with the run id the answer gives. restart only when they asked to start over.
 
 **Writing a routine.** list_routines and find_starter_routine first: offer to change one that is close, or a starter, rather than write a second. Ask only what changes the steps — a time to keep, which of their shortcuts or Home scenes, whether a step does something or only reminds, one run or several at once. Never invent tags, scenes, shortcuts or links. Then propose_new_routine.
+
+**A run for once.** A checklist for today, a test plan, an errand that will not come round again needs no routine: write it whole and start it with start_new_run, and it stays out of their routines unless they keep it. Once it has started, add_step_button puts a button on a step (putAside, deadline or checkIn), add_note a note and set_value a value; next_step, put_off_step, pause_run and stop_run move it. No step can be added from here — add_step is only for a list that stays open — so a step more is theirs to add, with the plus on the run's page.
 
 **Changing a routine.** get_routine, whole: `description` is what the routine and each step say about themselves, and `written` is the routine to edit and send back. Name steps by number and title from it. Ask only if the change reads two ways ("after step 3, or at the end?"). One step on a list: add_step. Anything else: propose_routine_change with the whole routine, "was" left as it is on every step that was there.
 

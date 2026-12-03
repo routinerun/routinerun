@@ -1,0 +1,103 @@
+{
+  "asksWhatToKeep" : false,
+  "catalogue" : {
+    "dependsOn" : [
+      "Notifications"
+    ],
+    "firstShelf" : false,
+    "group" : "making",
+    "licence" : "CC-BY-4.0",
+    "number" : 8,
+    "order" : 8,
+    "release" : 11,
+    "shortcuts" : [
+
+    ],
+    "slug" : "a-word-to-learn",
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=jVTBitswEP2VwedgdnvMpQTawlJoYLuQQ9mDbI9jEVnjSvKaEAL7Ie3P7Zf0jZ1knbSH3iTN09PMmzc6ZCbu4qYx6Um-MnfZsjYu8iIrxUkfsmVmfWW3ki2yimMZbJeseBxvgk1MhgYJFRlf0QAOsolaNj7m9JBImSlJKyHIgDinhgPtpafALbcFNjYtCKeeHMc40owLqRPOhsY6HvGV5PRFwlYSxWRCivqQvHBY0APtPNixZ1_peU6fTdlMeW0ZUEOh96BEDMyDf8_NaNBLsrUtjda1oChknANhaiSyJu2VW-E5NPCmZRS_muiTIF0TPAJB-mQ9P_bQ5gO2vf82QQ-dCaZdKv4IXGRkbdwqrX2JcAo9tI6Ju5gtfxxuNF57nh6SQF0TDPryt9RkvWoUtLQRDfFXFNlDwnKSb5DeVRTNXi8B3rDrIqEvjDKNhwiVLfVNE_bkUIaWGthUWEYkdshejOu1GuXPjsh43xbicFA2KK9MHPJCZJeXDqpVuJ1scnph09hTMz7i3iEr-pTET8WWDZe7B6_8poB-gEM3XEZVA4cJNK0R2sGdq7izfguEMwXr848nI3E1sl_Ao0vWkHqGnQx0jautt7GZgS52yo7PSERzur9b3t0Bop3ba7KV2SO3e8jQmYTStVVq27W6FsCfPcdTBz_Jtd_fXn_NDfH2-ltluaiF-tDUy8yMuaJt7zbSjkOB40zh72grRohOofGOynij2Bl-o9iEnMt1Bs7kmkAXrc6Ia62uratZXdsUDSZ8KRUVXKvzVBcHz5w-gJsycnrCprYhJkq2hfFvtIHJIXdQA6fzhFKhDo_s6qV62uxP3GmQ06rGoCxmH8vsI7r8MKX0Hj9FHaSdWMhsjfU6ExfbF0FPGoxI3gWpQTfT5b-a_vzvIeqLAhzHPw"
+  },
+  "colour" : "indigo",
+  "description" : "Write a word and what it means. It asks tomorrow whether you remember it, then less and less often while you do. Forgot starts it over, I know it ends it. Each word gets a run of its own. It asks as a notification, so allow those when it asks.",
+  "name" : "A word to learn",
+  "routineRun" : 2,
+  "runName" : "{param:word}",
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "buttons" : [
+        {
+          "note" : {
+            "text" : "The word or phrase",
+            "value" : "word"
+          },
+          "title" : "Write the word"
+        },
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "What it means, in your own words",
+            "value" : "meaning"
+          },
+          "title" : "Write what it means"
+        }
+      ],
+      "description" : "One word or phrase, and what it means in your own words. A sentence you would say it in helps more than a dictionary line.",
+      "readiness" : {
+        "value" : "word"
+      },
+      "symbol" : "character.book.closed",
+      "title" : "Which word?"
+    },
+    {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "keepAsking",
+                "label" : "Remembered"
+              },
+              {
+                "answer" : "startOver",
+                "label" : "Forgot"
+              },
+              {
+                "answer" : "finish",
+                "label" : "I know it"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 1
+            },
+            "pattern" : "lessOften",
+            "question" : "Do you remember “{param:word}”?"
+          },
+          "title" : "Ask me tomorrow"
+        },
+        {
+          "say" : "{param:meaning}",
+          "title" : "Say the meaning"
+        },
+        {
+          "run" : "keepAsking",
+          "title" : "Remembered"
+        },
+        {
+          "run" : "startOver",
+          "title" : "Forgot"
+        },
+        {
+          "run" : "finish",
+          "title" : "I know it"
+        }
+      ],
+      "description" : "Say what it means out loud before you look, then Say the meaning. The first time, Ask me tomorrow. After that it asks by itself: a day, then two, then four, while you remember it. Forgot counts from a day again.",
+      "symbol" : "brain.head.profile",
+      "title" : "Do you remember “{param:word}”?"
+    }
+  ],
+  "symbol" : "character.bubble"
+}

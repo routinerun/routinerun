@@ -14,37 +14,59 @@
     ],
     "slug" : "receipts-before-they-are-lost",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=XZHNTuwwDIVfxco6mpnLCnU3ggV3BYIlYpFpTBOR2lHiUlWjvjvOlD-xSuIc29-xz6bnxFMxnRkKLsYaciPq6xF7jFmqhRO-ckGQgAs4vSSuorrCk0TCx4lMd2VNxXcsLh3lnnrNlzKhBgVzNd3z2XisfdF6kVVu_pMwOCAWBCYtHSs0rdXQbGEOMSFEAQ1HgkX5IDjyOzhC2bha3EHm_g0vMvf9IcGJqisMTLhTUImSmqOHwMJDcTloabPa8_fPk1u0p6Zpy1kz1a9tDSQURJi5-HrRnyYRps1QpGPOXz45Y7MVRHLt9vvP0ZSJdj2P-4Ap7wuOkTyW-ovojmfQQVSUbQRTNuuL_TOrW-yjjzS0aTX1p1mXwFGdsejhGziSr21JrRQNzbhn3Fi_epuucZvu3-FwffjBuEkujlqig3OkKk4XuJq1kfxVWOACvgFh2wrMMaXGdcGuy3jipGrP_e494vy6NV0_AA"
+    "web" : "https://routinerun.com/r?w=1&d=bVPBjtpADP0VK-cobHuquKH20F52K9pb1cOQGDJiYo9mHCKE-PfaDNnN0r2B7fF7fu_lUrUceEzVujokPFd11WFuk4_imbT4QghpJIiYIGGL2qiB3IAduL1oceqdgBeYXIY9pwZ-9ix8SC72Wq4hu_PjTA2O9DlMiEcIzrZscfDUYcrg8jHDmUcQhjY4P5QtDC4EnhaDU49kS-1Bo7yNlBLeFpK5hh0qFoL0eAanPwJn0bnEo3jC7ajnfda_Iz2Xl5fokhvW-uiqYxlPmFzYyAu12pU0ohYFY67Wfy4PKv0gZeuAWBCYFNJnsFmViqdaqfqAxlXLnuy6BL1q0MBmFtXqDiK3R7yNudeGmHi9KndgQjs0n4cdB0VtlXdyWhEvwS54J311rR9p_u6Lmbp_aaEJbI6oyNoRG7qrvDTBoBO6TrXLqsGlOrkwGqoKplhvtCJS60MTdHDB7ddHOfCmVUKEiVOXb4x3owhTEXmmYWheD_j09PTl6W3l1zuzNVw8ZXFq1NWYzP2SFRiwiGtxu0Eks77ae_K5XzB8ZinHejrM-nnaxDi7z3qZzvUiMa9Xq3uQdFvT8rDqMcTVzDgv9n7X2KqOGaUEY4zV9e_jdzbfUgLDCWJSmeGDExr4hq3vjKTmzTbf4-KCupgndc3M1FVIXbFTYenwLjo7R0dLa_W_mjf0ziDw9h1OPgRDupF-XdBx25w8Tvti0PUf"
   },
   "colour" : "grey",
+  "description" : "One run per receipt, named after what it was for. Photograph it, say what it was for, and a week later Reminders asks you to claim it, so allow Reminders when it asks.",
   "name" : "Receipts, before they are lost",
   "routineRun" : 2,
+  "runName" : "{param:for}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "Into a note on this step, now, while it is in your hand. A receipt in a pocket is a receipt that has gone.",
+      "symbol" : "camera",
       "title" : "Photograph it"
     },
     {
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "What was it for, in three words?",
+            "value" : "for"
+          },
+          "title" : "Say what it was for"
+        }
+      ],
+      "description" : "The run is named after it, and so is the reminder to claim it.",
+      "readiness" : {
+        "value" : "for"
+      },
+      "symbol" : "pencil.line",
       "title" : "Say what it was for, in three words"
     },
     {
       "buttons" : [
+        {
+          "reminder" : {
+            "in" : 10080,
+            "title" : "Claim it: {instance}"
+          },
+          "title" : "Remind me in a week"
+        },
+        {
+          "run" : "finish",
+          "title" : "Not claiming it"
+        },
         {
           "inApp" : true,
           "open" : "https://routinerun.com/help/reminders",
           "title" : "How to set this up"
         }
       ],
-      "description" : "Deciding not to is a real answer and it ends the thing.",
-      "does" : [
-        {
-          "reminder" : {
-            "in" : 10080,
-            "title" : "Claim it: {instance}"
-          }
-        }
-      ],
+      "description" : "Claim it now, or press Remind me in a week. Deciding not to is a real answer and it ends the thing.",
+      "symbol" : "banknote",
       "title" : "Claim it, or decide you will not"
     }
   ],

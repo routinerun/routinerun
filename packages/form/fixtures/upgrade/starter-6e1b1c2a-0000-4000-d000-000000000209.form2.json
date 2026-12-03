@@ -1,21 +1,34 @@
 {
   "colour" : "#64D2FF",
+  "description" : "No timer: you work until you notice you have stopped, and Next writes down how long it was. After a week of these you know your own number.",
   "name" : "Work until you drift",
   "routineRun" : 2,
   "steps" : [
     {
       "description" : "No timer on this one. The clock is the thing being tested.",
+      "symbol" : "pencil.line",
       "title" : "Write what you are starting"
     },
     {
+      "buttons" : [
+        {
+          "howLong" : "stretch",
+          "onNext" : true,
+          "title" : "I've stopped"
+        }
+      ],
       "description" : "Then stop. Noticing is the skill; the timer was standing in for it.",
+      "symbol" : "brain.head.profile",
       "title" : "Work until you notice you have stopped"
     },
     {
-      "description" : "After a week of these you will know your own number, and it will not be twenty-five minutes.",
+      "description" : "That was {param:stretch} minutes. After a week of these you will know your own number, and it will not be twenty-five minutes.",
+      "symbol" : "bookmark",
       "title" : "Write down where you got to and how long it was"
     },
     {
+      "description" : "A fifth of {param:stretch} minutes, roughly.",
+      "symbol" : "cup.and.saucer",
       "title" : "Break, about a fifth of that"
     }
   ],

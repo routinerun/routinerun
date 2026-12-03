@@ -16,18 +16,22 @@
         }
       ],
       "minutes" : 5,
+      "symbol" : "figure.walk",
       "title" : "Walk to warm up"
     },
     {
       "minutes" : 1,
+      "symbol" : "figure.run",
       "title" : "Run"
     },
     {
       "minutes" : 1.5,
+      "symbol" : "figure.walk",
       "title" : "Walk"
     },
     {
       "minutes" : 5,
+      "symbol" : "lungs",
       "title" : "Walk until your breathing is back"
     }
   ],

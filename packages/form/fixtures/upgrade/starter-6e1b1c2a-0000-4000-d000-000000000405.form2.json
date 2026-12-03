@@ -1,6 +1,6 @@
 {
   "colour" : "#64D2FF",
-  "description" : "Writes each glass to Health, which asks the first time it does.",
+  "description" : "Writes each glass to Health, which asks the first time it does. At 10:00 and 15:00 it offers itself as a notification, so allow those when it asks.",
   "name" : "A glass of water",
   "routineRun" : 2,
   "steps" : [
@@ -20,6 +20,7 @@
           }
         }
       ],
+      "symbol" : "waterbottle",
       "title" : "Drink it"
     }
   ],

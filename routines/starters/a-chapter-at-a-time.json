@@ -1,4 +1,5 @@
 {
+  "asksWhatToKeep" : false,
   "catalogue" : {
     "dependsOn" : [
       "Notifications"
@@ -13,29 +14,78 @@
 
     ],
     "slug" : "a-chapter-at-a-time",
-    "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=XZBPa8MwDMW_itCuZrCyweitlJ52GOSyw9hBidXYNLGC_7QLId99cgZj28lGetL76S3YySAl4h7vDrvnx6cTGi2NnBopwR568gH3C9I5c6wfS3PC_cO6GrScuuin7EUleKxD0FJ3gewYAn9mULGBkSmVyBbOUcatp2WYpQB1udAwzBCZ7L0aBxpZVx2gczSpIVAGguy1ajBKyT5wU9RtZzBlnpTkffnH8cI8gde5pKNXGgpDpybqf_xeaoCCVQ6fIGWZlJl96KuPq28Fc3RlyAJnr0qqGVS67PNQ8d4cR950vWSV4WqWn2ajp2yFv1SnIKV3declyM2AD2o4MynNzbGGErdkWpEL3Cp6mHW72N--r4Fh0ASAWo1Cb8T1Q3OYx1YGbddZXL8A"
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=fVRNa9wwEP0rg3rooa4PaQrFl2ULCZRCUkIgh9KDbM_GYm3JSHJcs-S_943s3cSbtrCwlubzvXmjg9JhHx4aHe_dd-ZeFTvdBs5U5Vo3eFWod9uLL5efr1Smag6VN300zuL-1jL5wdLOeWJdNVQ6t89IU9XoPrInHXGIpuOcrsR-vN-jTCATA7nRUmssZxQclRPFholtnf4ldePaOqTTiE9OFXK6d53z3o1UemMfZ7vl3_FUoNTVXqqLIeiOUxMvbrWekASIqXIdB9L4kXXR7EylBVxqR7ctSsTGBanOFg2TUJWDCIukYGD7FiqMztcsvBl7m74y5d1g66CKg6qQlWsYl0AYd951qrjIVGzg99io4tNzCokg5m6wyQYybuaah1573RXCxDOiAz-x1-023toK5ugHjC5EEKyKn4ezid0vtJpAcyNHzufJAXQcXTqAEc_pBP8E2bOu0VBIMJ50O0gz4qrQbZi60rXLRcjRUgSVLcKiia14PjRmUcgGAeeNiZQWRjKCnDCRnU5_kxvokWNOWxpBLEVHLZLQ0IvSRDtyVbl-IjC2oR8eLdIH0lCRrut5aPAUSnL6FvGhJ4jPAjdoSIJSZwBetX0H1KnfcojR2ZlUSIWXplMDukTpOd8CIn-N3Js4i0-cUzKR3VdoVKhssGRIe3F5UtW1E-V9HHph1osAlEbJhv2d6OhV6uMipKT_9dzO11A5nH-db_KVFeEJkXs4ZMKOpok1hjE2eg2NRh1ke7AQx_JZYvvNFgq9p0XEYV7CJSana2NNaLg-CXBDNwhfTaNnW5k2T8S9gDkj3sR_TUheNapNnVTU6T2T28F9s9IlXMSMRQcH8W_sQM7TEdX7MJcGHlR_4hmas3jjpC2A4_Qgrt-sF4Zk_eb3LynCrfFGISBpsmrx7qxmvUqY2lyL9vkP"
   },
   "colour" : "#A2845E",
-  "comesRoundAgain" : {
-    "after" : {
-      "days" : 1
-    }
-  },
-  "description" : "Comes back the next day, measured from the day you actually read.",
+  "description" : "One run for each book, a chapter at a time. Each chapter keeps its own line, so by the end the run holds the whole book. Tomorrow brings the next chapter back at the same time the next day. That comes as a notification, so allow those when it asks.",
   "name" : "A chapter at a time",
+  "order" : "inOrder",
+  "rounds" : {
+    "called" : "chapter",
+    "from" : 2,
+    "through" : 3
+  },
   "routineRun" : 2,
+  "runName" : "{param:book}",
+  "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "Keep it as a value called Chapter, and this stops being a thing you have to find again.",
-      "title" : "Where you got to"
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "Which book?",
+            "value" : "book"
+          },
+          "title" : "Type the title"
+        }
+      ],
+      "description" : "The run is called by the book, so two books are two runs.",
+      "readiness" : {
+        "value" : "book"
+      },
+      "symbol" : "books.vertical",
+      "title" : "Which book?"
     },
     {
+      "description" : "One chapter, or as far as you get. A word to look up, a line to copy out? Press + and add it as a step. It stays in this book.",
+      "symbol" : "book",
       "title" : "Read"
     },
     {
-      "description" : "Enough to know, in a year, whether the book was any good.",
+      "buttons" : [
+        {
+          "note" : "One line about this chapter.",
+          "title" : "Write the line"
+        },
+        {
+          "comeBack" : {
+            "hours" : 24,
+            "name" : "Follow-up"
+          },
+          "run" : "anotherRound",
+          "title" : "Tomorrow"
+        },
+        {
+          "run" : "anotherRound",
+          "title" : "Another now"
+        }
+      ],
+      "description" : "Enough to know, in a year, what this chapter was. Then Tomorrow, and the next chapter is back at this time tomorrow. Finished the book? Next.",
+      "symbol" : "pencil.line",
       "title" : "One line about it"
+    },
+    {
+      "buttons" : [
+        {
+          "note" : "What did you make of it?",
+          "title" : "What you thought"
+        }
+      ],
+      "description" : "Every chapter's line is above this one. One more for the whole book, and the run keeps the lot.",
+      "symbol" : "text.book.closed",
+      "title" : "The whole book"
     }
   ],
   "symbol" : "book"

@@ -1,32 +1,41 @@
 {
   "colour" : "grey",
+  "description" : "One run per receipt, named after what it was for. Photograph it, say what it was for, and a week later Reminders asks you to claim it, so allow Reminders when it asks.",
   "name" : "Receipts, before they are lost",
   "routineRun" : 2,
+  "runName" : "{param:for}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "Into a note on this step, now, while it is in your hand. A receipt in a pocket is a receipt that has gone.",
+      "symbol" : "camera",
       "title" : "Photograph it"
     },
     {
+      "description" : "The run is named after it, and so is the reminder to claim it.",
+      "symbol" : "pencil.line",
       "title" : "Say what it was for, in three words"
     },
     {
       "buttons" : [
         {
+          "reminder" : {
+            "in" : 10080,
+            "title" : "Claim it: {instance}"
+          },
+          "title" : "Remind me in a week"
+        },
+        {
+          "run" : "finish",
+          "title" : "Not claiming it"
+        },
+        {
           "open" : "https://routinerun.com/help/reminders",
           "title" : "How to set this up"
         }
       ],
-      "description" : "Deciding not to is a real answer and it ends the thing.",
-      "does" : [
-        {
-          "reminder" : {
-            "in" : 10080,
-            "title" : "Claim it: {instance}"
-          }
-        }
-      ],
+      "description" : "Claim it now, or press Remind me in a week. Deciding not to is a real answer and it ends the thing.",
+      "symbol" : "banknote",
       "title" : "Claim it, or decide you will not"
     }
   ],

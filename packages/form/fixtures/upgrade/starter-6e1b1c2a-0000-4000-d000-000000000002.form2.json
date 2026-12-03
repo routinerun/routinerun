@@ -5,17 +5,21 @@
   "steps" : [
     {
       "description" : "Including the ones that fixed themselves. Those are the ones that come back.",
+      "symbol" : "list.bullet",
       "title" : "List what fired this shift"
     },
     {
       "description" : "With where you got to, not just that it is open.",
+      "symbol" : "tray.full",
       "title" : "Say what is still open"
     },
     {
       "description" : "A silence nobody knows about is an outage nobody sees.",
+      "symbol" : "bell.slash",
       "title" : "Name anything you silenced"
     },
     {
+      "symbol" : "hand.thumbsup",
       "title" : "Confirm they have it"
     }
   ],

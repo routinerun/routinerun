@@ -5,6 +5,7 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "symbol" : "stove",
       "title" : "Windows and the hob"
     },
     {
@@ -20,9 +21,11 @@
           "scene" : "Leave Home"
         }
       ],
+      "symbol" : "house",
       "title" : "Set the house to leave"
     },
     {
+      "symbol" : "key",
       "title" : "Keys, wallet, phone"
     }
   ],

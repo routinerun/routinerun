@@ -5,22 +5,27 @@
   "steps" : [
     {
       "description" : "Once, now, so it is not a surprise on Tuesday.",
+      "symbol" : "calendar",
       "title" : "Look at the week as it stands"
     },
     {
       "description" : "One. A week with three most-important things has none.",
+      "symbol" : "target",
       "title" : "Name the one thing that matters"
     },
     {
       "description" : "A block in the calendar, not an intention. If there is nowhere to put it, something else has to go.",
+      "symbol" : "clock",
       "title" : "Find where it will actually happen"
     },
     {
       "description" : "Sending it tonight buys you their Monday. Sending it Monday buys you their Wednesday.",
+      "symbol" : "person.2",
       "title" : "Deal with anything that needs somebody else"
     },
     {
       "description" : "The rest of the evening is not preparation. Planning past this point is just working on Sunday.",
+      "symbol" : "hand.raised",
       "title" : "Then stop"
     }
   ],

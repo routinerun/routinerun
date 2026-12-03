@@ -14,7 +14,7 @@
     ],
     "slug" : "closing-the-day",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=XZBNSwNBDIb_ShivpaiIh3oSpSCIBxE8iIfpbNYJnU1KJutQSv-72dbvyxwmyfN-7EKSIqOGRTi5vLg9Xy7DLHRYk9LGSNj_76yC0YBaQTGmDFsZoZFliJCidldQ0UAYwQRaXONhgXqwjLDJ06BRKbBC6GNC6KTx3FU4Duj4myKV-O2w3cWtD1RGI8bH0dXPZ6EabmpYvOz--bqRYSCbQY3v6C9yd2Ro7G0OD2J5wlZy-7JBBnlHZXrLNokbWZnU76OftRwNqEKOpXd7jGE_24WBeDR05bPTn_1rrg0VIm-PeJtOzUNXGLnziTWBr8uJ8tfzkxtsWYoXI8S28MoGUZUG1aK6089ePY0he1kaPZNOMuzfHSaqTvqd4FnJ8JC8J60GxasD6b_JYf_qHW6HlRTfThnTeoi6nifS5ID9Bw"
+    "web" : "https://routinerun.com/r?w=1&d=XZFNaxtBDIb_iphezZKG0oN7KimBQOmhFHooOSizWo_wrGQ02gzG-L9H67TB6WUO884-78eeUtaqi6Vt-vD507fb-_u0SSO1bHxwVon7B2_gPJM1MMJc4KgLdPYCCBlt_AKNHFQIXKHjni4PeAIvBIeyCp1rhSeCCTPBqF2GcBGcKfB3VRvL7vJ6xGMIpouz0M8l3G83qTkdWtr-Of2X607nmX0DDZ8pTpLxlWE4-QA_1MuKbRzx9UAC-kwmvCu-mrfj_KQ1KFPF3ZAL5T0ZjaE4e11zfccA9oIO3KBgnSK4UDpvTmlmWZwi08ebK1KcfvX9V2mdDFCOr0F8RXnM02CRMRTvCv9IK_V9u19RpRetMaGy-DbGndVMOzRHi05__0D0dpKY1TDa22ojcT1S5hakd11jhcx1qDHuVdDfxk6X6Sa25rDKoNObYTo_XjEuU81o-yGz5QCcXwA"
   },
   "colour" : "#64D2FF",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -23,14 +23,17 @@
   "steps" : [
     {
       "description" : "Commit, save, send the draft. Nothing sits open overnight.",
+      "symbol" : "flag.checkered",
       "title" : "Land what is half done"
     },
     {
       "minutes" : 10,
+      "symbol" : "bolt",
       "title" : "Answer anything that takes under two minutes"
     },
     {
       "description" : "The whole point: tomorrow starts with a sentence rather than a decision.",
+      "symbol" : "pencil.line",
       "title" : "Write the first line of tomorrow"
     }
   ],

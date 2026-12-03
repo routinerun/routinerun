@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "home",
@@ -14,24 +14,28 @@
     ],
     "slug" : "when-something-breaks",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fVPBbtswDP0Vwmcjhx2z04Ch2KXr0BboYdiBtulYiCx6EhXXKPrve1LaLeuKHRLIIvn4-B711PTqNcdm3xyibE3bDJL66BZzGnB5E4RiDrRIJJtcOOCfjbqoR2kp8CwD8WiIOtvRNR8FBxqUZo2ypzU6E5QIvgfxxGGgJNExjolO7LMk0kBXDoG1IKPapZo36Urqh5aSVoSVY-RgWw2Wi569p4lPtcHc1vslW42FPHcgpSNQVU44ju4RvRBLUjpWqr9RQIapy2YadtCgzIXhHyYJ6D7LefIuCh8TwlGzuSC3GQp9aJtU8Nl_spvQo8xiFlyaLKnZf396I-hXXVvqZIQ8ILx1OmxkmnvwqhLeTxjfVaKgKWe5B-kdYFBALqQMGXoQ9-zmwtac-UL326Smh8jLBKTmuX3b-oGtSjK2tOj6eixz90dB6yv3WMbsMXAiX5I_Ulow9FCuwaka1GuydNn2znQpth3ErCSuGpO80_66bED7Yn8LMIiLMrjqTjLs6Av7sRh2toihTzIHb3IYwJX_-B-0quYVOzhQXi7J_GeRkHVeuGb_1NR1RH5T7CuEyvn5X9J3vAHO9VNxRmDEyNlXZO9OdVpnRW6CofjliEUPNqXXJQ0UZfHcVwWtOL7ydkn4c7V2X9azfcnFwwIY8OUV_R0173UAUCX1M0uWSoDJIiMPrzVhx8FyFsa-QCYXaBU5nokl42jpbMGmmSLoXZL6-3EAuNI672SEG83zD-i2zZ0W3dYoAQIBeAeGsg7FUOT8Ag"
+    "web" : "https://routinerun.com/r?w=1&d=fVVdi9w2FP0rFz-bYVsoBfehlJTQQJIt2UAopQ_X9vVYjCy5kjxes-x_77nS7MSzDXmYQSPdz3POvfNUdd76JVRNdQyyVXXVS-yCmZPxDpf3TigsjmYJlEbjjvjmRG3wJ6nJ8SQ98ZDwalJDD4lDIo6nSOvV7EAf-CR4p97T5IM0tAaTBJEEv3uxxK6nKMEwjpHObBeJ5B29NXjIkeBtYrYb_Ure9jVFnyOsHAK7tOVHvejYWhr5nBNMdb6fl5Tf3DK1qNUPiOrljONgHpELb1E0Yy71GgXFMLVLSt4dAI22C0y-jOKQfZICSBuETxHPwS_JOPm0ALgf8XNxH4vD08yBp-YrJM-wjpqe7W_p3nUwSmERXCaZY9X8_fSKho9-ramVAeihn631_UbJLx3KBjQH-jwCHZP7QBdSSOqlMwgDBzIuLkCpQ1-WzaTNxG1qvUXsDkUGxk0yyWq5f44--WPgeUTs6rl-XcwXThnDoabZry9HBao7CYp5ax4Vlw4IRbJq_AvFGSj1em0u2uh8TPGmkBFMHQKbKP2umofkZ6X_KCmp_-pDlG9U9UGVVF9kVCMHSIIb1GHO0h_oD7aDEl-oZgAZkwHHi-vRAn_VkfMZXutBVE_LfFPjxEdnhg2FHC3HuKvzO1qFVdF01TxVWfGwzxLQWvX8rP0UoRX6oyQ1PmEkm0qJjNolsvmc6hEA7DI_vhD1XbdPMlvuZO96uXpxDyrdajDOxHHX2nsgSKtJRQ__vN4RD7yhcdONqkOB7AZebMbAmnOmrLgS5IvPEjD1Lo3xZWIdhVxGVkdSfa-8Hej9rbO4vuhb19EoQW54AXl-PSTg6Y5WDq2Kfd_C73kWGh33-pIO-wv12JveXrGA-epO75xCyi2mG4EUorpiFyH8YlTOe9wst5nivyTqmgoJgtbQV0sd853dm5Fj2VZVWQFV85PCzJrwh7vm7g73ui42raTnDYl_Bov_QlIXDt4VbP6_aS75f0WElU2K9-4Bc6kKLztnJ4Y32i21jC_jdCJETt-g-7PvlR6lGgUskmllSoFhh_-JiDUK7idh7BxMEGJppEJ31H-IWKZz8wsFUJxjOcpgw7q-bnJlOhetm1nhuaF8HrHpdhTfrm7UVKSdV2LAjOdWrt5rECjkoCsHzcna65qAzX8"
   },
   "colour" : "grey",
-  "description" : "One run per thing that broke, named after it. Make it do more: write the model and serial as values on Find what it is and how old, so the warranty and the call have them, and put the number of whoever fixes these on Make the call as a button.",
+  "description" : "One run per thing that broke, named after it: Start asks what broke. Make it do more: write the model and serial as values on Find what it is and how old, so the warranty and the call have them, and put the number of whoever fixes these on Make the call as a button.",
   "name" : "When something breaks",
   "routineRun" : 2,
+  "runName" : "{param:what broke}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "Now, before anybody touches it. This is the one that decides an insurance claim.",
+      "symbol" : "camera",
       "title" : "Photograph it"
     },
     {
       "description" : "Water off, power off, a bucket. Fixing comes later; spreading is what costs.",
+      "symbol" : "hand.raised",
       "title" : "Stop it getting worse"
     },
     {
       "description" : "Model, serial, when it arrived. Half of these are still under a warranty nobody looked up.",
+      "symbol" : "magnifyingglass",
       "title" : "Find what it is and how old",
       "values" : {
         "model" : "",
@@ -39,11 +43,58 @@
       }
     },
     {
-      "description" : "Say which. The default is living with it for four months and then replacing it anyway.",
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Fix"
+          },
+          "title" : "Fix it"
+        },
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Replace"
+          },
+          "title" : "Replace it"
+        },
+        {
+          "run" : "finish",
+          "title" : "Live with it"
+        }
+      ],
+      "description" : "Say which. The default is living with it for four months and then replacing it anyway. Living with it ends the run here.",
+      "symbol" : "arrow.triangle.branch",
       "title" : "Decide: fix, replace, or live with it"
     },
     {
-      "description" : "Today. The queue for a tradesperson is measured in weeks and starts when you ring.",
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "finish",
+                "label" : "Yes, sorted"
+              },
+              {
+                "answer" : "step",
+                "label" : "Chase them",
+                "step" : 5
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 7
+            },
+            "question" : "Is the {param:what broke} sorted?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check back in a week"
+        }
+      ],
+      "description" : "Today. The queue for a tradesperson is measured in weeks and starts when you ring. Then check in, and the run waits on them.",
+      "symbol" : "phone",
       "title" : "Make the call or place the order"
     }
   ],

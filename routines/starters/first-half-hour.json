@@ -14,7 +14,7 @@
     ],
     "slug" : "first-half-hour",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=bZJBi9wwDIX_ivCllzBM20NheuqlUNhuYSn0UObg2EpsxrGCLDcNQ_57FbMzLWUuQThP0vf8fDWOElU2J0Ns84imMx6L4zhLpKzHX6SAxAm5AKN1AVaqsEQJYMFZ9h-hoABlBCFY7AWbIA4gAWEO-48lpgQ9wmAdgqclH3RLthPq-M-Ri0CwaYCwc3SGqUrM-FJ1-7vOFMG5mNPPq5liroJav-2MREl7-w8ryJ0OH4gRHA0Dotm6638mntFdOii6IXl10kGIcznAE-URMFMdw07vqGZpMpb7cbDSHHmCKDv4HeP9X4yv9EvtEaucEeEmeQBC0i4m5p5-H-D7rYRYoNCEPfkVMBV8UyBFvRkaYHlFYJiIc1RkFeuyHeYG8ILWawhpvavBBSotFI3NP0D5lvEAn-4zm9GZyVeH5dWH7rEPBR6yBvsvwLPG2Zy1lxBaA3m7thm9Rmq2s4a5Tj0llZeaOZb9tQnHcdRMWsRLQEW7GiuqOX44HY-qWBAvOmlXmEnRtadiO_d7Hap-B47mvG3n7Q8"
+    "web" : "https://routinerun.com/r?w=1&d=bVLBqtwwDPwV4UsvIWzbQ2F76qVQaF_hUeih7MGJldisYwVZbhqW_HsV817Ylr0Eo4w0M9LcTE-RCpuzIbZpRNMYh7nnMEugpOUvkkHChJyB0fYeViqwBPFgobfsPkJGAUoIQrDYK1ZAGEA8wuz3H0uIETqEwfYIjpbUKkuyE-r4z4GzgLdxAL_raAxTkZDwuSj7u8ZkwTmb86-bmUIqgvp-q9V16ihqv2OatUmCxH3cTyvIjZINxAg9DQOi2Zrbf6aesL82kJUxOnXWgA9zbuErpREwURn97qankqTCWI6yt1IdOoIgu5FD1vs7WUMYC2O72Hi9U_eNfusWiHUKI8Jr5wN9JHV_IXX0p4Ufr08IGTJN2JFbAWPGNxli0AXSAMuLMoaJOAV1omAl2zUeujqie0HPaJ3eLq5HN_Secr2lXts9kPY9YQufDo66j5nJlR7ziy_ltQ8BDpLm4R9BYnlEuZP0pLmo3mukfB1Bzq51aqfZMNvlrj-XxCHvsRUO46jHrFlZPKrYm7GimNOH8-mkiAXxqpN2hJnUjPYUrHW3v33R78DBXLbtsv0F"
   },
   "colour" : "orange",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -23,19 +23,23 @@
   "steps" : [
     {
       "minutes" : 1,
+      "symbol" : "drop",
       "title" : "Water, before coffee"
     },
     {
       "description" : "Neck, shoulders, hips. Long enough to count, short enough that you do it.",
       "minutes" : 3,
+      "symbol" : "figure.walk",
       "title" : "Move for three minutes"
     },
     {
       "description" : "Not the inbox. The inbox is somebody else's list of what your morning is for.",
+      "symbol" : "book",
       "title" : "Read only what you chose to read"
     },
     {
       "description" : "One. A morning that produces three is a morning that produced none.",
+      "symbol" : "target",
       "title" : "Name the one thing today is about"
     }
   ],

@@ -103,13 +103,21 @@
                   "additionalProperties" : false,
                   "properties" : {
                     "kind" : {
-                      "description" : "Asked for with these words as the prompt, or written with them. Left out, asked.",
+                      "description" : "Asked for with these words as the prompt, written with them, somebody picked from Contacts (their name kept under value, their number and address as phone and email), asked with the phone's model offering to write it from a line, written by the phone's model from these words as its prompt (model: the answer kept under value, or as a note), or a picture Image Playground makes from them (picture: kept as a note). Left out, asked.",
                       "enum" : [
                         "asked",
-                        "written"
+                        "written",
+                        "contact",
+                        "helped",
+                        "model",
+                        "picture"
                       ]
                     },
                     "text" : {
+                      "type" : "string"
+                    },
+                    "value" : {
+                      "description" : "Asked only: the run value the answer is kept under, so {param:…} can say it later. Left out, a note.",
                       "type" : "string"
                     }
                   },
@@ -186,14 +194,18 @@
           "type" : "object"
         },
         {
-          "description" : "moves the run on: next, pause, finish or stop",
+          "description" : "moves the run on: next, pause, finish or stop, or to a step by its number with {\"run\": \"step\", \"step\": 2}",
           "properties" : {
             "run" : {
               "enum" : [
                 "next",
                 "pause",
                 "finish",
-                "stop"
+                "stop",
+                "step",
+                "anotherRound",
+                "keepAsking",
+                "startOver"
               ]
             }
           },
@@ -298,7 +310,7 @@
           "type" : "object"
         },
         {
-          "description" : "asks a question about this step, or the run with \"about\": \"run\", once (\"hours\" or \"at\") or \"every\" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless \"meanwhile\" is false; \"answers\" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run",
+          "description" : "asks a question about this step, or the run with \"about\": \"run\", once (\"hours\" or \"at\") or \"every\" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless \"meanwhile\" is false, and a run waiting on somebody's reply says Waiting rather than Paused with \"waitsOnSomebody\": true; \"answers\" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run",
           "properties" : {
             "checkIn" : {
               "properties" : {
@@ -310,16 +322,55 @@
                 },
                 "answers" : {
                   "items" : {
-                    "enum" : [
-                      "now",
-                      "later",
-                      "last",
-                      "skip",
-                      "resume",
-                      "pause",
-                      "next",
-                      "finish",
-                      "stop"
+                    "anyOf" : [
+                      {
+                        "enum" : [
+                          "now",
+                          "later",
+                          "last",
+                          "skip",
+                          "keepAsking",
+                          "startOver",
+                          "resume",
+                          "pause",
+                          "next",
+                          "finish",
+                          "stop"
+                        ]
+                      },
+                      {
+                        "additionalProperties" : false,
+                        "properties" : {
+                          "answer" : {
+                            "enum" : [
+                              "now",
+                              "later",
+                              "last",
+                              "skip",
+                              "keepAsking",
+                              "startOver",
+                              "resume",
+                              "pause",
+                              "next",
+                              "finish",
+                              "stop",
+                              "step"
+                            ]
+                          },
+                          "label" : {
+                            "description" : "What the answer is called on the card, in place of the word's own.",
+                            "type" : "string"
+                          },
+                          "step" : {
+                            "description" : "For \"step\": the step of the run it goes back to, counted from 1.",
+                            "type" : "integer"
+                          }
+                        },
+                        "required" : [
+                          "answer"
+                        ],
+                        "type" : "object"
+                      }
                     ]
                   },
                   "type" : "array"
@@ -328,7 +379,35 @@
                   "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
                   "type" : "string"
                 },
+                "atTheEnd" : {
+                  "additionalProperties" : false,
+                  "description" : "What happens when endsAfter runs out with nobody answering. Left out: comesBack, the step or the run back in hand.",
+                  "properties" : {
+                    "answer" : {
+                      "description" : "For \"answer\": which of its answers, counted from 1.",
+                      "minimum" : 1,
+                      "type" : "integer"
+                    },
+                    "does" : {
+                      "enum" : [
+                        "comesBack",
+                        "markLate",
+                        "answer",
+                        "stop"
+                      ]
+                    }
+                  },
+                  "required" : [
+                    "does"
+                  ],
+                  "type" : "object"
+                },
                 "days" : {
+                  "type" : "integer"
+                },
+                "endsAfter" : {
+                  "description" : "Beside every: stops asking after so many asks. Left out, it asks until it is answered.",
+                  "minimum" : 1,
                   "type" : "integer"
                 },
                 "every" : {
@@ -357,11 +436,37 @@
                 "meanwhile" : {
                   "type" : "boolean"
                 },
+                "pattern" : {
+                  "description" : "Beside every: how the gap changes. lessOften doubles it after each Not yet, up to a month, and asks again after the same gap when nobody answers; moreOften halves it after each ask.",
+                  "enum" : [
+                    "same",
+                    "lessOften",
+                    "moreOften"
+                  ]
+                },
                 "question" : {
                   "type" : "string"
                 },
                 "quietly" : {
                   "type" : "boolean"
+                },
+                "tellMe" : {
+                  "description" : "How it reaches you. Left out: a card each time. calendar: each ask an event in the day. reminders: the next ask waits in Reminders. alarm: every ask rings, in the alarm hours set on the phone.",
+                  "enum" : [
+                    "notification",
+                    "calendar",
+                    "reminders",
+                    "alarm"
+                  ]
+                },
+                "waitsOnSomebody" : {
+                  "type" : "boolean"
+                },
+                "when" : {
+                  "description" : "\"ask\": the day and time are picked when it is pressed. With every beside it, it asks then and on that rhythm after; without, once, then.",
+                  "enum" : [
+                    "ask"
+                  ]
                 },
                 "workdays" : {
                   "type" : "boolean"
@@ -1478,6 +1583,34 @@
               "description" : "The Action button may press it too, with nobody looking.",
               "type" : "boolean"
             },
+            "comeBack" : {
+              "description" : "With {\"run\": \"anotherRound\"}: once the new round is in hand, the run is put down until then. {\"hours\": 24} is the same time tomorrow.",
+              "properties" : {
+                "alarm" : {
+                  "type" : "boolean"
+                },
+                "at" : {
+                  "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
+                  "type" : "string"
+                },
+                "days" : {
+                  "type" : "integer"
+                },
+                "hours" : {
+                  "type" : "number"
+                },
+                "name" : {
+                  "type" : "string"
+                },
+                "soonerIf" : {
+                  "type" : "string"
+                },
+                "workdays" : {
+                  "type" : "boolean"
+                }
+              },
+              "type" : "object"
+            },
             "inApp" : {
               "description" : "Beside \"open\" only: an https page opens over the step, and closing it comes back to the step. Left out, it opens in Safari.",
               "type" : "boolean"
@@ -1485,11 +1618,27 @@
             "label" : {
               "type" : "string"
             },
+            "nextWhenDone" : {
+              "description" : "The step moves on once this has done its job: a message or mail it opens is sent, or what it asks for is kept.",
+              "type" : "boolean"
+            },
             "onNext" : {
               "type" : "boolean"
             },
             "pass" : {
               "$ref" : "#/$defs/pass"
+            },
+            "step" : {
+              "description" : "With {\"run\": \"step\"}: the number of the step the run goes to.",
+              "minimum" : 1,
+              "type" : "integer"
+            },
+            "then" : {
+              "description" : "What else the press does, after this, in order: [{\"run\": \"pause\"}].",
+              "items" : {
+                "$ref" : "#/$defs/action"
+              },
+              "type" : "array"
             },
             "title" : {
               "type" : "string"
@@ -1809,9 +1958,129 @@
             "waitsFor"
           ],
           "type" : "object"
+        },
+        {
+          "additionalProperties" : false,
+          "properties" : {
+            "value" : {
+              "pattern" : "\\S",
+              "type" : "string"
+            }
+          },
+          "required" : [
+            "value"
+          ],
+          "type" : "object"
+        },
+        {
+          "additionalProperties" : false,
+          "properties" : {
+            "asks" : {
+              "pattern" : "\\S",
+              "type" : "string"
+            }
+          },
+          "required" : [
+            "asks"
+          ],
+          "type" : "object"
+        },
+        {
+          "description" : "Several, every one of them holding, in the order they are checked.",
+          "items" : {
+            "anyOf" : [
+              {
+                "enum" : [
+                  "confirm",
+                  "confirmSaying",
+                  "nothingLeftUnplaced",
+                  "whileFocusIsOn"
+                ]
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "notBefore" : {
+                    "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "notBefore"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "after" : {
+                    "additionalProperties" : false,
+                    "minProperties" : 1,
+                    "properties" : {
+                      "days" : {
+                        "type" : "number"
+                      },
+                      "hours" : {
+                        "type" : "number"
+                      },
+                      "minutes" : {
+                        "type" : "number"
+                      }
+                    },
+                    "type" : "object"
+                  }
+                },
+                "required" : [
+                  "after"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "waitsFor" : {
+                    "pattern" : "\\S",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "waitsFor"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "value" : {
+                    "pattern" : "\\S",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "value"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "asks" : {
+                    "pattern" : "\\S",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "asks"
+                ],
+                "type" : "object"
+              }
+            ]
+          },
+          "minItems" : 1,
+          "type" : "array"
         }
       ],
-      "description" : "What Next waits for before it moves on."
+      "description" : "What Next waits for before it moves on: {\"value\": \"name\"} until that value is said, {\"asks\": \"Did you send it?\"} for the question the first Next asks, the second going. A list for several: [{\"value\": \"draft\"}, {\"asks\": \"Sent it?\"}]."
     },
     "step" : {
       "properties" : {
@@ -2527,6 +2796,10 @@
     "rounds" : {
       "description" : "Steps that go round, by number, counting from one. No \"repeats\" is until I have had enough.",
       "properties" : {
+        "called" : {
+          "description" : "What one lap is called in the steps' names: \"chapter\" makes \"Read · chapter 3\". Left out, \"round\".",
+          "type" : "string"
+        },
         "from" : {
           "minimum" : 1,
           "type" : "integer"

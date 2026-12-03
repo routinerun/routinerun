@@ -160,7 +160,7 @@ Reads are answered by the phone, so they need it reachable; a phone that does no
 
 | Tool | What it does |
 |---|---|
-| `how_to_write_a_routine` | The form the app reads, from [llms-routine.txt](https://routinerun.com/llms-routine.txt): its fields and actions, and what a routine that works in the app has. With `part: "examples"`, three routines in the form and the shortcuts the app adds in one tap |
+| `how_to_write_a_routine` | The form the app reads, from [llms-routine.txt](https://routinerun.com/llms-routine.txt): its fields, the words its actions are, and what a routine that works in the app has. With `part: "actions"`, what each action takes and the shortcuts the app adds in one tap; with `part: "examples"`, three routines in the form |
 | `routine_link` | Checks a routine in that form and returns a `routinerun.com/w?d=…` link that opens it on the app's review screen |
 | `find_starter_routine` | The routines the app ships, found by words, each with its `description`, its steps and a link that adds it |
 

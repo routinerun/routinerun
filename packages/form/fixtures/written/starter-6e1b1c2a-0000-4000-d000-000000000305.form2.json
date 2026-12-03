@@ -6,32 +6,41 @@
   "steps" : [
     {
       "description" : "The bin included. A week is long enough for all of it and you will not be here to notice.",
+      "symbol" : "refrigerator",
       "title" : "Empty what will go off"
     },
     {
       "description" : "Decide which. Half-deciding is how plants die.",
+      "symbol" : "leaf",
       "title" : "Water, or ask somebody to"
     },
     {
       "description" : "A full letterbox is a sign, and not one you want on the door.",
+      "symbol" : "envelope",
       "title" : "Deal with the post"
     },
     {
       "description" : "Not the fridge, not the freezer, not anything holding the heating above freezing.",
+      "symbol" : "power",
       "title" : "Turn off what does not need to be on"
     },
     {
       "buttons" : [
         {
-          "open" : "sms:&body=I%27m%20away%20for%20a%20week.%20Could%20you%20keep%20an%20eye%20on%20the%20house%3F",
+          "nextWhenDone" : true,
+          "open" : "sms:%7Bparam%3Aphone%7D&body=I%27m%20away%20for%20a%20week.%20Could%20you%20keep%20an%20eye%20on%20the%20house%3F",
           "title" : "Text them"
         }
       ],
-      "description" : "With when you are back. Somebody should know the difference between empty and wrong.",
+      "description" : "With when you are back. Somebody should know the difference between empty and wrong. Choose them, and the text goes to their number.",
+      "symbol" : "message",
       "title" : "Tell one person you are going"
     },
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Windows shut, door locked, keys on you?"
+      },
+      "symbol" : "key",
       "title" : "Windows, door, keys"
     }
   ],

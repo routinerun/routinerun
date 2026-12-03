@@ -1,14 +1,20 @@
 {
-  "about" : "Logistics only. Add a date called Procedure to the run's values, with your arrival time: the steps come before it, and a moved appointment moves them all. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
+  "about" : "Logistics only. The first step asks for a date called Procedure, with your arrival time: every step after it is counted back from it, and a moved appointment moves them all. The two halves of the prep ring as alarms and the rest come as notifications, so allow both when it asks. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
   "colour" : "teal",
   "name" : "Colonoscopy, the week before",
+  "order" : "inOrder",
   "routineRun" : 1,
   "steps" : [
     {
-      "about" : "First add a date called Procedure to this run's values, with your arrival time. Then book someone your practice accepts, usually an adult. It asks every evening until it is confirmed.",
+      "about" : "Add a date called Procedure to this run's values, with your arrival time: the one on your letter. Nothing below comes round until it has a day, so Next waits for it. Moved appointment? Change the date and every step moves with it.",
+      "symbol" : "calendar",
+      "title" : "Say when it is"
+    },
+    {
+      "about" : "Book someone your practice accepts, usually an adult. Choose them from Contacts and the text goes to their number. It asks every evening until it is confirmed.",
       "buttons" : [
         {
-          "open" : "sms:%7Bparam%3Adriver%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
+          "open" : "sms:%7Bparam%3Aphone%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
           "title" : "Text the driver"
         }
       ],
@@ -16,10 +22,8 @@
         "days" : -14,
         "value" : "Procedure"
       },
-      "title" : "Ride home booked",
-      "values" : {
-        "driver" : ""
-      }
+      "symbol" : "car",
+      "title" : "Ride home booked"
     },
     {
       "about" : "Iron, blood thinners, diabetes medicines, GLP-1 medicines. Write each answer. Do not stop anything on your own.",
@@ -33,6 +37,7 @@
         "days" : -7,
         "value" : "Procedure"
       },
+      "symbol" : "pills",
       "title" : "Medicines to pause: call and ask",
       "values" : {
         "answers" : "",
@@ -45,6 +50,7 @@
         "days" : -5,
         "value" : "Procedure"
       },
+      "symbol" : "bag",
       "title" : "Pick up the prep kit"
     },
     {
@@ -53,6 +59,7 @@
         "days" : -1,
         "value" : "Procedure"
       },
+      "symbol" : "drop",
       "title" : "The day before: clear liquids"
     },
     {
@@ -61,6 +68,7 @@
         "days" : -0.4583333333333333,
         "value" : "Procedure"
       },
+      "symbol" : "alarm",
       "tellMe" : "alarm",
       "title" : "First half of the prep"
     },
@@ -70,6 +78,7 @@
         "days" : -0.20833333333333334,
         "value" : "Procedure"
       },
+      "symbol" : "waterbottle",
       "tellMe" : "alarm",
       "title" : "Second half of the prep"
     },
@@ -79,13 +88,14 @@
         "days" : -0.125,
         "value" : "Procedure"
       },
+      "symbol" : "nosign",
       "title" : "Nothing more by mouth"
     },
     {
       "about" : "The medicine answers are on the run, for the desk.",
       "buttons" : [
         {
-          "open" : "sms:%7Bparam%3Adriver%7D&body=Leaving%20now.",
+          "open" : "sms:%7Bparam%3Aphone%7D&body=Leaving%20now.",
           "title" : "Text the driver"
         },
         {
@@ -97,6 +107,7 @@
         "days" : -0.041666666666666664,
         "value" : "Procedure"
       },
+      "symbol" : "figure.walk.departure",
       "title" : "Leaving: text the driver, bring your answers"
     },
     {
@@ -105,6 +116,7 @@
         "days" : 7,
         "value" : "Procedure"
       },
+      "symbol" : "doc.text.magnifyingglass",
       "title" : "Results, and the next one",
       "values" : {
         "results" : ""

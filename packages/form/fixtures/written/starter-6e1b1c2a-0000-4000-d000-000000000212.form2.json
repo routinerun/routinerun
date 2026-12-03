@@ -1,57 +1,129 @@
 {
   "colour" : "blue",
-  "description" : "One run per deal, as many at once as you have in the pipe. Notes, links and answers stay on that deal's run; what you change about the process, kept, is how the next deal starts. Make it do more: a date called Decide by on the run, the data room as a link on Send the request list, and Decide due a day before.",
+  "description" : "One run per deal, named after the company: Start asks which. As many at once as you have in the pipe. Notes, links and answers stay on that deal's run; what you change about the process, kept, is how the next deal starts. Make it do more: a date called Decide by on the run, the data room as a link on Send the request list, and Decide due a day before.",
   "name" : "Due diligence on a deal",
   "routineRun" : 2,
+  "runName" : "{param:company}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "What has to be true for this to be a good deal. Every step below is a test of it.",
+      "readiness" : {
+        "value" : "thesis"
+      },
+      "symbol" : "text.quote",
       "title" : "Write the thesis in one sentence"
     },
     {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, it is in"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "question" : "Has the data room for {param:company} arrived?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Wait for the data room"
+        }
+      ],
       "description" : "Today, in one message: incorporation papers, cap table, financials, material contracts, IP assignments. A list sent in pieces is a data room that arrives in pieces.",
+      "symbol" : "paperplane",
       "title" : "Send the request list"
     },
     {
       "description" : "Every SAFE, note and option grant on the cap table, and the cap table matching the documents.",
+      "symbol" : "person.2",
       "title" : "Who owns what"
     },
     {
       "description" : "Every founder and contractor has assigned their work to the company, including what they wrote before it existed.",
+      "symbol" : "chevron.left.forwardslash.chevron.right",
       "title" : "Who owns the code"
     },
     {
       "description" : "Revenue in the model against money that arrived. A gap is a question, not yet a problem.",
+      "symbol" : "banknote",
       "title" : "The numbers against the bank"
     },
     {
       "description" : "End to end, before the next call. What it does on your phone outranks what the deck says it does.",
+      "symbol" : "hand.tap",
       "title" : "Use the product yourself"
     },
     {
       "description" : "Ask what they would use if it disappeared tomorrow.",
+      "symbol" : "phone",
       "title" : "Call two customers they did not pick"
     },
     {
       "description" : "Somebody who worked with them, not somebody they gave you.",
+      "symbol" : "person.crop.circle.badge.questionmark",
       "title" : "One reference on each founder"
     },
     {
       "description" : "Litigation, regulation, privacy, a dependency on one platform. Write it down even when the answer is none.",
+      "symbol" : "exclamationmark.octagon",
       "title" : "Anything that would stop the round"
     },
     {
       "description" : "A flag with nothing that would clear it is a pass dressed up as a question.",
+      "symbol" : "flag",
       "title" : "List the red flags and what would clear each"
     },
     {
-      "description" : "Invest, pass, or one more question with a date on it. Written, with the reason.",
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Invest"
+          },
+          "title" : "Invest"
+        },
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Pass"
+          },
+          "title" : "Pass"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Decide now",
+                "step" : 11
+              },
+              {
+                "answer" : "finish",
+                "label" : "Pass"
+              }
+            ],
+            "question" : "Answer in on {param:company}?",
+            "waitsOnSomebody" : true,
+            "when" : "ask"
+          },
+          "title" : "One more question…"
+        }
+      ],
+      "description" : "The thesis was: {param:thesis}. Invest, pass, or one more question with a date on it. Written, with the reason.",
       "readiness" : "confirm",
+      "symbol" : "checkmark.seal",
       "title" : "Decide"
     },
     {
       "description" : "A step that was missing, one that was a waste of time. Keep it, and the next deal runs the better version.",
+      "symbol" : "lightbulb",
       "title" : "What this deal taught the process"
     }
   ],

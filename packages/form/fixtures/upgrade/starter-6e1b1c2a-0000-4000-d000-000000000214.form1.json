@@ -1,27 +1,33 @@
 {
-  "about" : "For a coach, to run at the start of a session with a client. Needs nothing but this phone. What you write in each step's notes stays with the run.",
+  "about" : "For a coach, to run at the start of a session with a client, named after the client: Start asks who. Needs nothing but this phone. What you write in each step's notes stays with the run.",
   "colour" : "purple",
   "name" : "Session agenda",
   "routineRun" : 1,
+  "runName" : "{param:client}",
   "steps" : [
     {
       "about" : "One at a time, in the client's words. Do not comment yet.",
+      "symbol" : "checklist",
       "title" : "Last actions: what was done, and what was not"
     },
     {
       "about" : "Ask for it before the rest. Specific beats big: what did you do, on which day?",
+      "symbol" : "hand.thumbsup",
       "title" : "What went well"
     },
     {
       "about" : "The thing itself, not the reason it is understandable. Note it.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "What got in the way"
     },
     {
       "about" : "Say each one back. If the client cannot say it in a sentence, it is too big.",
+      "symbol" : "arrow.right.circle",
       "title" : "Next actions: two or three, in the client's words"
     },
     {
       "about" : "Between now and next time. Name a person, or say you will check back in a week.",
+      "symbol" : "person.2",
       "title" : "Support needed, and from whom"
     }
   ],

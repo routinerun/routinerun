@@ -17,17 +17,21 @@
           "scene" : "Good Morning"
         }
       ],
+      "symbol" : "lightbulb",
       "title" : "Lights up before your feet are down"
     },
     {
       "minutes" : 1,
+      "symbol" : "figure.stand",
       "title" : "Stand up and stay standing"
     },
     {
+      "symbol" : "drop",
       "title" : "Water"
     },
     {
       "about" : "Said now, while nothing else has had a chance to ask for the morning.",
+      "symbol" : "target",
       "title" : "The one thing that has to happen today"
     }
   ],

@@ -5,14 +5,17 @@
   "steps" : [
     {
       "about" : "Before opening anything else. Mail first and you are working on somebody else's morning.",
+      "symbol" : "note.text",
       "title" : "Read what you left yourself"
     },
     {
       "about" : "The reconstruction is most of the cost of an interruption, and it is faster spoken than read.",
+      "symbol" : "quote.bubble",
       "title" : "Say out loud where it stopped"
     },
     {
       "about" : "Whatever it is. Being back in it beats being right about where to restart.",
+      "symbol" : "arrow.right.circle",
       "title" : "Do the smallest next thing"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "work",
@@ -14,16 +14,28 @@
     ],
     "slug" : "after-a-release",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=jVXBbiM3DP0VYi69TA0kWWCD6cnYYoE9dAtkDz0UPdAa2iNYlmYlTSaDIP_eR8mOs_HBOVmmKJLv8ZHz3JjgwhSbrsnCrmmbXpKJdsw2eBi_hkjsiceRgqc8CK1x_JFDlBV9F-nT2UBfgvdiMs02D7T27JZsTVrRuu-JqecsZNg56elBnHDCIYcSNE7-t0SP7CZJLRL2JGwGMoOYPZlwkKSeS5i0CpsTgi0tbWM40I3e3N6rJRFvs8S2FsBIFvs_KEnGK1G3mfdSothtSTsOejFb52gjtGUj1IfZr0CD54MA_1oDIlSsBeMihilbLw8T6LltmySPEtmt89_e4EGOk8CYZUxN9-_zOzavEWHTL0yA4QCj36E6F2ZKmSOwTz5bBxZo4FTCLVpwttlpxT94KdhgVp8ZPsfi--al1Yq4dwDQdM-NEqi_yl3T3bRNyYsgD68vXt4r4qLd7dtW_xNtriSWIkzkNFBUwNpUNaWB8TZsaZQwOrA_BJBxENoweq0eXp5yQQV2snjNCw-Pl-Cg4CWoMs-BHAJ32kwABXc-ZA0QpaUEpxTIQrpqruldCHviHcOKkBrn7i1zf8Jw09WaITh9AZ_fVSLxVMgVCu8-ROED3pPqZgHWGcEfrcyKdnQLleKENP5pOvA_FdkqC-zTLLFIQ1FpszkXvIVdZbJqJs_WyHt8d90x3XHMVNmaFZl04q7A-_wheF95clBFlJ_QMA4m-O2UcNdqrX4PmXwJEHGd8dFCBK990qujt3aUMb0e1GMwdRHRyDupgFXXkzcoIlYkVQIB83qU3iA8Iv-JjUBb-_Sejs8dVBJzpW4aRz0fWKfL6wMsxlJfujY5nz5EzNovtZjSS1Cxw-BvxPCUkB5bbhP6heaonQUjO8Gwn7TQqkXLnEPsFWddYBJT2Yg0iBtB7Let0liSHBNczsKK_lKIhcbqlF4fgUIkKNszCRpXh-ZiSj51Z5HaE98ayYUdaIun9a2mSmgBeW0D3d5_iMdv_vKj01IY0fnzxlBNpNGpLDJtlIEpGmyLBMWYoS2fh8PIducVxl4Ns2yKwk5rTCGe9eexqixQ1UC0F-z44xID76BSNa0Nwzi92W28i1L3e9l8bWlFPoobFbiLGb29784L51x68_IfvizLYRMcHMFtzCulcTWNOYrvV08LP1lI9X8"
+    "web" : "https://routinerun.com/r?w=1&d=jZbBbuM2EIZfZaBLL6qBJAtsoB4KY4sF9rBJkS3QQ9HDSBpbhGlSS1IrG0Hevf-QdmwnWyQnSyNyOPPNP0M_Vp23fgpVUyVhW9VVL7ELZkzGOxg_-0DsiMeRvKM0CC3x-C35IAu6E-njyUCfvHPSJZpNGmjp2O6T6eKC7p1QmByNEiiIFY5Sk-Ot9MSrBKNJkX5IiDizgS8OiThuIs2D6YYF_YVjVybERDHJSDPr-pVGRj0noY6tha-H4rqvEXFPwt1A3SDdhjq_lUjJ095PmoZu73lf0yr4LV3pl-tbtcQST10yYDgO_W8UJWGX6LKZN5K9mFWGMQ76YTbWUosYuRPq_ewW4Kj5AeAyJ8jHvPHBh16Ut3H3-amugp-ScfIwgfg1Xid3VzY_jhx42xzQPGFpFLywXaZ712FFCpPACCqxav55rNopJe_Ks_MzXByhYG8yycqZCQkh5-rp35dFv59S-fY7_RkkRrrcgYIi9zCbKMR9_z9VUFxpMFEr_wvKy3YSaOHOw-jWwGX9jHqi1pEml4xFWWjgmN2hNtFDX7t0Vm2TlGsQ7gErIsnHKns9z_IJNPbb1lsYEZC4nsNZ6t94n-uGE_S4GceF09ZHcODewrv6VnHor-qiaq7qnxz29JLcq16oz_vg72BSEUgOogscBwrKTgWrpjgw9voVWsWPFsoaPLhuhVqGjnWFUya5CA-SxOm5WOGwEzgzOgKqNHuycNyoUJEoyuB8UgcBrRexCHgN-lrN5Xjr_YZ4zbDCpfq5UdzPNGXXWd6yHrjlsFmkYNitrZzR_QObrpqSFxpOvcLPr9oi4RjsG5hv3oX5AftJO2EPHjOc_zAyK5HR7iknIKT-iwZF32NuWyXFLs4SshI1cxUEp8wkV0BpF4mm2XRywUDlumintn2V9k1ziCKW6aMNr8EgAB1Eb2T98V1Zf-bJQlBBvqOT8NB5t5p0MNSagttAYZ88WqmMvtFAP88l1k-H1SoGxlBzqAjmVR6jI6-lcNCWmFyHIELJpKjHY4wdVDsIjzj_CMljNO8uKKUAeV6_APSxgeRCKoyncdTnLWvXO3WBKyhHHN9qww_vQrV0-xJeLjrgrDGQWul4wsyKuA5a3-9pDioBMFoLRsxRNLVaNMwZk1ozL5MeMzhfHTSIHYH6y0rB5kMOB7xurAV91RQz2LIoPm8CVByQr5koKGXpwAuQ1sQEuWGspkXAMPlpv31oTnI3xxLpUdav89g8XIRqKsQzhbfm3fXtu0B_ca_v_5r8CLGc5pPKKI5WlZSoVURT6DCbIkTWDXW-aLcjm7XTNDZqmKXNojwOTU3xJFlX_hkcHNFGcP8dRiYKA9baBlpRdODZJOV1kHIx5Tmb75gib9a-193n-MEsgP_FBaLIr2-b0zw75ZMv0heble1iGlPARbTY7XlnIPD_AA"
   },
   "colour" : "teal",
-  "description" : "For an app on the App Store. Needs App Store Connect with Analytics. Add a date called Released to the run's values, and each check comes to you on its day, from 1 to 28 days after, with a card; set one to wake you if the phone will be face down.",
+  "description" : "For an app on the App Store. Needs App Store Connect with Analytics. One run per release, named after its version: Start asks which. The first step waits for a date called Released, and each check comes to you on its day, from 1 to 28 days after, with a card; set one to wake you if the phone will be face down.",
   "name" : "After a release",
+  "order" : "inOrder",
   "routineRun" : 2,
+  "runName" : "{param:version}",
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "Add a date called Released to this run's values. Nothing below starts until it has a day.",
+      "buttons" : [
+        {
+          "now" : "Released",
+          "title" : "Released today"
+        }
+      ],
+      "description" : "Out today? Press Released today. Otherwise add a date called Released to this run's values. Nothing below starts until it has a day, so Next waits for it.",
+      "readiness" : {
+        "value" : "Released"
+      },
+      "symbol" : "calendar",
       "title" : "Say the day it was released"
     },
     {
@@ -34,6 +46,7 @@
         }
       },
       "description" : "App Store Connect, Analytics. Write down the crash rate and the share of people who came back the next day. Retention can show a day or two late: if it is not there, say so in a note and look again on day 3.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "Day 1: crashes and day-one retention"
     },
     {
@@ -44,6 +57,7 @@
         }
       },
       "description" : "Read every new review. Reply in one line to the ones you can answer. Note any that say the same thing twice.",
+      "symbol" : "star.bubble",
       "title" : "Day 3: reviews, and a reply to each"
     },
     {
@@ -54,6 +68,7 @@
         }
       },
       "description" : "Fault, request, confusion, thanks. Count each pile in a note. Confusion is a sentence or a page that was unclear, and it is often the cheapest thing to fix.",
+      "symbol" : "tray.2",
       "title" : "Day 7: sort the support mail into four piles"
     },
     {
@@ -64,6 +79,7 @@
         }
       },
       "description" : "Anything you changed because somebody wrote in gets one line, in the words of the person it helps. If nothing changed, say so in a note. Mail that changes nothing is worth a second look.",
+      "symbol" : "list.bullet.rectangle",
       "title" : "Day 14: one line in the changelog for each change mail caused"
     },
     {
@@ -74,6 +90,7 @@
         }
       },
       "description" : "In App Store Connect, open Retention and split it by source: search, a campaign link, a web page. Write one sentence on which source keeps people. It counts only people who agreed to share, so it is a sample.",
+      "symbol" : "chart.bar",
       "title" : "Day 28: retention by source"
     }
   ],

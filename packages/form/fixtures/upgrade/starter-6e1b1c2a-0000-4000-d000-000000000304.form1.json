@@ -1,20 +1,21 @@
 {
-  "about" : "One run per trial, named after it. Add a date called Trial ends to the run's values and the last three steps come to you on their days: two days before it charges, and the day after, to check. Change the date and they move with it.",
+  "about" : "One run per trial, named after it: Start asks which. The first step waits for a date called Trial ends, and the last three steps come to you on their days: two days before it charges, and the day after, to check. Change the date and they move with it. They come as notifications, so allow those when it asks.",
   "colour" : "purple",
   "name" : "Before a trial charges you",
+  "order" : "inOrder",
   "routineRun" : 1,
+  "runName" : "{param:trial}",
   "severalAtOnce" : true,
   "steps" : [
     {
-      "about" : "Add a date called Trial ends to this run's values: the date in the confirmation email, not the one you signed up on. Nothing below comes round until it has a day.",
+      "about" : "Add a date called Trial ends to this run's values: the date in the confirmation email, not the one you signed up on. Nothing below comes round until it has a day, so Next waits for it.",
+      "symbol" : "calendar",
       "title" : "Say when it ends"
     },
     {
-      "about" : "The amount and how often, from the same email. On the day you decide, it is here on the run.",
-      "title" : "Write down what it will charge",
-      "values" : {
-        "price" : ""
-      }
+      "about" : "The amount and how often, from the same email. On the day you decide, it is there on the run: {param:price}.",
+      "symbol" : "dollarsign.circle",
+      "title" : "Write down what it will charge"
     },
     {
       "about" : "Not whether you meant to. Two days is enough to use it once on purpose and find out.",
@@ -22,21 +23,27 @@
         "days" : -2,
         "value" : "Trial ends"
       },
+      "symbol" : "questionmark.circle",
       "title" : "Did you actually use it?"
     },
     {
-      "about" : "One or the other, now. \"Decide later\" is the answer that charges you. The button opens the subscriptions this phone pays for through Apple; anything billed elsewhere is cancelled on its own account page.",
+      "about" : "It will charge {param:price}. One or the other, now: \"Decide later\" is the answer that charges you. The button opens the subscriptions this phone pays for through Apple; anything billed elsewhere is cancelled on its own account page. Worth it? Keeping it ends the run here.",
       "buttons" : [
         {
           "open" : "https://apps.apple.com/account/subscriptions",
           "title" : "Subscriptions on this phone"
+        },
+        {
+          "run" : "finish",
+          "title" : "Keeping it"
         }
       ],
       "byValue" : {
         "days" : -2,
         "value" : "Trial ends"
       },
-      "title" : "Cancel it, or write down what it is worth to you"
+      "symbol" : "xmark.circle",
+      "title" : "Cancel it, or keep it on purpose"
     },
     {
       "about" : "The confirmation, not the button. This is the step that catches the cancellation that needed a second page.",
@@ -44,6 +51,7 @@
         "days" : 1,
         "value" : "Trial ends"
       },
+      "symbol" : "checkmark.circle",
       "title" : "Check it actually cancelled"
     }
   ],

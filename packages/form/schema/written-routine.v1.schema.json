@@ -140,14 +140,18 @@
           "type" : "object"
         },
         {
-          "description" : "moves the run on: next, pause, finish or stop",
+          "description" : "moves the run on: next, pause, finish or stop, or to a step by its number with {\"run\": \"step\", \"step\": 2}",
           "properties" : {
             "run" : {
               "enum" : [
                 "next",
                 "pause",
                 "finish",
-                "stop"
+                "stop",
+                "step",
+                "anotherRound",
+                "keepAsking",
+                "startOver"
               ]
             }
           },
@@ -252,7 +256,7 @@
           "type" : "object"
         },
         {
-          "description" : "asks a question about this step, or the run with \"about\": \"run\", once (\"hours\" or \"at\") or \"every\" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless \"meanwhile\" is false; \"answers\" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run",
+          "description" : "asks a question about this step, or the run with \"about\": \"run\", once (\"hours\" or \"at\") or \"every\" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless \"meanwhile\" is false, and a run waiting on somebody's reply says Waiting rather than Paused with \"waitsOnSomebody\": true; \"answers\" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run",
           "properties" : {
             "checkIn" : {
               "properties" : {
@@ -264,16 +268,55 @@
                 },
                 "answers" : {
                   "items" : {
-                    "enum" : [
-                      "now",
-                      "later",
-                      "last",
-                      "skip",
-                      "resume",
-                      "pause",
-                      "next",
-                      "finish",
-                      "stop"
+                    "anyOf" : [
+                      {
+                        "enum" : [
+                          "now",
+                          "later",
+                          "last",
+                          "skip",
+                          "keepAsking",
+                          "startOver",
+                          "resume",
+                          "pause",
+                          "next",
+                          "finish",
+                          "stop"
+                        ]
+                      },
+                      {
+                        "additionalProperties" : false,
+                        "properties" : {
+                          "answer" : {
+                            "enum" : [
+                              "now",
+                              "later",
+                              "last",
+                              "skip",
+                              "keepAsking",
+                              "startOver",
+                              "resume",
+                              "pause",
+                              "next",
+                              "finish",
+                              "stop",
+                              "step"
+                            ]
+                          },
+                          "label" : {
+                            "description" : "What the answer is called on the card, in place of the word's own.",
+                            "type" : "string"
+                          },
+                          "step" : {
+                            "description" : "For \"step\": the step of the run it goes back to, counted from 1.",
+                            "type" : "integer"
+                          }
+                        },
+                        "required" : [
+                          "answer"
+                        ],
+                        "type" : "object"
+                      }
                     ]
                   },
                   "type" : "array"
@@ -282,7 +325,35 @@
                   "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
                   "type" : "string"
                 },
+                "atTheEnd" : {
+                  "additionalProperties" : false,
+                  "description" : "What happens when endsAfter runs out with nobody answering. Left out: comesBack, the step or the run back in hand.",
+                  "properties" : {
+                    "answer" : {
+                      "description" : "For \"answer\": which of its answers, counted from 1.",
+                      "minimum" : 1,
+                      "type" : "integer"
+                    },
+                    "does" : {
+                      "enum" : [
+                        "comesBack",
+                        "markLate",
+                        "answer",
+                        "stop"
+                      ]
+                    }
+                  },
+                  "required" : [
+                    "does"
+                  ],
+                  "type" : "object"
+                },
                 "days" : {
+                  "type" : "integer"
+                },
+                "endsAfter" : {
+                  "description" : "Beside every: stops asking after so many asks. Left out, it asks until it is answered.",
+                  "minimum" : 1,
                   "type" : "integer"
                 },
                 "every" : {
@@ -311,11 +382,37 @@
                 "meanwhile" : {
                   "type" : "boolean"
                 },
+                "pattern" : {
+                  "description" : "Beside every: how the gap changes. lessOften doubles it after each Not yet, up to a month, and asks again after the same gap when nobody answers; moreOften halves it after each ask.",
+                  "enum" : [
+                    "same",
+                    "lessOften",
+                    "moreOften"
+                  ]
+                },
                 "question" : {
                   "type" : "string"
                 },
                 "quietly" : {
                   "type" : "boolean"
+                },
+                "tellMe" : {
+                  "description" : "How it reaches you. Left out: a card each time. calendar: each ask an event in the day. reminders: the next ask waits in Reminders. alarm: every ask rings, in the alarm hours set on the phone.",
+                  "enum" : [
+                    "notification",
+                    "calendar",
+                    "reminders",
+                    "alarm"
+                  ]
+                },
+                "waitsOnSomebody" : {
+                  "type" : "boolean"
+                },
+                "when" : {
+                  "description" : "\"ask\": the day and time are picked when it is pressed. With every beside it, it asks then and on that rhythm after; without, once, then.",
+                  "enum" : [
+                    "ask"
+                  ]
                 },
                 "workdays" : {
                   "type" : "boolean"
@@ -1434,6 +1531,13 @@
             "onNext" : {
               "type" : "boolean"
             },
+            "then" : {
+              "description" : "What else the press does, after this, in order.",
+              "items" : {
+                "$ref" : "#/$defs/action"
+              },
+              "type" : "array"
+            },
             "title" : {
               "type" : "string"
             }
@@ -1768,6 +1872,10 @@
     "rounds" : {
       "description" : "Steps that go round, by number, counting from one. No \"times\" is until I have had enough.",
       "properties" : {
+        "called" : {
+          "description" : "What one lap is called in the steps' names: \"chapter\" makes \"Read · chapter 3\". Left out, \"round\".",
+          "type" : "string"
+        },
         "from" : {
           "minimum" : 1,
           "type" : "integer"

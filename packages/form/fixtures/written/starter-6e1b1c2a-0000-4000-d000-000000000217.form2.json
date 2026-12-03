@@ -5,15 +5,25 @@
   "notes" : [
     "Loss of refrigeration: discard cold-held food above 41°F for more than 4 hours, and document it ([NC DHHS guidance, citing FDA Food Code 8-404.11](https://www.dph.ncdhhs.gov/environmental-health/loss-power-guidance-english/open)). Your inspector's chart may differ."
   ],
+  "order" : "inOrder",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "What the sensor says, and since when if anybody knows.",
+      "buttons" : [
+        {
+          "now" : "warm since",
+          "title" : "Warm since now"
+        }
+      ],
+      "description" : "What the sensor says. Warm since now, if it just went off; otherwise a date called warm since, with when it first read warm. The four hours are counted from it, so Next waits for it.",
+      "readiness" : {
+        "value" : "warm since"
+      },
+      "symbol" : "thermometer.medium",
       "title" : "Write down the reading",
       "values" : {
-        "first reading °F" : "",
-        "warm since" : ""
+        "first reading °F" : ""
       }
     },
     {
@@ -24,6 +34,7 @@
         }
       ],
       "description" : "The chef, or whoever can be in the kitchen soonest.",
+      "symbol" : "bell",
       "title" : "Wake whoever is closest",
       "values" : {
         "chef" : ""
@@ -37,6 +48,7 @@
         }
       ],
       "description" : "Say the unit, the reading and since when.",
+      "symbol" : "phone",
       "title" : "Call the refrigeration company",
       "values" : {
         "refrigeration" : ""
@@ -44,6 +56,7 @@
     },
     {
       "description" : "Meat, dairy, cooked rice and sauces first. Write the highest reading.",
+      "symbol" : "thermometer.high",
       "title" : "Probe the warmest food",
       "values" : {
         "probe °F" : ""
@@ -51,10 +64,12 @@
     },
     {
       "description" : "Into the reach-ins, or onto ice. Keep the walk-in door shut.",
+      "symbol" : "shippingbox",
       "title" : "Move what you can"
     },
     {
       "description" : "It asks every 30 minutes until you answer.",
+      "symbol" : "snowflake",
       "title" : "Back at 41°F or below?",
       "triggers" : [
         {
@@ -68,7 +83,18 @@
       ]
     },
     {
+      "deadline" : {
+        "from" : {
+          "days" : 0.16666666666666666,
+          "value" : "warm since"
+        },
+        "tellMe" : "alarm",
+        "warn" : {
+          "hours" : 0.5
+        }
+      },
       "description" : "Within four hours of the first warm reading, by your inspector's rules. Write what was thrown out and about what it cost, for the insurer.",
+      "symbol" : "trash",
       "title" : "Decide what goes",
       "values" : {
         "cost" : "",
@@ -77,6 +103,7 @@
     },
     {
       "description" : "The readings, the times, what went. This run is the record.",
+      "symbol" : "doc.text",
       "title" : "Keep the record"
     }
   ],

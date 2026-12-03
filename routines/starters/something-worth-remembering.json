@@ -14,25 +14,28 @@
     ],
     "slug" : "something-worth-remembering",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=XZExa8QwDIX_ivAcbuh4W-l-hevQoXRQEuViYltBlklDuP9e2ZTjKBhjnj4_P8mHGzhwEXd2a5E1kOtMiZSvXNL4ekOf3PlwecWBRoNG3LO7d26kPIhf1bPV3Vu9AT0OCyAYAgGVpAOdKdkmRH9nhI1oeS40IZ_s2YSRzOvDvHT26QYbi84gFCn2JKYYJFzUJ7oWe_alc1lpze78dfwL9F4UrK2xg0k4gjmw7Ce4Eo7V2StgbQ0mopAh-IUgEEqqRUwj-AyJtaZSr6HFsq7s2uZ15mbOS010744HcuGt6V2zmLxt24wKOxeIPmcbYMX_JU1ht0kYNmOYTnChHwX1kUy0FLYeHllRtDX0HOxTvFaYmkEDb2xBhWu8b5vRHnsORvZSf_P-Cw"
+    "web" : "https://routinerun.com/r?w=1&d=XVKxasQwDP0V4Tlk6Hhb6dTlCtehQ-mgJMpFnGMFSyEN4f69ciglVzAmSO89vSdnC61EmXM4hWnOU6RQeWUkvcicuucrcgqnLeiELXUO6nDVcK9CR9pmnozF--GlMKDB9gYIDoGIRrkCGyj5lYl-vxEWotuxsRe0hleDfS6gH0hi3HOLRb8CFcAYZXGGqDMKmc2RTnS_CUdyE-9Ot4HTFRbJNkCmkcaGslcclGU2TnSZ3e9TFdRo0nD63P4leZsNfB9dBX2WEVxB8lrDhbArymVq2Qn0RFEh8o0gEuZUmpg6YC3eiytdx0aiS9JKtUbUwYvGFnevviPXWtgT7RPlVmzeq-2Bd2CcPX6BVfuYnv1aBjRYZYaRVf11CvtfmhRXX5rDBox9DWf6NjAeyYvu1M-fhhpm20M_mJ8otRzr6Ks7mPnIbEWDdt2dfxWPk6WE-Drwm1z-oPsP"
   },
   "colour" : "purple",
   "comesRoundAgain" : {
     "spaced" : "days"
   },
-  "description" : "Comes back a day later, then three, then a week, then three weeks.",
+  "description" : "Comes back a day later, then three, then a week, then three weeks. It comes as a notification, so allow those when it asks.",
   "name" : "Something worth remembering",
   "routineRun" : 2,
   "steps" : [
     {
       "description" : "Out loud, from memory. Reading it again feels like learning and is not.",
+      "symbol" : "eye.slash",
       "title" : "Say it without looking"
     },
     {
+      "symbol" : "eye",
       "title" : "Now look, and find what you missed"
     },
     {
       "description" : "Only that half. Next time this is what you start from.",
+      "symbol" : "pencil.line",
       "title" : "Write the half you got wrong"
     }
   ],

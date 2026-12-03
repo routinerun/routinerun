@@ -12,20 +12,24 @@
           "title" : "Open Calendar"
         }
       ],
+      "symbol" : "calendar",
       "title" : "Look at tomorrow"
     },
     {
       "about" : "Tomorrow starts with a sentence rather than a decision.",
       "buttons" : [
         {
+          "nextWhenDone" : true,
           "note" : "The first line of tomorrow",
           "title" : "Write it down"
         }
       ],
+      "symbol" : "pencil.line",
       "title" : "Write the first line of tomorrow"
     },
     {
       "about" : "Somewhere that is not the bedroom, so getting it back is a decision.",
+      "symbol" : "iphone.slash",
       "title" : "Phone out of the bedroom"
     }
   ],

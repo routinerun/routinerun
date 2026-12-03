@@ -14,7 +14,7 @@
     ],
     "slug" : "out-and-the-house-off",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fZFBS8NAEIX_yrBeYwpFPOQmSKkoCnrwIB42yaRZmuwsO7OGUPrfnSQtFkGPs_PyvjcvB1NRRymawlzd3tyvNxuTmRq5ii6II6_vz4g1g4Ut9QhcoUeobNdhDU9ov3B-z-GhgVF9GHaEDOUI1pO0GMHbHjOoWut3CE6APEhrBVgwqKjWyTEMFPcK4UnhONcQ03dKf0mSnWQILSVGoKbRfaQkzuNr0ozrzEx2bIqPg4loa12wTnqcb1zsVS5Ousnv3fmaBr6wLM0xO5gyiZBfHJy_C8EUEhNmhgJOLbQigYvV6oSNyecV9asWu7BqtYHruZkL0JYGEAJGWS5MwRw_f3er6XmO8Vev09_QQudYC6EwP-vZ8Qx8m0nnkhTdTbr5uP8recSRMxgmtnYdWvKLMY99SZ0KGrdLEXNV7PMag42iozl-Aw"
+    "web" : "https://routinerun.com/r?w=1&d=dVLBSuRAEP2VorzGDIh4yGURRFwUBT14WPbQk9RMN5PparqqHcIw_76VRHejuKdQXe_Ve_UqR2y555KxwbOry5uL21ussCNpc0gaONr7I1En4OCO9wTSUiRoXd9TBw_k3mh6r-HnBgabI7BlElgP4CKrpwzR7amC1ru4JQgKHEG9UxClZKDOqiBw4LwzERkRQWozMfJM_alo9Q4j8FyEgDcb62cuGiI9F_N4UeE4TrD5dcRMrrOGWHVEJzv74muIHR8ExBddTFuPs37gyejDfs29IUX5jWy8Bu1pwVyQDH_EdVHlOCuGeJ0SNpoLVciJxtS8apJmtXq3mUusW96vPPVp5S2x8ynJhdAdH0AZhHROpCQ8_f56C9tWJhv_u8N4PTvAZGtWaPBfe5r4d9UpzYWDl0n6I2Xz0o_EadvvMr2nQSo4jBbmTJNn82T3tR_hc6g7GhY6S2I1sz4b24RtyVQbYld3lFxWK_H0Bw"
   },
   "colour" : "#64D2FF",
   "description" : "Needs a Home scene called Leave Home. If yours goes by another name, change it on that step and this works as it is.",
@@ -22,7 +22,10 @@
   "routineRun" : 2,
   "steps" : [
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Windows shut and the hob off?"
+      },
+      "symbol" : "stove",
       "title" : "Windows and the hob"
     },
     {
@@ -39,10 +42,14 @@
           "scene" : "Leave Home"
         }
       ],
+      "symbol" : "house",
       "title" : "Set the house to leave"
     },
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Keys, wallet and phone on you?"
+      },
+      "symbol" : "key",
       "title" : "Keys, wallet, phone"
     }
   ],

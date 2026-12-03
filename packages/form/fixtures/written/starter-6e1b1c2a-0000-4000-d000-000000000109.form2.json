@@ -12,6 +12,7 @@
         }
       ],
       "description" : "Before coffee, before the phone. Press +1 for each glass.",
+      "symbol" : "drop",
       "title" : "Water, before anything"
     },
     {
@@ -22,16 +23,19 @@
         }
       ],
       "description" : "What is fixed, and where the gaps are. The run waits for you at the top of the screen.",
+      "symbol" : "calendar",
       "title" : "Look at today"
     },
     {
       "buttons" : [
         {
+          "nextWhenDone" : true,
           "note" : "The one thing today is about",
           "title" : "Write it down"
         }
       ],
       "description" : "One. A morning that produces three is a morning that produced none.",
+      "symbol" : "target",
       "title" : "The one thing today is about"
     }
   ],

@@ -14,7 +14,7 @@
     ],
     "slug" : "the-weekly-shop",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=XVIxjtwwDPwKodo4bJLOV6UMkGuCdMEWtEXbzMqiIFExhMX-_ShvEOBSCRSHw5mR7m6WIDW70UnGuJIbnKcyZ07KEu36mxZQ3ikXyITzBk0qHKwbIMyY_SsUUpBIoAIH3ugE8AK6EaStNw4OASaCBWcCL0d8gbcOZLUKdsk0GtlUVSUa0zkZsCgUpWQVGn-iWDpzhsDWkfwsPAX-Q7kBpvRi2iPuZKJ_GsNBdAsNyibJGlmqcqQf1Tx9HlxnLm78df_PbR88F5wuM6upzrLDTiazAZenuI44dU21FdOuG2cPvzGDLLDXohZMl7NzrEq26MvglDV0bd9FbsBPl0tmv5Jls1gI5z6OK2BsRhhX9xju_8beCMOZAOCsFYNZ46gUfc99Ns4P6O7DV4t9w7CMkDBRHqAIpsHAy0L0Af7170bINcZ-WlpPg1Em8c1oimUQe0rkoZG6x9VSbPskwebtI6jZ1czraj_lDPbYyBK9O1QDfLqMl4sh-qN4bB3hinWuj8f18Q4"
+    "web" : "https://routinerun.com/r?w=1&d=XZIxj9swDIX_CuE5CNJ2y00dC_SW4rYiA23RNmtZNCiqrhHkvx9lF2iuU6Dw8fHjo-9NJ1GKNtdGFNNAzakJlDvlxViS__3NMhjPpBmUsBthkwIr2wgIHWp4gUwGkghMYMWJdgH3YCPBMtbCyjFCS9BjRxBkTWd4rUI2f8EsSlc3a4uZJHfaOyNmg2y0-Avdf6GUq7NCZK-IHo9AkX-TboDLcnb2hDM59Js7rERT3CCPsnhBpRgn-lF8p8-npjrn5vrz_t-2tXEfsG-pbE6tMsNMjrkB5wOuKnautmzZ2W1kDfALFaSHuWTzYCrOzKkY-aAvPnKbW4k-Q6lXHkjRRF1jbLEyfxeZgI_tXRAG8sx6D2fn4DQAps0HpaF5nO7_7FwynafEPT2ZvRLGPS_AzgpGD4KTUQr1Sp1P-ujRYp7InvprDqH42UaM_RUWXEhPkAWXk7f3PdFHA_rTRZyxpjij83SsXXwG-vqXHbSkVH_9HkeESVoJmw_KnnKqDhRgc5rH7Sk0_9R2Pk_OoztOt47kN7s3aC74dLleLq6oZw-4VUWTvXJ7PG6Pdw"
   },
   "colour" : "orange",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down. Make it do more: a button on the last step that opens your list or your delivery app.",
@@ -24,15 +24,19 @@
     {
       "description" : "The list you write from memory is the list that buys a third jar of mustard.",
       "minutes" : 3,
+      "symbol" : "refrigerator",
       "title" : "Look in the fridge before writing anything"
     },
     {
+      "symbol" : "fork.knife",
       "title" : "Meals you actually intend to cook"
     },
     {
+      "symbol" : "basket",
       "title" : "The dull half: paper, soap, coffee"
     },
     {
+      "symbol" : "exclamationmark.circle",
       "title" : "Anything running out that nobody has mentioned yet"
     }
   ],

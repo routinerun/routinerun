@@ -1,12 +1,21 @@
 {
-  "about" : "For an app on the App Store. Needs App Store Connect with Analytics. Add a date called Released to the run's values, and each check comes to you on its day, from 1 to 28 days after, with a card; set one to wake you if the phone will be face down.",
+  "about" : "For an app on the App Store. Needs App Store Connect with Analytics. One run per release, named after its version: Start asks which. The first step waits for a date called Released, and each check comes to you on its day, from 1 to 28 days after, with a card; set one to wake you if the phone will be face down.",
   "colour" : "teal",
   "name" : "After a release",
+  "order" : "inOrder",
   "routineRun" : 1,
+  "runName" : "{param:version}",
   "severalAtOnce" : true,
   "steps" : [
     {
-      "about" : "Add a date called Released to this run's values. Nothing below starts until it has a day.",
+      "about" : "Out today? Press Released today. Otherwise add a date called Released to this run's values. Nothing below starts until it has a day, so Next waits for it.",
+      "buttons" : [
+        {
+          "now" : "Released",
+          "title" : "Released today"
+        }
+      ],
+      "symbol" : "calendar",
       "title" : "Say the day it was released"
     },
     {
@@ -15,6 +24,7 @@
         "days" : 1,
         "value" : "Released"
       },
+      "symbol" : "exclamationmark.triangle",
       "title" : "Day 1: crashes and day-one retention"
     },
     {
@@ -23,6 +33,7 @@
         "days" : 3,
         "value" : "Released"
       },
+      "symbol" : "star.bubble",
       "title" : "Day 3: reviews, and a reply to each"
     },
     {
@@ -31,6 +42,7 @@
         "days" : 7,
         "value" : "Released"
       },
+      "symbol" : "tray.2",
       "title" : "Day 7: sort the support mail into four piles"
     },
     {
@@ -39,6 +51,7 @@
         "days" : 14,
         "value" : "Released"
       },
+      "symbol" : "list.bullet.rectangle",
       "title" : "Day 14: one line in the changelog for each change mail caused"
     },
     {
@@ -47,6 +60,7 @@
         "days" : 28,
         "value" : "Released"
       },
+      "symbol" : "chart.bar",
       "title" : "Day 28: retention by source"
     }
   ],

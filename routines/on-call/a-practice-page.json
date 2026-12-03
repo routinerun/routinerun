@@ -14,28 +14,33 @@
     ],
     "slug" : "a-practice-page",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZIxb9swEIX_yoGzoKGjt4ydUqQGOhQZKOpssaJ4xJGsYAT-73mkEdROA2gQKb277727N-MkSFVzMMnH1Qxm5uzUp-Il4vK4C20-1sJ5oChl8fFMyjaM9L1QLpIy2TiTzSteCpWFKbMTXOXCaegXu72Q7SpK9oyzD9C_fJwhVPV_mXxsv9VIcmo6ryR7HMEU7caAeaKk1hXvuOvwQaUWH_mlgvXbYFrLbA6_3z65-KFcGEjAz_Sn5kK7rEwXqQdyC7sVZYhVRcEyCVBOjSexOo6FTqIE_UcQIx1hquu692Yx1m1i7RH1s1tsjBzIFwr4h2eYa06KL6FZgfmZ9gWJnbzybK7DZ-ZjY8WzL6zc6jyGPdJzvA_133SShb8uWmxKHDPVWHygLBtPMl9wnSlbjwlJQ0KJGRlmBIdliODZ7kB_YnZAgCdtEABqLb_gfcS5Rd3x21ZwCLnnolLsI4kv97k8uTXKHng-N89ftmEKwO37529F4Zz_WzDkZRXxqmz3DX6pL9xVMJrbsFpm2ASsRA3zbazm-oplumyTBEgm0I-TBZK5vgM"
+    "web" : "https://routinerun.com/r?w=1&d=dZK9btwwEIRfZaFaUJHyOpepHDgGUgQpKGrvtBHFVZZklINx754hD4bvHAdQwR_t8pvZeem8Bi3WHbpN4tL13cTJm2xZNOLweVdaJZbMqaeoeZZ4ImMXBvqcKWXdErk4kUsLFpnyzJTYK45S5q1vB7s7k2tVtLkT9hJQ__S6R6GZ_GaSWH8rkfRY68RI9ziAKbqVAfNAmzmfxXOrw4XaxJVd4mNb9Z1pyRL5qYD-U99ViNQdvr-80_XFODMgISjRz5Iy7bownbUcyM_sF7QhNlMD3aiAO1bCjc1zzHRUI9S_WjPQM2S2uuZGFR3LOrI109rezy5GDiSZAv7hCXKrtnReRw1AyvwnD6s7RTme4fIpuJRwnyWHKh52TbTP8PgoxlN36d9req5a8O0zG9d37scz0GO8HcPbPDcH_a1odtvGMVGJWQIlXXnU6YzjRMkJZqoVGS0meAy8A-ITwbPeCvlVOFWk1dkyeDEf-EbHV4QBhLDEKiN4K9EHcu5pr5Nq6mrMOITUbDXN7h5U8p2tsH0azEmCZ28UD36JugeeTtWpD19nChDZci7Xt-AX_xNkuOwMQzFd7979_yS_mWRuDeFcqumoQ0D0kMESpmuOusuPm2Yj9A6jA213-Qs"
   },
   "colour" : "pink",
   "description" : "Two minutes, nothing real. It stops and asks at the second step, the way a real page will. Real pages arrive in a run of their own.",
   "name" : "A practice page",
+  "order" : "inOrder",
   "routineRun" : 2,
   "steps" : [
     {
       "description" : "Pretend this just woke you: checkout errors above five percent for ten minutes. The check and the number, not the channel it landed in.",
+      "symbol" : "text.magnifyingglass",
       "title" : "Read what fired"
     },
     {
       "description" : "This is where it stops and asks. On a real page, nothing past here happens until somebody has said so.",
       "readiness" : "confirm",
+      "symbol" : "questionmark.circle",
       "title" : "Say whether it is real"
     },
     {
       "description" : "On a real page this is what tells the rota somebody has it.",
+      "symbol" : "hand.raised",
       "title" : "Acknowledge it"
     },
     {
       "description" : "One line. It is the note a real page will start from.",
+      "symbol" : "magnifyingglass",
       "title" : "Write the first thing you would check"
     }
   ],

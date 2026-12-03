@@ -7,16 +7,19 @@
     {
       "description" : "Two light sets. The first working set is not the warm-up.",
       "minutes" : 3,
+      "symbol" : "flame",
       "title" : "Warm up with the bar"
     },
     {
       "description" : "Then rest until your breathing is back. Press Again for the next one.",
       "keepsScreenAwake" : true,
       "repeats" : 5,
+      "symbol" : "figure.strengthtraining.traditional",
       "title" : "A set"
     },
     {
       "description" : "Weight and how the last set felt. Next time this is the only thing you will want to know.",
+      "symbol" : "pencil.line",
       "title" : "Write down what you lifted"
     }
   ],

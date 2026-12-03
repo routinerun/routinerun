@@ -14,7 +14,7 @@
     ],
     "slug" : "tabata-four-minutes",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=jZJBi9wwDIX_ivA5DO0OlCU9tbSUwp52p_RQelASeWImsYItbwhD_nulzHS7zKGsT0F60vue47NreeCSXO2mEE-uch3lNoVJAkctHmaKskCmlmOXgWMFQhHY-wooHHsBCSPlHTxwPFICYUiEHWDDRXs9Rit1vIPvkjdtyqZoe1i4wBykB4QWU_dRTUQNyAZmPNEmCF6XEEy9NeYwDNAQeGxJd85xp7wRRzJQbFCwAq9hYAyxCGXtJi7K7eqz84lHV99piSZC0dp95aRXwbF39X7dtBIiPZa46bLQpKpf55sr-RptxCgVxVKyh0YjaZKGPCfaiH1IWWCzN8q_RPVeTYMMhvwT0whlcmt1didSs6c2EcVPFt7Vkgq9mnu3298cWzTSj8nCYfeMsTXdZaxjuqBnXNTpkbK49bdl14V2Hx6HTOs_lm_8Voz3H27OmzgmzPrh6JnSclD55yKHnh5Quaor5BXhqhy0ZcKX9hd9Af_PcEmpK15o715f9nCCYD_Lb1vyMjY8aGN7k279Aw"
+    "web" : "https://routinerun.com/r?w=1&d=jZJBa9wwEIX_yqCzMW0WQnFPLQ2lkFOypYfSw9gerYVlyUijGLPsf--MN91u91CigzEzT2--J-louuhjSaYxswujqUxPuUtuZheDFPcLBV4hUxdDnyGGCpgCRGsrIHcYGNhNlGt4jOFACThCIuwB21ikN2DQUh9r-MZ506asim6ANRZYHA-A0GHqP8oQlgGkGxYcaRM4KyYE86CNxXkPLYHFjsRzCbXwBpxIQbFFxgqshIHJhcKUpZtiEW7THI1NcTLNnZRoJmSpfagMDyI4DKbZnTYtu0BPJWy6zDSL6ufx5kgegm5RSkHRlNFCK5EkSUs2JtqIrUuZYRuvlH-Imp0Yr1MbvThZr-xC4dhrhh-YJiizOVVHM5JMf-4SUfikp2EaToWujN7Vu5t15Sxf3own-j5reuxfMHS672zTRzpny7iK_okym9MvPRwZoAdm0Wc6_WX7Gt-K9f7-Zl1xzVgyvQ1sxiw_hl4orXuRfy68H-gRswY7U78yvSq9tFR4aX-RN_P_UOfYYnHBv7u-HncoieoF_fjPJfkRnN663cwv8u1xm9Nv"
   },
   "colour" : "pink",
   "description" : "Twenty seconds on, ten off, eight times. Longer to read about than to do. Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -29,11 +29,13 @@
     {
       "description" : "Enough to be out of breath before the first round.",
       "minutes" : 3,
+      "symbol" : "flame",
       "title" : "Warm up"
     },
     {
       "keepsScreenAwake" : true,
       "minutes" : 0.3333333333333333,
+      "symbol" : "bolt",
       "timeUp" : {
         "advances" : true,
         "does" : [
@@ -48,6 +50,7 @@
     {
       "keepsScreenAwake" : true,
       "minutes" : 0.16666666666666666,
+      "symbol" : "pause",
       "timeUp" : {
         "advances" : true,
         "does" : [
@@ -66,6 +69,7 @@
     },
     {
       "minutes" : 2,
+      "symbol" : "figure.walk",
       "title" : "Walk it off"
     }
   ],

@@ -1,7 +1,8 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications",
+      "Alarms"
     ],
     "firstShelf" : false,
     "group" : "home",
@@ -14,20 +15,37 @@
     ],
     "slug" : "colonoscopy-the-week-before",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=nVZdb-M2EPwrBIG0L4pg56NpDRRFmuu1Ae6K4C7AoSjyQEkrizBF6kgqPiHIf--QlB05ycVG_WDZFLk7Ozvc3QdeGmV6yxfck1A84xW50srOS6Ox-MEspfOydMxoNeTssqqYYJXwxEqhFFXsxpqSqt4S84b5hpjt9Y-O3QvVk8vYWvqGDfDAhLUSq8zLlhZxp_PUOVaallhBtYEJ6TMmdHDRmnsYF11npPYtaR9XXDjXMnjO2R_3ZIdoLWO1MVU82FIlS6lhybF1I3xy3VlRIggCLtcQeebEAGzOsLIRekkRje7bgqwLYbTClwm1y9ltA1udNa108K-Nb6ReMlGYfrRuyfXKuxzkadESWLsCp9q40nRDFm2viVZjjGGX8eT44l_-zzNwUjtv-zJwP_JSS-t8DpLTHscqWddkkY0Uc4VAYuCVcRTJSHHRlhzWkI10xHBCdCnmnN9l3CIIsPWpR65PMh4TAmAPvOi9B4j423QUpOBatzi6-L0TVrRHp5cVskn26OLdD4Wphl-vhD46mcEHvuMrPNvw1Zj4ELXHbqwN4c9TWn8DH156FWi7pW8-0pVs88e7IEdRKUDkiwdeIwnhGYLmi-P5WcajzHB0q0L--Phcw-8Dh0zsUy4oOkS6QRCkWWHMCkS3ZCC2HZExUZbUeRjoXQ9PA_ID75BIzq6Bw63cmB5866ClXnupoP2QpdJo5BwyzifEfJIV8hjvCdxSFV5ZuVxCrjFDX4F3DPbapUu4PbE1GJheNyGVD1x4bJ3_spjNwNfdSKOL3CbqFzwQ-aoOPKmpDjZhQwkTxFcIPALZvN6XzIvDcnltjc5YoYL2w0XUoCDDpRAF4U5trz_W_vxwczx_WsjZFyuRexK42UK7NdmcvTPhPqMOmQ5rQ7rZuFoxn2atpzn4uLEU1NKJ3qGIBSGleuVWfMpicuACjRnfUrAh9Q0azg-j4TZUz20lYyGtkW1l1se1LCDpWB2cFzYI0eDyaXYakJ-nkpFq0TS-G1muWN-NSaOOraTne9DOD0P7Hqei3ViPNvxG_FMEISgYHrGBXUXCMiW_9rJy-6DM8rPzn0-nn1exZUG-6mNYFUrYlr8Ae-m_B5VdPTWLZlNMY6uYRpGqTSNUDdq3bO6HfzLbhf96cduP_8qgnKC6FQL5DF5elrDYITYt1ikz6a0sWs3ZZ_KTOJ9IiHqbhvuZUGCq_xHv_ORArY8JKXt_bOp6imWJUrUD5u-xObdhligGPHvf8O_Usbf72QcS9zCFZqXNekelz5sUrIdGj1cP0dZivPyP03KIDfHQdj7ZVIg9ZXGWz87mP-18Dux6t694gwqiqMcxLcxNNsVCbjUNcoweY9putCi9NhCcJLUJ4c1UH1jYv4RhLToypQcqJ2Sa6FJtM-OYCFHvNMY0eqWhMQ5xAS9a8hsd8i9xHzs2NJvOjPPby_44e6U_jptTLccbN7SFUfiLXkC6EjYvRIXpqlSmXPHH_wA"
+    "web" : "https://routinerun.com/r?w=1&d=nVfvb9s2EP1XCAHZviiCk7brZmAY2nTdCjRd0RYohiEfKPFkEZZIlaTiCkH-970jZVvOb9RALJukj_fe3b27XGWVbe3gsmUWSLZZninyldN90NZg8b1daR905YU17ViILw2JWjsfhA_UC-nXXtTWCSmUDCQq2bakxEdnK1KDo1xsdGjEiBuEdE5fylYE3dFS0CW5cTJSB3JCB6G9qOxgAiyUslqL2tkO67mQRuGGzl5iR_a91SZ0ZEJc8SI01AlcnLwLGysa2fKGrXlP9A6XOG1WcBfnpOt8tMh7jgClsh3xnrFB17qSjN3nwlu2ajeitMCwaciwkwy5EH9G9xlKDvxWRYMdKV1pQwxk08iQcPdOVmCQfvbCN0RgTo7JetVIs6Lohxm6khywWNHJUCXKPCOCrR48aE_RwSbiKO0wWQeAoQ2-QOSM7AghO0NAjfWV7cc82t4QrUVJCBPxKRvIZ8v_sn9vOKeND26oIvhESQx0gWimM14oXdcIlTUJswKQCFxZT5GMhIt25IiGXKQjwmF0CXORXeSZdYo48bT5J37KMwdY4O_TgNQ7zTPODnb16kZSvlLqvoTjKwJz5gYDTMi3gZ26LwuZHmv4L-22FJCLhfgwEV0Sx5_JgEWkphJIT91yHjScTExBhPyBvgexkTqkctCg7fxmuv4hzvYBj94zd7NCSOkcfYUB5oOkAh8eJFxlEQvQ77Bm16Bo7ErbYhVEkFGSWQw6tHzwsxx3Was9Tl9l5RACwhs5tT0xmb7zy6OXr3vpZHf07FXfgI-jl29-Kq0afz-T5uh0AWrwrkAc4dnxW2PjI5Yur438ZQZ15sYXpiZCZgMuu75gkZGqBTLGxVXOT86mbHl88jy_C-r1TWV6be0azHfE8TsoNCGrivqAsA9-QH6M4FlIhTIpEAEbc5UlI8rLmTUBP9srQmB3V5Z8SiXSbirOQrxL1T-FDO-Gc2SXEVG-DIoGOsDRm8VmHpZPWqEuuL5KQCDFW06vVij_GJdvyNgJ4zufRGr3i519Jphjy8TJgKMnvy0XC9B0cU-YA7UHYZ64QqRnrp2BrUky0_ZjwXr5tFi9c9bkomxZNLiwDLDmUBNZEsRop5tY--v9x-OT_UIhvjqNQiEJSZTGbzgMbywLIUrGoneYMVXqtoLtxhxw3-u29TOI51vTHN5eDh4qwCKSeoxfZxOiWHLpRnzMsLzjBN-umeUHeHnxNF64X-17QipWph-ic1zrEnIWddYH6TidLarNiGfs-YskvknVDwCXcjWD-1Gjjw79vg-udcgecf7kac6_5fKJFcNCv-U_wjlwSDnbz-Ugit84uQ7yW5IQXv1t0Mo_5tqieP7i12fz152-5pzu7Tmvxn6f3XL-VbjP9blIN9uuFXvyAapkdw_rbRyKMHjU87HjcTyni0M8d6vf44DObg1Ot9pdmmimMcq3djY_pbGoEJ8pzIDvWYn5eYB_g_7lMBgx-lnLISiU-gEaTk6fWDJT4KohHNu6nru4Qnc59BFTkF6ZmXvbtt4h80Q54jmE5oca43uSl7CErmfspnio28E4j2LYuoqmlpOoXM91Fwfij3YT5FZ5HtHfRbF4fvLLweuJ7fPLHbchW2I1xJ4zmDyOMhEL-fUBs7VewWyxke26UARcYXDzPJjoWaZuuqcDTSAO4ik3txgfTI4ntpivPG_Hi2wV4LaXOg3lSVRtmmi5Og7FyVYF-1h0cmV0PcK5VSv9vGN8ShN2vpsQDGNCMjzQuP-Wl3EoQSXs_s9gI7fb9mJq2_O2Mx3OYqO5uGPIK0qpMERXra3W2fX_"
   },
   "colour" : "teal",
-  "description" : "Logistics only. Add a date called Procedure to the run's values, with your arrival time: the steps come before it, and a moved appointment moves them all. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
+  "description" : "Logistics only. The first step asks for a date called Procedure, with your arrival time: every step after it is counted back from it, and a moved appointment moves them all. The two halves of the prep ring as alarms and the rest come as notifications, so allow both when it asks. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
   "name" : "Colonoscopy, the week before",
   "notes" : [
     "Your practice's instructions come first. Practices differ on food days and dose times, so every time here is yours to change."
   ],
+  "order" : "inOrder",
   "routineRun" : 2,
   "steps" : [
     {
+      "description" : "Add a date called Procedure to this run's values, with your arrival time: the one on your letter. Nothing below comes round until it has a day, so Next waits for it. Moved appointment? Change the date and every step moves with it.",
+      "readiness" : {
+        "value" : "Procedure"
+      },
+      "symbol" : "calendar",
+      "title" : "Say when it is"
+    },
+    {
       "buttons" : [
         {
-          "open" : "sms:%7Bparam%3Adriver%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
+          "note" : {
+            "kind" : "contact",
+            "text" : "Who drives you home?",
+            "value" : "driver"
+          },
+          "title" : "Choose from Contacts"
+        },
+        {
+          "open" : "sms:%7Bparam%3Aphone%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
           "title" : "Text the driver"
         }
       ],
@@ -37,7 +55,8 @@
           "value" : "Procedure"
         }
       },
-      "description" : "First add a date called Procedure to this run's values, with your arrival time. Then book someone your practice accepts, usually an adult. It asks every evening until it is confirmed.",
+      "description" : "Book someone your practice accepts, usually an adult. Choose them from Contacts and the text goes to their number. It asks every evening until it is confirmed.",
+      "symbol" : "car",
       "title" : "Ride home booked",
       "triggers" : [
         {
@@ -46,10 +65,7 @@
             "at" : "19:00"
           }
         }
-      ],
-      "values" : {
-        "driver" : ""
-      }
+      ]
     },
     {
       "buttons" : [
@@ -65,6 +81,7 @@
         }
       },
       "description" : "Iron, blood thinners, diabetes medicines, GLP-1 medicines. Write each answer. Do not stop anything on your own.",
+      "symbol" : "pills",
       "title" : "Medicines to pause: call and ask",
       "values" : {
         "answers" : "",
@@ -79,6 +96,7 @@
         }
       },
       "description" : "The sheet says when the low-fibre food starts, often 3 to 5 days before.",
+      "symbol" : "bag",
       "title" : "Pick up the prep kit"
     },
     {
@@ -89,6 +107,7 @@
         }
       },
       "description" : "From the time on your sheet.",
+      "symbol" : "drop",
       "title" : "The day before: clear liquids"
     },
     {
@@ -100,6 +119,7 @@
         "tellMe" : "alarm"
       },
       "description" : "At the time on your sheet. Change the hours to match.",
+      "symbol" : "alarm",
       "title" : "First half of the prep"
     },
     {
@@ -111,6 +131,7 @@
         "tellMe" : "alarm"
       },
       "description" : "Counted back from your arrival time, so a moved slot moves the alarm. Set the hours your sheet says.",
+      "symbol" : "waterbottle",
       "title" : "Second half of the prep"
     },
     {
@@ -121,12 +142,13 @@
         }
       },
       "description" : "At the cut-off your sheet gives.",
+      "symbol" : "nosign",
       "title" : "Nothing more by mouth"
     },
     {
       "buttons" : [
         {
-          "open" : "sms:%7Bparam%3Adriver%7D&body=Leaving%20now.",
+          "open" : "sms:%7Bparam%3Aphone%7D&body=Leaving%20now.",
           "title" : "Text the driver"
         },
         {
@@ -141,6 +163,7 @@
         }
       },
       "description" : "The medicine answers are on the run, for the desk.",
+      "symbol" : "figure.walk.departure",
       "title" : "Leaving: text the driver, bring your answers"
     },
     {
@@ -151,6 +174,7 @@
         }
       },
       "description" : "What the doctor said and when to come back.",
+      "symbol" : "doc.text.magnifyingglass",
       "title" : "Results, and the next one",
       "triggers" : [
         {

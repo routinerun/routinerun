@@ -1,11 +1,15 @@
 {
   "colour" : "yellow",
-  "description" : "Add a date called Power out to the run's values, with the time the lights went: the fridge, medicine and freezer steps come 4, 24 and 48 hours after it. Put the numbers for your utility, your pharmacy and, if someone at home runs on a device, your supplier on the run's values. Make it do more: a shortcut that dims the screen and turns on Low Power Mode on step 1.",
+  "description" : "Press It went out just now on the first step, or add a date called Power out with the time the lights went: the fridge, medicine and freezer steps come 4, 24 and 48 hours after it. Put the numbers for your utility, your pharmacy and, if someone at home runs on a device, your supplier on the run's values. The checks come as notifications, so allow those when it asks. Make it do more: a shortcut that dims the screen and turns on Low Power Mode on step 1.",
   "name" : "When the power goes out",
   "routineRun" : 2,
   "steps" : [
     {
       "buttons" : [
+        {
+          "now" : "Power out",
+          "title" : "It went out just now"
+        },
         {
           "open" : "tel:%7Bparam%3Autility%7D",
           "title" : "Call the utility"
@@ -15,7 +19,8 @@
           "title" : "Text the family"
         }
       ],
-      "description" : "First add a date called Power out to this run's values, with the time the lights went. Nothing below comes round until it has one.",
+      "description" : "Went out just now? Press It went out just now. Otherwise add a date called Power out to this run's values, with the time the lights went. Nothing below comes round until it has one, so Next waits for it.",
+      "symbol" : "phone",
       "title" : "Report it, and tell the family",
       "values" : {
         "family" : "",
@@ -30,6 +35,7 @@
         }
       ],
       "description" : "If something at home runs on power, write the hours of battery left. If there is nothing, press Next.",
+      "symbol" : "battery.50percent",
       "title" : "Medical device on battery",
       "values" : {
         "battery hours" : "",
@@ -44,6 +50,7 @@
         }
       },
       "description" : "Ready.gov: a closed fridge keeps food cold for about 4 hours. Write the temperature. Throw out food that has been at 40°F or above for two hours or more.",
+      "symbol" : "refrigerator",
       "title" : "4 hours: read the fridge",
       "values" : {
         "fridge °F" : ""
@@ -63,6 +70,7 @@
         }
       },
       "description" : "Ready.gov says to throw out medicine that should be refrigerated if the power is out more than a day, unless the label says otherwise. Call the pharmacy before you do.",
+      "symbol" : "pills",
       "title" : "24 hours: medicine that needs the fridge",
       "values" : {
         "pharmacy" : ""
@@ -76,6 +84,7 @@
         }
       },
       "description" : "A full freezer keeps for about 48 hours with the door shut, a half-full one about 24 (Ready.gov). Write the temperature.",
+      "symbol" : "snowflake",
       "title" : "48 hours: the freezer",
       "values" : {
         "freezer °F" : ""
@@ -89,18 +98,22 @@
         }
       ],
       "description" : "At least 20 feet from doors and windows. Turn it off before refuelling.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "Generator outside, never indoors"
     },
     {
       "description" : "It asks every 3 hours until you answer.",
+      "symbol" : "bolt",
       "title" : "Is the power back?"
     },
     {
       "description" : "The temperatures you wrote are above. Use them, not your memory, for the food and the medicine.",
+      "symbol" : "checklist",
       "title" : "Decide with the readings"
     },
     {
       "description" : "Battery hours, fuel used, which medicine needed cold. Keep what should be there next time.",
+      "symbol" : "lightbulb",
       "title" : "Keep what you learned"
     }
   ],

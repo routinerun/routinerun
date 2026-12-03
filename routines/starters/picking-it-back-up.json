@@ -14,7 +14,7 @@
     ],
     "slug" : "picking-it-back-up",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZE9awMxDIb_inCHLscNoXTIGEK2QkkLHUoH350uZ-KzjCz3eoT898puh1C6GKFXH49eX0xPnjKbrbl7fNhvDgfTmGBn1MSz688unMAJdLY_Q46qMWVxAY85mO2mMUkwJrN9v5gBU88uiiNVzA5HYgSKGMoIG1aZSoA-YQtP1nkYHSdRZYCVMlitXojrQgqQaMaOhrU23CeYicugVgnEiS94R7QDLJOV2u9xrAEn9KO5Nn-BXicExp5CEs59SYIrYxWBRhBV-9_YqhIEmXPtbSqieqDlo9V7GVKkMwZt0lJWiluqF7uCWgRqaqFDPUt7k1CMOPzD9aYH4KcOrRta2GFxoPrtQrUerSR9S5rdaVLLurLgZ7aQEiSxLLcQe6oXpdl6ryoE_BKoH2CuH_pp69yR1zrLTEubJXNoy8rFsjJ-Aw"
+    "web" : "https://routinerun.com/r?w=1&d=bZFNSwMxEIb_yhAPXpY9iHjosZTeBKmCB_GQzc62odnMOpm4LqX_3UkUpOolDPP1PnnnZBwFymxW5urudnOz3ZrGRDuiJh68O_q4By_QWXeEPGmNKYuPuMvRrG4akwSnZFYvJ9Njcuwn8aQVs8aBGIEmjGWFjYscSoAhYQv31gcYPCfRSg8LZbDaPRNXQYqQaMSO-qUOXCcYicuiVgnSMnYUVCOSYCv4IZoUL6Ew79D2MB-s1KUBhxpwwjCYc_Ob8umAwOgoJuHsShJ80VIuGkC06r5jq5UoyJzrbFO51RhtH6yawJAmOmLUIW1lpbhAfcuFtctdp5Q_tI92AfUT9AKFGtUD3ZmEpgn7f3if9WP4rmJVuYU1FrvqcXysd0IrSd-SZr8_qL9dEfjaLaRkSSzLBZxlprmt7a3z7C4QN1R9SKMNQWchqt9Qb2nOr3-WZMkc2wI0W9YffAI"
   },
   "colour" : "#64D2FF",
   "name" : "Picking it back up",
@@ -22,14 +22,17 @@
   "steps" : [
     {
       "description" : "Before opening anything else. Mail first and you are working on somebody else's morning.",
+      "symbol" : "note.text",
       "title" : "Read what you left yourself"
     },
     {
       "description" : "The reconstruction is most of the cost of an interruption, and it is faster spoken than read.",
+      "symbol" : "quote.bubble",
       "title" : "Say out loud where it stopped"
     },
     {
       "description" : "Whatever it is. Being back in it beats being right about where to restart.",
+      "symbol" : "arrow.right.circle",
       "title" : "Do the smallest next thing"
     }
   ],

@@ -5,11 +5,13 @@
   "steps" : [
     {
       "description" : "On paper or here. It stops being a loop once it is somewhere that is not your head.",
+      "symbol" : "pencil.line",
       "title" : "Write down the thing you are chewing on"
     },
     {
       "description" : "It is. Nothing decided at three has ever survived contact with nine.",
       "readiness" : "confirm",
+      "symbol" : "sunrise",
       "title" : "Decide it is tomorrow's"
     },
     {
@@ -19,6 +21,7 @@
           "minutes" : 20
         }
       },
+      "symbol" : "figure.stand",
       "title" : "Get up if it has been twenty minutes"
     }
   ],

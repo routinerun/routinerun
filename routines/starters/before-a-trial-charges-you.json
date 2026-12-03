@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "home",
@@ -14,24 +14,38 @@
     ],
     "slug" : "before-a-trial-charges-you",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=rZRLbxMxFIX_ypU3bIaJ6DIsUKFrKkEkFpSFM3OTsfDYIz86iqr-d861J9M0SMCCTR5-XJ_z3WM_qc5bn4PaqimHybJqVM-xC2ZKxjsM3zumkB1NHCgFo21DTo_ckz4kDJnU0m2Pf9TrxNRpazG3k4XEro-UPKWhlHgT6VHbzJG068ug1THhR2CmmHiK1PmRZcfJZ_JO1piAwqe4pTT78ov2fPCBcTB1gw5Hjs1aD_NVViNFuoG7ny19GrQ78jIPicviE43-kWk2aRAT8C22YPhjra-r2_MhIglrgs_JOP6SgeamUZEfOWh7m-5dh70pZMagWFHb709XJP-OycRXnLYvok2BAT7uYMKopSLxqI10w6cy59Eo4RbN0aF2njDS0mePsu4IatbPhS_O8BkMskvGCsZBx6LrJBCSSVYofAXKeWAnC0Sgem6u_exwqB5RKxWmA-p7wHcNHYIfi6YIpFVnS_du7ZHI7LkzPTdSH7YHDrx0XBBcKvkWDAD0fnYQpJNsmI09NwYLKyy1fVJTMNIGpZ6rWt1bNEtmRJF8S4LU9u3NsktcrD2QXVcWQU8oQFUookfWcJt8S7tzHCGenc_HQVqYYwmmRxrEjVwpH2vkDgYfSM-ltTvTl7K6SxmJOC37PxTY-5ySdzVIfmKRM6Q0xe1mo6cptviw3KKjG9110oVNzPtVfLzs5eV4pQzV04DEqOcfzf8AJa-EDzWHQktiObf0oO5Km3HTcSsflNCSNdrFWd4T6efFBQNWTFbjJJ7r6le-LsTTJA04lHNDacGtMHmP8qcl9abcM7aR5xIxbO00ulOGvaQbQJCsBSEqHlk6FIAERCIYqOXSXQD9VEpgcyOm598DimNmH9KwvGXqz3F894-Qd1cvwMvdr8gEn4lnxvIMLYR1wltYRxf39QUps465l-ecIqN4vyJYzcozKqbWlK4ES3riadx7K5wC9yZ1OmD8Fw"
+    "web" : "https://routinerun.com/r?w=1&d=rZVNb9w2EIb_ykCXXBQZ7VE5BE5yKQrYQGMgh6YHmppdEZZIlRxZWRj73_sOKe2uNwnaQy_-4Mdw3mfeGb1UNgxhjlVbTXOcBq7qquNko5vEBY_le88UZ08TR5LozFCTNyN3ZHaCJSctfRYThUx6SrT0zvYNPfRMOxeTUBKeaDFOEu1CJEOdESZrhgEhHjQese9STcZ3JLg2GNySPjLnu4lsGJkk0CHMFLyecRFRDqklWUL-ix4ZwRnJkO1N3PNFPOyXVGsNYnu2Tw197I3f87qPfNbDBxrDM9PipEesLONQ3jeJfBC3c9YoF8RPgSAiLLgXEu707PV9pdAAojICvQ8lMVPQbdmpFpwJsWMl7_x9_quuYpjFef5jBvlf8e_s70qcl8lEM7Y5yhEHEz9zNMOt3HuLfYkzY1F5Ve2fL1clvO26n4JXKNK7pDV-k-jZDDMr2Y2My8QBwaOeYxZPPBqnNgiS9wIcosVJbu8Re56w0tBdQFi_R2kUkkLEG2EG6NmLG5RVD6qa1yHTvONvcuEU8FcgbDoASZD1UuXkoOecfXWE6sP4GAYsQxvWjHIUJ4Oe_Izib5VZz1_DUauaEYlJdkGPZAPs4mvaxTBmgQk1KKIbuvcnV6nmjq3ruNb4YIidyKtJFWhLa92m6CwfVdAp2y4Mg4nKrLEu2tx5W9pfogP6Liwe2RvR6IsbNvusIkw3gIxy0UT1t7ZC1b6FcX5E6njd2aiQwtGks5aRDSBIgO-3voIm9mHe92qTOeUOC3CcatR5oc5XajuHH_DuK4V_w0n61Gji0_caP7kuv2qszDDlYQ3_Pqt7nEXQZdnLYWLNtheZUntzY6YpNfgxcANT3RhrtXY3aX48aUuXDrhcL6WBqKmHafNLUVutQv4u9RfXfmee1L1OquNf9f9B-7dXNbwyBumUhelzO2lBtLuWlr5Wn7LBMBUxwb5Wq8nAPC06j9UcFzOlDN4Cj5RbOf2KzQUAmrTGu_xuzFW-Va7vEP6wNq_L44KHxEv2Nq5aAwPk5aB9Baiw6VoGRNxzQ19CzBP0PZ05rtOmNAZpsO_6W2cnSH08PVDscHbUtx9bqVzA6VoZPuHJ4tPNov_SML_8xwo-XM3B8wQsxJW-S1uJ8oevFMgIPjtldYVX5mje9cydfk0pMYJ3heBlG-VP1k-E61b-6mxNdCpOtu05RuTOiTUR6_8A"
   },
   "colour" : "purple",
-  "description" : "One run per trial, named after it. Add a date called Trial ends to the run's values and the last three steps come to you on their days: two days before it charges, and the day after, to check. Change the date and they move with it.",
+  "description" : "One run per trial, named after it: Start asks which. The first step waits for a date called Trial ends, and the last three steps come to you on their days: two days before it charges, and the day after, to check. Change the date and they move with it. They come as notifications, so allow those when it asks.",
   "name" : "Before a trial charges you",
+  "order" : "inOrder",
   "routineRun" : 2,
+  "runName" : "{param:trial}",
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "Add a date called Trial ends to this run's values: the date in the confirmation email, not the one you signed up on. Nothing below comes round until it has a day.",
+      "description" : "Add a date called Trial ends to this run's values: the date in the confirmation email, not the one you signed up on. Nothing below comes round until it has a day, so Next waits for it.",
+      "readiness" : {
+        "value" : "Trial ends"
+      },
+      "symbol" : "calendar",
       "title" : "Say when it ends"
     },
     {
-      "description" : "The amount and how often, from the same email. On the day you decide, it is here on the run.",
-      "title" : "Write down what it will charge",
-      "values" : {
-        "price" : ""
-      }
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "What will it charge, and how often?",
+            "value" : "price"
+          },
+          "title" : "Write the price"
+        }
+      ],
+      "description" : "The amount and how often, from the same email. On the day you decide, it is there on the run: {param:price}.",
+      "symbol" : "dollarsign.circle",
+      "title" : "Write down what it will charge"
     },
     {
       "deadline" : {
@@ -41,6 +55,7 @@
         }
       },
       "description" : "Not whether you meant to. Two days is enough to use it once on purpose and find out.",
+      "symbol" : "questionmark.circle",
       "title" : "Did you actually use it?"
     },
     {
@@ -48,6 +63,10 @@
         {
           "open" : "https://apps.apple.com/account/subscriptions",
           "title" : "Subscriptions on this phone"
+        },
+        {
+          "run" : "finish",
+          "title" : "Keeping it"
         }
       ],
       "deadline" : {
@@ -56,9 +75,12 @@
           "value" : "Trial ends"
         }
       },
-      "description" : "One or the other, now. \"Decide later\" is the answer that charges you. The button opens the subscriptions this phone pays for through Apple; anything billed elsewhere is cancelled on its own account page.",
-      "readiness" : "confirm",
-      "title" : "Cancel it, or write down what it is worth to you"
+      "description" : "It will charge {param:price}. One or the other, now: \"Decide later\" is the answer that charges you. The button opens the subscriptions this phone pays for through Apple; anything billed elsewhere is cancelled on its own account page. Worth it? Keeping it ends the run here.",
+      "readiness" : {
+        "asks" : "Cancelled it?"
+      },
+      "symbol" : "xmark.circle",
+      "title" : "Cancel it, or keep it on purpose"
     },
     {
       "deadline" : {
@@ -68,6 +90,7 @@
         }
       },
       "description" : "The confirmation, not the button. This is the step that catches the cancellation that needed a second page.",
+      "symbol" : "checkmark.circle",
       "title" : "Check it actually cancelled"
     }
   ],

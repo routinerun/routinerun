@@ -1,12 +1,18 @@
 {
   "colour" : "#C77700",
-  "description" : "One run per document, named after it: a passport, a licence, a visa, a policy. Add a date called Expires to the run's values and the steps come to you two months before. Change the date and they move with it.",
+  "description" : "One run per document, named after it: Start asks which, a passport, a licence, a visa, a policy. The first step waits for a date called Expires, and the steps come to you two months before. Change the date and they move with it. They come as notifications, so allow those when it asks.",
   "name" : "Something that runs out",
+  "order" : "inOrder",
   "routineRun" : 2,
+  "runName" : "{param:document}",
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "Add a date called Expires to this run's values. A passport, a licence, a visa, an insurance policy: the ones that are fine until they are not. Nothing below comes round until it has a day.",
+      "description" : "Add a date called Expires to this run's values. A passport, a licence, a visa, an insurance policy: the ones that are fine until they are not. Nothing below comes round until it has a day, so Next waits for it.",
+      "readiness" : {
+        "value" : "Expires"
+      },
+      "symbol" : "calendar",
       "title" : "Say when it expires"
     },
     {
@@ -17,6 +23,7 @@
         }
       },
       "description" : "The government's or the insurer's own page for renewing this one, not a forum. Add it to the run as a link, and next time it is already here.",
+      "symbol" : "globe",
       "title" : "Find the official page"
     },
     {
@@ -27,6 +34,7 @@
         }
       },
       "description" : "What to bring, how long it takes now, whether it needs an appointment.",
+      "symbol" : "list.bullet.clipboard",
       "title" : "Find out what renewing actually needs"
     },
     {
@@ -37,7 +45,10 @@
         }
       },
       "description" : "Two months is the gap that makes this dull rather than expensive.",
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Started the renewal?"
+      },
+      "symbol" : "play",
       "title" : "Start it"
     }
   ],

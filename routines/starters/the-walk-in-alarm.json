@@ -1,7 +1,8 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications",
+      "Alarms"
     ],
     "firstShelf" : false,
     "group" : "work",
@@ -14,7 +15,7 @@
     ],
     "slug" : "the-walk-in-alarm",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=jVXtaiNHEHyVZsHkDqSVHRsuKD-Cz8ZcSC4XcgYTDv-Y3WlpB-3ObGZmvQijd8oz5MlSPSOdtY4O8sNGOx_d1dXVNc9F7Vo3-GJZVO3AxazQHGpv-micxeKd8zQ2bEnRqNrN3FiqnWvZk2elAxZ9tyRnmfxgqce6arFU0rXWFBsmrSKTsvgwHZOJtDI-RBrZxnSZokvncP27QE8KIMIsXdgCFtUNr7Au355X3qzZK4EGFF2v7BZ7dugq9qGkP-VCw6qNDWnulY8dsuCEH1oOWKqNZlSjIplAG-7jjyn11cU_f99ljPhapSj4FxDLAzv-ZP3u9prunNN04zSXIMqqjsHQPfYO1KTaZctFDsXyS_GrC4Hcaop9SdqEWnmNIlo9b7jVyIrIqnJPBzgrEN-5lFtZusqIMjHa1YNUJmy--fLbDd1--PCZ1oPRytY8o9pEY9dTwPTD_Or8qry4eHzTxNiH5WIxjmOp-6a0tW6aUK7d04Ltk_HOSnDVzjOVixY1zHs3sp8fcszZrlsTmoXr2b59u6fe2NBzHZ0H5XUD-qlTW9S6WrEvi8dZ4d0AZPzHAGV9PysCP4GR9jp-QshiGf3AWIzcC3XPr4T4IG2TPgS2AdwEtd3TEQyuZ5GaFVa2ldNb2lg3BmlTNLGVPj14AyVqN9qsN8gXLOFA1lyxfC6yNPc7hC7gGg4kmaYs8r3bzZ6LaojR2YxTOMBG5HZ59u49ZKe6s8trEe7Zu9sjADeqbVNq2Sp2j69H7X6_NaM0c07YoRrNrzA3GfTGxFrqDA4TF-KkPLXhr7cg7xptw5FJfSnx_y9hItoTtUz2TxT0Gd0X1IM1cXZM-qu2ladIOjntk2qm6Q9lTSF8ZIXUWhm_nYlxbRg-YursSEENNXwhdb2krA9J3Zh1wy9COIb3u3dVPiSikEMyuBNYfTqyF88JSD_bg-Oxqhu4RkgNd7IMZCX9wtzvU2RX0U703gyTfn8Uq0heBp8UmRQnUkVSYRNINLGly3PqjB3gTOhING26qGwYZTpfAr9X9YYQNtsQMlfcuvEnOQG6wXeWzF8o95AmTOBW3wwgzRaKEh75scdTLC_Pd7vd438reDCxQcgjT4aZJpfOr4hM5r5NM6q2-c049qFk_YfmJrpGJXC9-ADsKAkBvotf-WGIkEmAZsR_JRGCDX7K0O3RQ7J2gD-ZMdzOtvGS5BtKuH-ZiJDnQ95I_Mw4YcIl3TcmpKfVhL1oauf1MZqvcslbaQ7DtqtcKxONJ6xzHUdUEOCIqxY2Uez-BQ"
+    "web" : "https://routinerun.com/r?w=1&d=jVZhb9s2EP0rBwHFWkB2kiVbB_fDkCYIOmxphzVAMRT5QIsni7NEaiQV1Qj8n_Yb9sv2jrIdKXCAFWgrU-Tdu8d37_SYFa52nc8W2bLuOMszzaHwpo3GWSzeOE99xZYU9apez4ylwrmaPXlWOmDRNwtylsl3llqsqxpLc7rUmmLFpFVkUhY_TMNkIpXGh0g925gOU3RpH45_F-hBAUTI04ENYFFRcYl1-e259GbFXgk0oGhaZTd4Z7tmyT7M6U85ULGqY0WaW-VjgyzY4buaA5YKoxnVqEgm0Jrb-C6lvjj795-bASN-lSkK_gmI5YEdf2X95vqSbpzTdOU0z0GUVQ2DoTu821OTapdXLnLIFl-z31wI5Mop9gVpEwrlNYqo9aziWiMrIqule9jDKUF841JuZeliQDQQo13RSWXC5uuvH6_o-sOHz7TqjFa24JwKE41dTQHTT7OL04v52dn96yrGNixOTvq-n-u2mttCV1WYr9zDCdsH452V4KqeDVSe1Khh1rqe_WyfY8Z2VZtQnbiW7Zs3O-qNDS0X0XlQXlSgnxq1Qa1lyX6e3eeZ85pFacZ-Sk955l0HrPxHB619n2eBH8BRfRk_IUm2iL5jLEZuhczHbNnF6OzwbF2PSElBwcjuPIsm1nIjXw6LJLu2989F_UUkIHca2AbwHNQG8pkey8mUQvBf3V6trizfkcMx35sAXQzSLlRds6YnIDn1BgJMTXOQuzRL2jOnu6nGRF6F62xEkNK7BmdyCo4-8jdpEBNDkoKJIjkJA7oCKHjMUq9MOdiCrU2zdDWWBWjjGo4gv2FtumZMkTfArl1vh-ZLcVfYMDSghH8CLmKCJHEs227z6TWIACQZ14tXb9-j51Tz6vxSuvbV2-tRwivQlFLJqyNXcrd7lVMyHCdCALeWljCNAeTaxEJIDQ52ExIfh2KXXNcTBaz5EAW9XkDDODKpLwH5_yVNOvhIbZP3Rwr8jFaQKjorFzwiPbX0IDvRzKSstkKpx1g86oWT8qZ49nVOMd2yAhatjN_kYutraNCbYvDroLoCrplkgOZIgpHUlVlV_KSMCd6x5mTfCPrv3i2HAKJXCSCWN4Hcpi1jpU3h_mL3s4JVUcFvQ1KLk2WgntOvzO0uxeDH2kl3V91ULKEybQvoS_dtBPBWvDcNBwwekV52BEEkFdaBRFcbOj-lxtgOVo9bjaZOB5UNvdjdOB_spKwhyVG296pYE3INZg-UULDrf5YduDbc26DFv0HNPneYlLZ8MYCoSOhMIOVhBzJbnJ9ut9v7oSylazhJanS4jvyv4YLZ4nR-9uOzP_kLVoMOqW9leT_28DplTs4moX7ALT73Xpgj4I8cEOMxzd3hu0Ay7KSV03IzfAWMJ0sa5ntBpvvqlVDjxcwwTpJ4MUnxNIz6CGkH6FxsVBIhWOefXVH0KozVej36Vlg5cDdxDoQTiWL7IesLkr176vMwdL18BuFxAI6xIgPBhPT1ZMJO3QUG5QQeJv48YiCMEB60PmxPjnO0D5_Ut_0P"
   },
   "colour" : "blue",
   "description" : "For when a walk-in cooler reads warm: one run per alarm. Add the date and time it first went warm to the run's values, and your chef's and refrigeration company's numbers. Your health department's rules decide what is kept; the 41°F and the four hours here are the FDA Food Code.",
@@ -22,15 +23,25 @@
   "notes" : [
     "Loss of refrigeration: discard cold-held food above 41°F for more than 4 hours, and document it ([NC DHHS guidance, citing FDA Food Code 8-404.11](https://www.dph.ncdhhs.gov/environmental-health/loss-power-guidance-english/open)). Your inspector's chart may differ."
   ],
+  "order" : "inOrder",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "What the sensor says, and since when if anybody knows.",
+      "buttons" : [
+        {
+          "now" : "warm since",
+          "title" : "Warm since now"
+        }
+      ],
+      "description" : "What the sensor says. Warm since now, if it just went off; otherwise a date called warm since, with when it first read warm. The four hours are counted from it, so Next waits for it.",
+      "readiness" : {
+        "value" : "warm since"
+      },
+      "symbol" : "thermometer.medium",
       "title" : "Write down the reading",
       "values" : {
-        "first reading °F" : "",
-        "warm since" : ""
+        "first reading °F" : ""
       }
     },
     {
@@ -41,6 +52,7 @@
         }
       ],
       "description" : "The chef, or whoever can be in the kitchen soonest.",
+      "symbol" : "bell",
       "title" : "Wake whoever is closest",
       "values" : {
         "chef" : ""
@@ -54,6 +66,7 @@
         }
       ],
       "description" : "Say the unit, the reading and since when.",
+      "symbol" : "phone",
       "title" : "Call the refrigeration company",
       "values" : {
         "refrigeration" : ""
@@ -61,6 +74,7 @@
     },
     {
       "description" : "Meat, dairy, cooked rice and sauces first. Write the highest reading.",
+      "symbol" : "thermometer.high",
       "title" : "Probe the warmest food",
       "values" : {
         "probe °F" : ""
@@ -68,10 +82,12 @@
     },
     {
       "description" : "Into the reach-ins, or onto ice. Keep the walk-in door shut.",
+      "symbol" : "shippingbox",
       "title" : "Move what you can"
     },
     {
       "description" : "It asks every 30 minutes until you answer.",
+      "symbol" : "snowflake",
       "title" : "Back at 41°F or below?",
       "triggers" : [
         {
@@ -85,7 +101,18 @@
       ]
     },
     {
+      "deadline" : {
+        "from" : {
+          "days" : 0.16666666666666666,
+          "value" : "warm since"
+        },
+        "tellMe" : "alarm",
+        "warn" : {
+          "hours" : 0.5
+        }
+      },
       "description" : "Within four hours of the first warm reading, by your inspector's rules. Write what was thrown out and about what it cost, for the insurer.",
+      "symbol" : "trash",
       "title" : "Decide what goes",
       "values" : {
         "cost" : "",
@@ -94,6 +121,7 @@
     },
     {
       "description" : "The readings, the times, what went. This run is the record.",
+      "symbol" : "doc.text",
       "title" : "Keep the record"
     }
   ],

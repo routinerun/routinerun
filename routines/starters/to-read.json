@@ -14,7 +14,7 @@
     ],
     "slug" : "to-read",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=hZGxbsMwDER_hdBseOjorWOXtKi7FR1om46JKKJB0XGNIP9eykmXLl0kgRKPd0_X0EuURUMTurhQqMJAuVeejSV58VmN-0gZTEAJB4hopDW8JGhxROUKZqWcoZ1QqYJ-EskE77IYJ9-XVIFNlODj3l8BpgEI-wkipxN01MvZ5RGy0exP0UBmShnYangvE739DJy8cQPRgbSBg6zQKadjBvEpo-iK-tBuTzxDJLtfHaX2TAnP5GEeHrygd39uLzRPVciGW371saExXagUaM6h-bz-xZG2dSKlYspXLsb35NAtZpKaBw22_1E4RANU5UvJ_4vAQ4xOGFYnQRc_-IwV2SWONbzt4gf6Nr93pU0WmPDidpRpKMg8m7HFkraltMODkTXbTqOYDrcvz7edO4nl00VO4fYD"
+    "web" : "https://routinerun.com/r?w=1&d=hZA9T8QwDIb_ipW56sDYjZHlQJQNMaSte7UujYvjXKlO999xeoeEWFiayonfj-fieg6cxTWuCxld5QZMvdCixNGGj6LUB0ygDIJ-gOAVpYanCK0fvVAFi2BK0E5esIJ-Yk4Ir5yVop05VqATRni77Vfg4wDo-wkCxRN02PNs8h6S4mJPvQIvGBOQ1vBaHG19Boq2uAHLgNLAgVfohOIxAZvLyLJ6uWu3J1ogoN6ujlxbp-hntDL3DDaQWz6L55qHyiX1W3o2W9eoZCwDXJJr3i9_ccRtnVCwhLIvleB7c-iyKsfmToP0fxQGUcGL0Ln0_0FgJUYjDKuRwLP9mMfqySSONbzs4gf8Urs3pY0zTP5scYRwKMisW9rmjoOFTZ_ZktUGpTYbXuuB12gPlDQUHC3GnS6MJEl3XKWVu378EumYT-76DQ"
   },
   "colour" : "blue",
   "description" : "Articles to read later. In Safari, press Share, choose Routine Run, then To read, and each link becomes a step that opens it. Read them in any order: Now brings one forward, and Skip lets one go.",
@@ -24,6 +24,7 @@
   "steps" : [
     {
       "description" : "Anywhere there is a Share button: press it, choose Routine Run, then To read. It arrives as a step, after whatever is waiting. Press Next when you have tried it.",
+      "symbol" : "square.and.arrow.down",
       "title" : "Send the first one here"
     }
   ],

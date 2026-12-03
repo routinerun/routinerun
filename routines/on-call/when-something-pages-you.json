@@ -15,11 +15,12 @@
     ],
     "slug" : "when-something-pages-you",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=fVRNaxsxEP0rw156cdeQQwvJKYWW9NJAXMih9KDVznqFtZKQRt6YkP_eN7JTQgkFY2RpPt6898bPnY0-1txdd5nHbtONXGx2SVwMuNuJyVJoOJGTwn6ideZAJyRQMnsX9mRS-lAoRHGTs0bTKNdQyNBujllsRbqpEpfz2-pkpjsTRs_09chByAXU3qCwszMF5rGQu9_R1ecbQnw7ftKOVBQLYhXNjAo95VjFBUa_3sZlO7NP2xg-WuM9lTmuhfDV03dAELdwLpTZoItWa0AMWZPHGyosaMYkkVZz4BbgJpKZKc36sDqUHJgmY5nGuIYeVAWzMDh6VEpKXFhmJQS8cNEKiLgAfKjg8mrTFT5yNv5W7oNFpuTKuBROpbv-9dwNVSSG89mF25ReQ2JiFWMWSeV6u_3P2OgpTrzCuourzqOjAVihmrqX3__q-xMTGs8ZAkDCNrAFt4G9Eu3BMo9QqKfH2YD7colge9gQHqEaro_GV3CHqkmjRblZXKjCpY39iuiBzSXDWKlAe6LJqeteNs__4Lqv6B7ruAHpU8yqTLWNXhNOjeceLoIfY1OpYAoEGZwzQ3k_YpwhjmoUFf3oihNgKw7EtxkK56PDeY-ph1ocZ0UNe4xgtgA39iIA3fKG0Z05qf-RnpUd1-zk30G_i61H4CehBNvBx_joVY5i6BDUmuqYvxDPpL02urUa4nncM17eafAjrm1jPF-AGNpXwFav688VmzfT0oiDnK21OPSC_4quYduADE7ITMJ5xRaUtwge25sa_SyYxivtB60-Y-c5QIN3kH2JulaqRSgrmvW0cyIqnC5zAwejvW31zT21P4CY21ZrECqpVctpGaJHyMDe94MBHd3LHw"
+    "web" : "https://routinerun.com/r?w=1&d=fVRNaxsxEP0rw156cdfQQwvJKYWW9tJAXcih9CBrx97BWmkrjbw1If-9b-QkTUIohCBrpZk370O3nU8h1dxddJmHbtUNXHyWWSVF7G3UZS20PZFo4bCjZeRIJ1yg2e0l7snN85tCMansxDu7RrnGQo42Y8rqK667qmk6f1tER_ri4hCYPh05KklE7RUKix8pMg-F5HpD7z5cEs635XvrSMWw4KyhGVGhp5yqSmT0632a1iOHeZ3iW-9CoDKmpRD-9fQVEFQmzoUyO3Sxag2II-_ycEmFFc2YNNHiDtwOyI50ZJpH-7AISm6Zds4zDWmJPaiKbmJwdGOUlDSxjkYIeOFiFXAi5YGNWonXbbXq7iF_r2D33aorfOTswpVeR49amitjU3ku3cXP225bVVM8ryVezfPDkTSzyTOqzuVivf4PEeiposGAfkmLTWjDAmqhOnd3v14q_gMzu8AZkkDURoEH25GDUR_AOw_QrKeb0UGNcn-C_WFF-AgdsX10oYJNVJ3ttBpbk8SqXM5jn6ZtCuim_Ef7ye2j7E4gbx9cKU8Qf2d3X9F5rZjmRDsxn96tbl_gvq5Al-qwgky7lE3L6psgLp6aMj18BwenpmvBlDjksM4Mr4QB427TYNYymxyliAJ7EQjTZiycj4L1HqxsaxHONhUMNYB5oL5AkiLQTd2T-X5XLgZwcvnQe8keY_0bb-NOFihUz0auNH-GV4bbpAYhgi2a4WMEA3-2lZM6OkTzulnwcYIz5484Wl6yk9Iy_tD_ytvNwMOeceGVvt_S0pIZ-B6foz0mKpYp-7kg4SNNjW60aIhUAAGuLhb3lrQMJsntlPOCtJVnwOBjL6EP4PAJsJt2xXJ2Vt_KmIYHazriyeEIQV8B_DFZqk3YWBZg6GkjquYCe0saZrj6GYIlA8LYG0GoxMuQ5dii-gDms_xpL1TK7dmxMuhlyXmsseUQ-q0Dj93dXw"
   },
   "colour" : "red",
   "description" : "Starts by itself when your paging app's notification runs a Shortcuts automation with Handle Event in it, which needs iOS 27; on iOS 26 you start it by hand. routinerun.com/help/on-call shows how. Its timers reach you with a card; set one to wake you if the phone will be face down.",
   "name" : "When something pages you",
+  "order" : "inOrder",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
@@ -33,23 +34,28 @@
       ],
       "description" : "The alert, not the channel it landed in. What is the check, and what value tripped it.",
       "minutes" : 2,
+      "symbol" : "text.magnifyingglass",
       "title" : "Read what actually fired"
     },
     {
       "description" : "Out loud, before touching anything. Half of these are a threshold nobody has revisited since the service got busier.",
       "readiness" : "confirm",
+      "symbol" : "questionmark.circle",
       "title" : "Say whether it is real"
     },
     {
       "description" : "So the next person on the rota knows somebody has it.",
+      "symbol" : "hand.raised",
       "title" : "Acknowledge it"
     },
     {
       "description" : "Now, while it is a guess. It is worth more than the tidy version you write afterwards.",
+      "symbol" : "pencil.line",
       "title" : "Write down what you think is happening"
     },
     {
       "description" : "Both are answers. Sitting on it is not.",
+      "symbol" : "wrench.and.screwdriver",
       "title" : "Fix it, or hand it on"
     }
   ],

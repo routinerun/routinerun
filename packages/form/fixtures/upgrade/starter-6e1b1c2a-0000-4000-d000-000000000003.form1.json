@@ -6,26 +6,32 @@
   "steps" : [
     {
       "about" : "One sentence. If it takes three, you have two problems.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "What broke"
     },
     {
       "about" : "And how long after it started. That gap is the thing worth fixing.",
+      "symbol" : "bell",
       "title" : "What told you"
     },
     {
       "about" : "The half everybody leaves out and everybody needs.",
+      "symbol" : "xmark.circle",
       "title" : "What you tried that did not work"
     },
     {
       "about" : "A check, a number, a different threshold. Something you can actually go and make.",
+      "symbol" : "eye",
       "title" : "What would have caught it sooner"
     },
     {
       "about" : "Customers, teammates, a downstream service. A number if you have one: 40 minutes, about 300 people. \"Some users\" does not count.",
+      "symbol" : "person.2",
       "title" : "Who felt it, and for how long"
     },
     {
       "about" : "One, not a list. Say who does it and by when, and put it where that person will see it. A follow-up with no name on it is a wish.",
+      "symbol" : "calendar.badge.plus",
       "title" : "One follow-up, with an owner and a day"
     }
   ],

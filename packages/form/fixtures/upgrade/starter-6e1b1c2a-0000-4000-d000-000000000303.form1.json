@@ -6,16 +6,20 @@
   "steps" : [
     {
       "minutes" : 15,
+      "symbol" : "sofa",
       "title" : "The rooms they will actually be in"
     },
     {
       "about" : "Somewhere to put things down is worth more than everywhere being tidy.",
+      "symbol" : "sparkles",
       "title" : "One surface completely clear"
     },
     {
+      "symbol" : "cup.and.saucer",
       "title" : "Something to drink, including for whoever is not drinking"
     },
     {
+      "symbol" : "basket",
       "title" : "Put the washing away or shut the door on it"
     }
   ],

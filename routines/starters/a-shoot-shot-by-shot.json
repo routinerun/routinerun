@@ -14,7 +14,7 @@
     ],
     "slug" : "a-shoot-shot-by-shot",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=hVJNixsxDP0rwpdehhx6zC3bHhcK7cIelh40Y00s4rGCrdkwLPnvlZwN7JZCYcBjWX56H34Lk2RZa9iHM5dTGELBhWx3gJZEdPBFYdz6asdVVuVCP9cS9l-H0OiVKuaD_iiTXdO6khWVzi3sX95CpDZVPiuLtYcH0QQjqlJlagOMvp-wxraDp8QN7NNEICXbPAOxHap1lOIcCKIUgox2f-dUCKNRaTbKVJSZ62JVZc0u4FvCeiTAEmGWuqCG6_A3oefKSkA4JXBkLoAN8Db6kjgTbLICVrKSAXE5QqJKzpY2I5TFKir2Rdy-tLtlPtN4uxSyX8eINHEkAyWrVuvYQGbvWD7C2IV3f3cflBxi7EeeQOtoFyw3OfeWRz4m7XObrCUOXc5cLUrHnRJNp0_9v5wo8L888SA9CLccLa3ptJ538F1cPGvXDxW7CkunuNAkC92zizzP1uIgI-mFqHSUCObQzRjI0tQJ_j_DB5vuQ1d7CRfukJblLZVM-EqfTUCzspPobypcf9tT3JZRsoObFxXD9Q8"
+    "web" : "https://routinerun.com/r?w=1&d=dVLBihsxDP0V4UsvYdj2mEtJ22NhoS3sYelBYysZE8cOtmbTIeTf-zTZlEm3hQGPZT1J7-mdnS-pjNWt3THmvVu5zAfBbUNtKEVXdij103ziuZZRY5ZvY3brDyvX5EUqp40-Zg-Y1lEQVDk2t34-uyDN13jUWJDuPhUdqGdVqVHainq7e66hdfRjiI3w6SBUckI_FMGNFRk52wxCoWShxMB3NopwwCgNrc6O2769aUF-4LqTsGxF21IPlhA-ugtmnQ59SUBeQVP3_uGhQ8S4atRkWnyeqxDn8AoG8G9uTzWqkLAfyIaMmbgRX1mchpiEpjISV0EIhWLe0SBVjLhM4JYKIlrwBZ7etZv61hMSmCqCX6sRxMcgKCqIVmRMVLaWcViWAeB1VSbVH5YpNu36MSVZEtyEMCNsx21ucuJ8ZblA7gYFsl_gvlpsnrGVMUNmo76tcJDN4Afx-_siHk-VFxW-G02K_1LUHGWOsN0zdur347GjL8WkizqrR5VnDWCTbDIN5SA3E4W43SLFivSiJ5E8VwkEfa-yUipNbeT_mgk9JdAIH56il3u_yC_YJXMKNb7IgpGBbL4bCt1hmuv6kzBy7xRR3i0FZaxwHn_2qrv8XL0R7_Ib"
   },
   "colour" : "pink",
   "name" : "A shoot, shot by shot",
@@ -23,25 +23,35 @@
   "steps" : [
     {
       "description" : "Both batteries, both cards. This is the only step that cannot be done later.",
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Both batteries charged, both cards formatted?"
+      },
+      "symbol" : "battery.100.bolt",
       "title" : "Charge and format"
     },
     {
       "description" : "Write each one in as a step while you are standing here. They belong to today's shoot, and at the end you decide whether any of them belong to the routine.",
+      "symbol" : "list.bullet",
       "title" : "Add the shots you want"
     },
     {
+      "symbol" : "lightbulb",
       "title" : "Light and sound, one frame to check"
     },
     {
+      "symbol" : "camera",
       "title" : "Shoot it"
     },
     {
       "description" : "Once is not a backup. Doing it here rather than at home is the difference between a bad day and a lost one.",
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Backed up twice?"
+      },
+      "symbol" : "externaldrive",
       "title" : "Back it up twice before you leave"
     },
     {
+      "symbol" : "tag",
       "title" : "Label the cards"
     }
   ],

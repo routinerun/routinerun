@@ -1,16 +1,25 @@
 {
   "colour" : "teal",
-  "description" : "Logistics only. Add a date called Procedure to the run's values, with your arrival time: the steps come before it, and a moved appointment moves them all. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
+  "description" : "Logistics only. The first step asks for a date called Procedure, with your arrival time: every step after it is counted back from it, and a moved appointment moves them all. The two halves of the prep ring as alarms and the rest come as notifications, so allow both when it asks. Every time, food and medicine is what your practice's sheet says, so change the numbers to match yours. This promises nothing about your results.",
   "name" : "Colonoscopy, the week before",
   "notes" : [
     "Your practice's instructions come first. Practices differ on food days and dose times, so every time here is yours to change."
   ],
+  "order" : "inOrder",
   "routineRun" : 2,
   "steps" : [
     {
+      "description" : "Add a date called Procedure to this run's values, with your arrival time: the one on your letter. Nothing below comes round until it has a day, so Next waits for it. Moved appointment? Change the date and every step moves with it.",
+      "readiness" : {
+        "value" : "Procedure"
+      },
+      "symbol" : "calendar",
+      "title" : "Say when it is"
+    },
+    {
       "buttons" : [
         {
-          "open" : "sms:%7Bparam%3Adriver%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
+          "open" : "sms:%7Bparam%3Aphone%7D&body=Can%20you%20drive%20me%20home%20after%20my%20appointment?",
           "title" : "Text the driver"
         }
       ],
@@ -20,7 +29,8 @@
           "value" : "Procedure"
         }
       },
-      "description" : "First add a date called Procedure to this run's values, with your arrival time. Then book someone your practice accepts, usually an adult. It asks every evening until it is confirmed.",
+      "description" : "Book someone your practice accepts, usually an adult. Choose them from Contacts and the text goes to their number. It asks every evening until it is confirmed.",
+      "symbol" : "car",
       "title" : "Ride home booked",
       "triggers" : [
         {
@@ -29,10 +39,7 @@
             "at" : "19:00"
           }
         }
-      ],
-      "values" : {
-        "driver" : ""
-      }
+      ]
     },
     {
       "buttons" : [
@@ -48,6 +55,7 @@
         }
       },
       "description" : "Iron, blood thinners, diabetes medicines, GLP-1 medicines. Write each answer. Do not stop anything on your own.",
+      "symbol" : "pills",
       "title" : "Medicines to pause: call and ask",
       "values" : {
         "answers" : "",
@@ -62,6 +70,7 @@
         }
       },
       "description" : "The sheet says when the low-fibre food starts, often 3 to 5 days before.",
+      "symbol" : "bag",
       "title" : "Pick up the prep kit"
     },
     {
@@ -72,6 +81,7 @@
         }
       },
       "description" : "From the time on your sheet.",
+      "symbol" : "drop",
       "title" : "The day before: clear liquids"
     },
     {
@@ -83,6 +93,7 @@
         "tellMe" : "alarm"
       },
       "description" : "At the time on your sheet. Change the hours to match.",
+      "symbol" : "alarm",
       "title" : "First half of the prep"
     },
     {
@@ -94,6 +105,7 @@
         "tellMe" : "alarm"
       },
       "description" : "Counted back from your arrival time, so a moved slot moves the alarm. Set the hours your sheet says.",
+      "symbol" : "waterbottle",
       "title" : "Second half of the prep"
     },
     {
@@ -104,12 +116,13 @@
         }
       },
       "description" : "At the cut-off your sheet gives.",
+      "symbol" : "nosign",
       "title" : "Nothing more by mouth"
     },
     {
       "buttons" : [
         {
-          "open" : "sms:%7Bparam%3Adriver%7D&body=Leaving%20now.",
+          "open" : "sms:%7Bparam%3Aphone%7D&body=Leaving%20now.",
           "title" : "Text the driver"
         },
         {
@@ -124,6 +137,7 @@
         }
       },
       "description" : "The medicine answers are on the run, for the desk.",
+      "symbol" : "figure.walk.departure",
       "title" : "Leaving: text the driver, bring your answers"
     },
     {
@@ -134,6 +148,7 @@
         }
       },
       "description" : "What the doctor said and when to come back.",
+      "symbol" : "doc.text.magnifyingglass",
       "title" : "Results, and the next one",
       "triggers" : [
         {

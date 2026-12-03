@@ -1,12 +1,15 @@
 {
-  "about" : "One run per document, named after it: a passport, a licence, a visa, a policy. Add a date called Expires to the run's values and the steps come to you two months before. Change the date and they move with it.",
+  "about" : "One run per document, named after it: Start asks which, a passport, a licence, a visa, a policy. The first step waits for a date called Expires, and the steps come to you two months before. Change the date and they move with it. They come as notifications, so allow those when it asks.",
   "colour" : "#C77700",
   "name" : "Something that runs out",
+  "order" : "inOrder",
   "routineRun" : 1,
+  "runName" : "{param:document}",
   "severalAtOnce" : true,
   "steps" : [
     {
-      "about" : "Add a date called Expires to this run's values. A passport, a licence, a visa, an insurance policy: the ones that are fine until they are not. Nothing below comes round until it has a day.",
+      "about" : "Add a date called Expires to this run's values. A passport, a licence, a visa, an insurance policy: the ones that are fine until they are not. Nothing below comes round until it has a day, so Next waits for it.",
+      "symbol" : "calendar",
       "title" : "Say when it expires"
     },
     {
@@ -15,6 +18,7 @@
         "days" : -60,
         "value" : "Expires"
       },
+      "symbol" : "globe",
       "title" : "Find the official page"
     },
     {
@@ -23,6 +27,7 @@
         "days" : -60,
         "value" : "Expires"
       },
+      "symbol" : "list.bullet.clipboard",
       "title" : "Find out what renewing actually needs"
     },
     {
@@ -31,6 +36,7 @@
         "days" : -53,
         "value" : "Expires"
       },
+      "symbol" : "play",
       "title" : "Start it"
     }
   ],

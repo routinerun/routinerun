@@ -6,19 +6,23 @@
   "steps" : [
     {
       "about" : "Slowly. The point is the range, not the effort.",
+      "symbol" : "figure.flexibility",
       "times" : 10,
       "title" : "The first one"
     },
     {
+      "symbol" : "figure.core.training",
       "times" : 10,
       "title" : "The second one"
     },
     {
       "minutes" : 0.5,
+      "symbol" : "stopwatch",
       "title" : "Hold the last one"
     },
     {
       "about" : "One word is enough. Three weeks of one word is the thing a physiotherapist actually asks for.",
+      "symbol" : "face.smiling",
       "title" : "Say how it felt"
     }
   ],

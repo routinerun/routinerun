@@ -1,6 +1,6 @@
 {
   "colour" : "indigo",
-  "description" : "Needs a Home scene called Good Night. If yours goes by another name, change it on that step and this works as it is.",
+  "description" : "Needs a Home scene called Good Night. If yours goes by another name, change it on that step and this works as it is. At 22:30 it offers itself as a notification, so allow those when it asks.",
   "name" : "Good night, house",
   "routineRun" : 2,
   "steps" : [
@@ -18,16 +18,22 @@
           "scene" : "Good Night"
         }
       ],
+      "symbol" : "house",
       "title" : "Set the house down"
     },
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Doors locked and windows shut?"
+      },
+      "symbol" : "lock",
       "title" : "Doors and windows"
     },
     {
+      "symbol" : "battery.100.bolt",
       "title" : "Phone on to charge, away from the bed"
     },
     {
+      "symbol" : "alarm",
       "title" : "Alarm set for the hour you meant, not the hour you hope for"
     }
   ],

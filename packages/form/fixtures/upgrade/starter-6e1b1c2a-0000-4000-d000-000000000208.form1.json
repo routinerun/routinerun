@@ -1,18 +1,35 @@
 {
-  "about" : "Goes round for as long as you want it to. Stop it when you are done. Its timers reach you with a card; set one to wake you if the phone will be face down.",
+  "about" : "Fifty-two minutes on, seventeen away, for as many rounds as you want: Another round at the end of a break writes the next one. One run is the whole session. Its timers reach you with a card; set one to wake you if the phone will be face down.",
   "colour" : "indigo",
   "name" : "Fifty-two and seventeen",
+  "rounds" : {
+    "from" : 1,
+    "through" : 2
+  },
   "routineRun" : 1,
   "steps" : [
     {
       "about" : "One thing. The number comes from watching people who get a lot done, not from a theory.",
       "minutes" : 52,
+      "symbol" : "brain.head.profile",
       "title" : "Fifty-two minutes"
     },
     {
       "about" : "Away, not a different screen. This is the half people skip and then wonder why the second hour was worse.",
+      "buttons" : [
+        {
+          "run" : "anotherRound",
+          "title" : "Another round"
+        }
+      ],
       "minutes" : 17,
+      "symbol" : "cup.and.saucer",
       "title" : "Seventeen minutes away from it"
+    },
+    {
+      "about" : "Every round you did is above, each with its own notes. Next ends the session.",
+      "symbol" : "checkmark.circle",
+      "title" : "Done for today"
     }
   ],
   "symbol" : "hourglass"

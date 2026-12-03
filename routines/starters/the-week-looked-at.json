@@ -14,7 +14,7 @@
     ],
     "slug" : "the-week-looked-at",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=ZZExb9wwDIX_CqGuhoegQIDbgvY6dUouyBB04Fm8s3CyZEh0XOPg_95HJw2SdrPFx8ePj1fX5Zin4nbuy83-9vvXH67B0yD1Pk_J3505JLe7Oj6pFPvwvFS3u13XxnmpXQmjhgyJ-2ZNVKyLmGaRC21NpL1Q5KqUk9CSJ_LBN5Sy_i_7qxiEk5LmFjCJB4H9AWVTNxRzvghmKIoYpyHJ_QSCm8ZVlRF0z9d_2PYvUhYbKdRLETpnoFYAz_a7A4h1NsSQ4IXebBvKhXjmpaVDHyrNHLTSlDREmIGV4RXlpMZZhD16KuY7swnp_BOlxzRG7sRDoUGjrbIfRl1IjGmTbSvPxeh8npNbm-u79qln5NTpxDEuNOQXOFn9834PWIXyiYLCAathfksPvJh5zQR0S3fMAalCZgmi1H5g2ubgMNZqOXhCNFsW8BxYcaH6Cezwdq7XDZL81tdjYhYfEZ9bf-Eey3DMEeqOoyTPpT2yP0vb9dJdBi4Xt_4B"
+    "web" : "https://routinerun.com/r?w=1&d=fVI9b9swEP0rB3YVNAQFAngrUmfqlDjoUHQ4i2eJMEUK5CkKYei_59FJEycBupG8ex_3jifTRR_nZDbm29X2-uf3W9PgaZR8F-dgf_TsgtmcDB9UUj1YLtlsrte1MVZyl9ykLqLF3FQQpYoipkXkSGcQ6SDkOSvFIFTiTNbZhkLUr23_OkbhoKSxhZnAo4B-h3LtbsjHeBRoKIqQUxfkboaDq8ZklQnu_pw-eds-SipVUmiQJNRHWM0wvNTrBkYqsiFGC17olbahmIgXLi3tBpdpYaeZ5qDOgwxeGVxeDlp9JmELTIa-qTQu9L9QegiT504sOnIZ99GjrIkL7urU19G246SFpHo8w84RLKm6tXEJZm1O79hukO44cjq2nUsd8O88vwdGpp3O7H2hMT5CtWI_ZnGPsSkeyCnYEQO8tnTPpQrnSBizbmKKDhtAW00bpfbS_9N_9LHcSlmztIR4z3lCa2TFlvPHYZRTL3pBsXv9BC85BHnSly8CV7zHUsz698JHx16C5dTu2fbSvkVj1mc"
   },
   "colour" : "#2E7D4F",
   "comesRoundAgain" : {
@@ -29,16 +29,20 @@
     {
       "description" : "Every note here goes somewhere: a step, another routine, or away. This waits until none are left.",
       "readiness" : "nothingLeftUnplaced",
+      "symbol" : "tray",
       "title" : "Empty everything you wrote down"
     },
     {
+      "symbol" : "checkmark.circle",
       "title" : "What actually moved"
     },
     {
       "description" : "Some of it does not. Saying so is the point of looking.",
+      "symbol" : "xmark.circle",
       "title" : "What did not, and whether it matters"
     },
     {
+      "symbol" : "target",
       "title" : "The one thing next week is about"
     }
   ],

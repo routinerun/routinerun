@@ -15,7 +15,7 @@
     ],
     "slug" : "getting-up-when-it-is-dark",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=fVKxbtwwDP0VQrNzl6ZAB3fqlBRoOzQFOhQ36CzaEs4WBYmCYRz87yV1CZp26GBZkPge33vi1Qw0U82mN5RtnNB0xmEZckgcKMrxN0RXwMITLQhlwIgw2HlGB49EDr5SjiFOB_g8wiZEBSbCAucNbCT2mCHaBTsYvLJDYKAI7C1DYUwC4wIcFhRgRjt4JYE1sJeWg83uIxRUDAITrPaCrSCMwoGQvF6sYZ7hjDDaAcHRGg9iQruK-kdkFnlQE6weo_YPBZzNF6nJVOUSv1fx-dAZFVRM_-tqzpWZ4m0f4qeUTM-5YmcooWbimVPpj8cXglzjYaDl6HFORy853bWcpAMHnlXGE62qX62wFwE1mf30b9KiozRb_0n5S5g8wxhyaUYWkj_dwnBhHDFjlBBClFAiY9YknLxHc3ITJZm8YWwyXlU2chUnaY6UW9QZRhTVNt-iNXt3NUuIlZX03R_sM9voFKq_wnbTJbrWQiCvZT-tqGonf3t_tsFBpLWTZwozgs6OvhvOBcHbIp_TiZApGtoo2HIB0dicLy_pvAn8hxy3oWksbd6URYDeJnlE2Tm7NfdlW840C6bUmEPBwyjzpFQ5TJPMZctOh8f0V2NZCu8_9O_vpWJFvAiLVphFbAimYjt3uvdV1jEHc9r30_4b"
+    "web" : "https://routinerun.com/r?w=1&d=fVKxjtQwEP2Vkeuwe4BEESqqu5OAgkOiQFs48SS2NvFY9ljRarX_zoz3hHIUFEkce-bNe8_vakZaqGbTG8o2zmg647CMOSQOFGX7O6IrYOGJVoQyYkQY7bKgg0ciB98oxxDnAzxPcBGgAjNhgeECNhJ7zBDtih2MXtEhMFAE9pahMCZp4wIcVpTGjHb0CgJbYC8jR5vdZyioPQhMsNkztoIwCQZC8nqwhWWBAWGyI4KjLR5EhE4V9o_ILPSgJtg8Rp0fCjibz1KTqcoh_qii80NnlFAx_e-rGSozxfs6xC8pmZ5zxc5QQvXEM6fSH4-vALnGw0jr0eOSjl58etd8kgkceFEaT7Qpf5XCXgjUZG6nf50WHqXJ-o_LX8PsGaaQSxOyknzpboYL04QZo5gQopgSGbM64eQ-mpI7KfFkh9holMs60CIni6IPdRl21NtEZSwWT5Sb_xkmFCk23_02t-5q1hAr66T3O8ApzDXjobCNbof5ov8KqR85vECraHwE6m-7y5R2bb-sSGoVb417scFBpK2TOw4LggZPLx2XguBtkcdpnCSCY8uRLWcQLc229dVas6PNNs_Iu8k_pbBlsOG2-CquQHmbJBOycvby1sxSYw4FD5PEU6FymGeJebsKzaLpr8ayFD586j8-SMWGeBYUrTCrCJOeim2_eeervKcczOl2O93-AA"
   },
   "colour" : "orange",
   "description" : "Needs a Home scene called Good Morning. If yours goes by another name, change it on that step. Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -36,17 +36,21 @@
           "scene" : "Good Morning"
         }
       ],
+      "symbol" : "lightbulb",
       "title" : "Lights up before your feet are down"
     },
     {
       "minutes" : 1,
+      "symbol" : "figure.stand",
       "title" : "Stand up and stay standing"
     },
     {
+      "symbol" : "drop",
       "title" : "Water"
     },
     {
       "description" : "Said now, while nothing else has had a chance to ask for the morning.",
+      "symbol" : "target",
       "title" : "The one thing that has to happen today"
     }
   ],

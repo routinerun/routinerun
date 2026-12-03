@@ -1,0 +1,303 @@
+{
+  "colour" : "indigo",
+  "description" : "One run for each job you go for, from the search to the offer. It keeps the ad, every interview and the offer, and checks in while you wait to hear back. At the end it asks what is worth keeping for the next job. The check-ins come as notifications, so allow those when it asks.",
+  "name" : "Find a job",
+  "order" : "inOrder",
+  "rounds" : {
+    "from" : 8,
+    "through" : 8
+  },
+  "routineRun" : 2,
+  "runName" : "{param:company}",
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "buttons" : [
+        {
+          "open" : "https://www.linkedin.com/jobs/",
+          "title" : "LinkedIn Jobs"
+        },
+        {
+          "open" : "https://www.indeed.com/",
+          "title" : "Indeed"
+        },
+        {
+          "open" : "https://www.glassdoor.com/Job/index.htm",
+          "title" : "Glassdoor"
+        },
+        {
+          "note" : "Paste the link to the ad, or the ad itself.",
+          "title" : "Paste the ad"
+        }
+      ],
+      "description" : "Pick one worth going for, name the company and keep the ad here, so it is here when they call.",
+      "readiness" : {
+        "value" : "company"
+      },
+      "symbol" : "magnifyingglass",
+      "title" : "Find the job"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "https://www.linkedin.com/jobs/search/?keywords=%7Bparam%3Acompany%7D",
+          "title" : "{param:company} jobs on LinkedIn"
+        },
+        {
+          "open" : "https://www.glassdoor.com/Search/results.htm?keyword=%7Bparam%3Acompany%7D",
+          "title" : "Reviews on Glassdoor"
+        }
+      ],
+      "description" : "What they make and how people say it is to work there. Then why them, in a line: you will want it for the letter and every interview.",
+      "symbol" : "building.2",
+      "title" : "Look into {param:company}"
+    },
+    {
+      "description" : "Move the three things the ad asks for most to the top of your CV. Twenty minutes, not a rewrite.",
+      "symbol" : "doc.text",
+      "title" : "Fit your CV to {param:company}"
+    },
+    {
+      "buttons" : [
+        {
+          "now" : "applied",
+          "onNext" : true,
+          "title" : "Applied"
+        }
+      ],
+      "description" : "Send it. Next writes down when, so the run knows how long they have had it.",
+      "symbol" : "paperplane",
+      "title" : "Apply to {param:company}"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "https://www.google.com/search?q=%7Bparam%3Acompany%7D+recruiter+OR+%22hiring+manager%22+site%3Alinkedin.com%2Fin",
+          "title" : "Find them on LinkedIn"
+        },
+        {
+          "nextWhenDone" : true,
+          "open" : "mailto:?subject=%7Bparam%3Acompany%7D&body=%7Bparam%3Aletter%7D",
+          "title" : "Email"
+        },
+        {
+          "nextWhenDone" : true,
+          "open" : "routinerun://share?text=%7Bparam%3Aletter%7D",
+          "title" : "Another app…"
+        },
+        {
+          "copy" : "{param:letter}",
+          "title" : "Copy it"
+        }
+      ],
+      "description" : "The recruiter, or the person you would work for. Three lines: the job, why you, one question. Not this time? Next.",
+      "symbol" : "bubble.left.and.text.bubble.right",
+      "title" : "Write to someone at {param:company}"
+    },
+    {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, they answered"
+              },
+              {
+                "answer" : "stop",
+                "label" : "No answer, let it go"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "pattern" : "lessOften",
+            "question" : "Has {param:company} answered?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check in every 3 days"
+        }
+      ],
+      "description" : "Most answers take a week or two, and the run asks every three days. A month with no answer is an answer: let it go.",
+      "symbol" : "envelope.open",
+      "title" : "Hear back from {param:company}"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "https://www.glassdoor.com/Salaries/index.htm",
+          "title" : "Salaries on Glassdoor"
+        },
+        {
+          "note" : "What did they ask?",
+          "title" : "What they asked"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, next stage"
+              },
+              {
+                "answer" : "stop",
+                "label" : "They said no"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "pattern" : "lessOften",
+            "question" : "Has {param:company} come back to you?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check in every 3 days"
+        }
+      ],
+      "description" : "Usually a recruiter: why this job, why you, when you could start, what you expect to earn. Have a number ready.",
+      "symbol" : "phone",
+      "title" : "First call with {param:company}"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "https://www.google.com/search?q=%7Bparam%3Acompany%7D+interview+questions",
+          "title" : "Interview questions"
+        },
+        {
+          "note" : "What did they ask?",
+          "title" : "What they asked"
+        },
+        {
+          "run" : "anotherRound",
+          "title" : "Another interview"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, next stage"
+              },
+              {
+                "answer" : "stop",
+                "label" : "They said no"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "pattern" : "lessOften",
+            "question" : "Has {param:company} come back to you?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check in every 3 days"
+        }
+      ],
+      "description" : "With the person you would work for, or the team. Why them, as you put it: {param:why}. Asked back for another? Another interview writes it out next, with its own notes.",
+      "symbol" : "person.2",
+      "title" : "Interview with {param:company}"
+    },
+    {
+      "buttons" : [
+        {
+          "note" : "What is the task, and when is it due?",
+          "title" : "The task"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, next stage"
+              },
+              {
+                "answer" : "stop",
+                "label" : "They said no"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "pattern" : "lessOften",
+            "question" : "Has {param:company} come back to you?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check in every 3 days"
+        }
+      ],
+      "description" : "A task to do at home, or a test. Ask when it is due and how long they expect it to take, and spend about that. None? Next.",
+      "symbol" : "pencil.and.list.clipboard",
+      "title" : "A task or a test"
+    },
+    {
+      "buttons" : [
+        {
+          "note" : "What did they ask?",
+          "title" : "What they asked"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, next stage"
+              },
+              {
+                "answer" : "stop",
+                "label" : "They said no"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "pattern" : "lessOften",
+            "question" : "Has {param:company} come back to you?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check in every 3 days"
+        }
+      ],
+      "description" : "Often with someone senior. Ask what your first three months would be.",
+      "symbol" : "person.3",
+      "title" : "Final interview with {param:company}"
+    },
+    {
+      "buttons" : [
+        {
+          "note" : "Who did you give?",
+          "title" : "Who you gave"
+        }
+      ],
+      "description" : "Two or three people who will speak for you. Ask them first, and tell them about the job. None asked? Next.",
+      "symbol" : "person.text.rectangle",
+      "title" : "References"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "https://www.glassdoor.com/Salaries/index.htm",
+          "title" : "Salaries on Glassdoor"
+        },
+        {
+          "note" : "What did they offer, and what did you say?",
+          "title" : "Write it down"
+        }
+      ],
+      "description" : "Read it twice, and see what the job pays elsewhere. Whatever you say, the run keeps the whole story.",
+      "symbol" : "checkmark.seal",
+      "title" : "The offer from {param:company}"
+    }
+  ],
+  "symbol" : "briefcase"
+}

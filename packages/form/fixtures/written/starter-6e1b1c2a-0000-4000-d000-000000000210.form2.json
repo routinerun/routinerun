@@ -1,29 +1,73 @@
 {
   "colour" : "purple",
+  "description" : "One run per review, as many at once as you have open. Asked them something? Asked: wait for them checks in each morning until they answer. That comes as a notification, so allow those when it asks.",
   "name" : "Reading somebody's code",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "Before the diff. A change that does what it claims is a different review from one that does not.",
+      "symbol" : "text.alignleft",
       "title" : "Read what they say it does"
     },
     {
       "description" : "The half most reviews skip, and the half that finds the things reading never does.",
+      "symbol" : "play",
       "title" : "Run it"
     },
     {
       "description" : "Once for what it does, once for what happens when it is wrong.",
       "repeats" : 2,
+      "symbol" : "magnifyingglass",
       "title" : "Read it twice"
     },
     {
       "description" : "Say which of it is a question and which is a request. Reviews stall on not knowing.",
+      "symbol" : "text.bubble",
       "title" : "Leave the comment you would want"
     },
     {
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "verdict",
+            "to" : "Approve"
+          },
+          "title" : "Approve"
+        },
+        {
+          "set" : {
+            "key" : "verdict",
+            "to" : "Block"
+          },
+          "title" : "Block"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Look again",
+                "step" : 2
+              },
+              {
+                "answer" : "finish",
+                "label" : "Done"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 1
+            },
+            "question" : "Did they answer your review?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Asked: wait for them"
+        }
+      ],
       "description" : "One of the three, out loud. A review that ends in nothing is the one everybody is waiting on.",
-      "readiness" : "confirm",
+      "symbol" : "checkmark.seal",
       "title" : "Say yes, ask, or block"
     }
   ],

@@ -7,26 +7,32 @@
     {
       "description" : "Standing, at the place where the work is. Yesterday, today, what is in the way. Nobody sits.",
       "minutes" : 5,
+      "symbol" : "person.3",
       "title" : "Hold the huddle"
     },
     {
       "description" : "The one the team can see too, against its target. Say it out loud before you say why.",
+      "symbol" : "number.circle",
       "title" : "Look at the one number"
     },
     {
       "description" : "Go to where the work happens, not to the report. Watch one piece of work from start to end.",
+      "symbol" : "figure.walk",
       "title" : "Walk the process"
     },
     {
       "description" : "Pick one finished item you did not choose beforehand and check it all the way. Note what you found.",
+      "symbol" : "magnifyingglass",
       "title" : "Check one sample"
     },
     {
       "description" : "By name, for one specific thing they did. \"Good job\" does not count.",
+      "symbol" : "hand.thumbsup",
       "title" : "Praise one person"
     },
     {
       "description" : "One, not a list. Say who and when, and write it where they will see it.",
+      "symbol" : "calendar.badge.plus",
       "title" : "One follow-up, with an owner and a day"
     }
   ],
