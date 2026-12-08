@@ -7,6 +7,9 @@
   "steps" : [
     {
       "description" : "In the value below, in a sentence or two: what to make, for whom, and what good looks like. The agent reads it from the run.",
+      "readiness" : {
+        "value" : "brief"
+      },
       "symbol" : "text.bubble",
       "title" : "Say what the agent should make",
       "values" : {

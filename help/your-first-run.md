@@ -1,26 +1,55 @@
 # Your first run
 
-The first screen is one page: what a routine and a run are, a background to pick, and a practice run that takes thirty seconds. The practice is a run of **Start the day** walked right there, on the background you picked, and nothing is saved: no routine is added and nothing counts towards the free plan.
+The first screen asks two things: how the app should feel, and what to start with. Whatever you start is a run you try: nothing is added to your routines until you keep it.
 
-## The first screen
+## Set the mood
 
-- **A routine is how you do it. A run is each time you do.** Under it, one routine, Apply for a job, with three runs of it, one per company, each at its own step. A picture, not something to press.
-- **Make it yours.** None, or one of the backgrounds. Press one and the whole screen changes behind it. More are in **More → Appearance**.
-- **Try it · 30 seconds.** The practice run:
-  1. Step one, **Water, before anything**, with **Next**.
-  2. Step two offers a change: **Rename to "Look at the calendar"**. The step turns orange: it belongs to this run until you keep it. **Finish without changes** goes on without it.
-  3. At the end, **Keep this change for next time?** **Keep** shows the next run with the new name; **Only here** shows it as it was.
-  4. **Keep going, even outside the app**: the run on the Lock Screen and on Apple Watch, and three ways on: **Start your own run**, **Write your own with AI** and **Explore the app**.
-- **Or start your own run.** Opens **Start your own run**: say what you are doing, add steps if you know them, and **Start**. **Save as a routine instead** keeps it without starting it.
+- **Seven moods:** Warm, Hopeful, Calm, Focused, Fresh, Quiet and Minimal. Each sets a picture, a look and a colour for buttons in one press, and the screen changes behind it. Quiet also turns the app dark. Change any of them later in **More → Appearance**.
+- **Continue** goes on to the first routine.
+
+![The first screen: seven moods and Continue.](first-launch)
+
+## Pick your first routine
+
+- **Get back in touch.** Someone you haven't talked to in a while.
+- **Find a job.** One run per job, from the CV to the offer.
+- **A chapter at a time.** Read, keep one line, again tomorrow.
+- **Start the day.** Each morning keeps its own one thing.
+- **Describe your own.** Say it, and AI writes the steps.
+
+Picking one starts a run straight away. It becomes your routine only if you keep it, so trying it costs nothing.
+
 - **Explore the app.** Nothing starts. Routines opens with the routine that explains the app.
-- **Already use it on another device? Sync from iCloud.** Shown where iCloud is available. Your routines come down from iCloud instead.
+- **Already use it on another device? Sync from iCloud.** Shown where iCloud is available. Your routines come down from iCloud instead, before anything is written on this phone.
 
-![The first screen: a routine and three runs of it, the backgrounds, and Try it · 30 seconds.](first-launch)
+## Get back in touch, step by step
+
+1. **Who comes to mind?** **Choose from Contacts** picks one person; the app is shown only that person and never asks for your contacts. Or **Type a name**. The run is named after them in full, so two Annas are two runs, and the steps say their first name.
+2. **What would you say?** **Write a message**, or **Help me write**: give it a line, a memory or a few words, and the phone's model suggests a few sentences you can change before **Use this**. Without the model you get three ways to begin.
+3. **Say hello.** **Message** and **Email** open with your words in, and pressing Send there moves the run on. **Call**, **WhatsApp** and **FaceTime** appear once there is a number. **Plan a meetup** opens Calendar's own new-event window, **Another app…** the share sheet, and **Copy message** copies it. Called, or wrote somewhere else? **Next** asks whether you sent it, and pressed again moves on.
+4. **Hear back.** **Check back in 2 days**, or **Another time…** to pick the day and the time: the run waits, says Waiting, and asks whether they replied. **Check back in 2 days** asks in 2 days, waits twice as long after each **Not yet**, and stops after three asks; **Another time…** asks until you answer, unless you set an end. **Yes, heard back** goes on, **Write a follow-up** goes back to writing, where **Help me write** knows what you sent before, **Let it go** goes to the last step, **Done for now**, and **Not yet** asks again later. Heard back before it asks? **Yes, heard back** on the step does the same.
+5. **How did it go?** Say how it went, and **Write it down** keeps anything to remember for next time.
+6. **Talk to them again?** **Write to** and their name, **now**, goes straight back to writing, with the last message there to change. **Again in a month**, **in 3 months** or **Another time…** brings the run back then and asks you: **Yes, write again**, or **No, done for now**, which goes on to the last step. Not this time? **Next**.
+7. **Done for now.** **Finish** keeps the run with everything you two said. To pick it up some day, find this run: search for their name on the Routines tab, open it and press **Reopen**.
+
+## When a run waits
+
+Each time a run stops to wait for a check-in, a screen says who it is waiting on, when it asks and what, and the run's status says **Waiting**. **Don't show this again** turns the screen into a short bar at the foot, with **Undo**. **Again in a month** is a pause instead: the run says **Paused**, since nobody is being waited on. There is nothing to do on that run until then: a card on the Lock Screen asks when it is time, or In hand says so if the check-in only asks in the app. Answering it, pressing **Resume**, or a step's own button that moves on (**Yes, heard back**) sets the run going again. A Shortcuts automation that runs **Next Step** on a run that is Waiting does the same.
+
+- **Someone else, now** keeps the routine and starts a run for the next person. One routine, a separate run for each.
+- **Keep as a routine** keeps it without starting another.
+- **Done** closes the screen. The run is under its routine in **Routines**, waiting.
+
+## After the first routine
+
+**What's next?** at the top of **Routines** offers **Starter routines**, **New routine** and **Describe it…**. The same three are under **+**. Close it with **×**.
+
+Something not right, or an idea? **Write to us** is at the end of a starter's run and in its **⋯**, at the foot of **In hand**, and in **More**. It opens Mail with what you wrote; nothing is sent until you press Send.
 
 ## Walking it
 
 1. Read the step. Most steps carry a button: **+1 glass** counts, **Open Calendar** opens Calendar and the run waits at the top of the screen, **Write it down** writes a note on the run.
-2. Press **Next**, at the right-hand end of the row of buttons. On the last step it says **Finish**.
+2. Press **Next**, the wide blue button at the left of the row. On the last step it says **Finish**. A step can wait for something first: Who comes to mind waits for a name, and Next says so until there is one.
 3. Pressed Next by mistake? **Undo** appears at the bottom of the screen for a moment.
 
 ![A run's page just after Start, with the step in hand and Next.](run-started)

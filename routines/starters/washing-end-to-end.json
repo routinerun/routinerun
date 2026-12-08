@@ -14,28 +14,32 @@
     ],
     "slug" : "washing-end-to-end",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bVJda9tAEPwry_VVmBJKoe5ToYQEWlpKwA-lD-vTOrdUuhV3qyjG-L93To5LKH3Rfe3MzszqFKINNpewDW_ev_t8c3sbutBLjUUnV8u4v_dKrqOUSkU4JjraTIt6IqbIpf9IVZwsC7nRwr9lLdADeRKaUntYdBhoL3TgKNTbkjf0tRWq40SjFdleASM6KCBaQUl3NgpZocQV3Wqy4nH2jqbZGxgVX4z7tuXcr_jqMuHDpanGeeGaNvCUeRSY2eGo-bEjafXWFjwWmx1Nf8zwe9OFKk9SePjk33IEyMssuARxDdufp-DqQ-N6aR3O3emfyB6uQuRZK4RUW7Vkeb4ExaXok9QNPST41BelyQZpEVfYahc8TavxS_jNxKh5doGKD2-7vzJ2DPsHhPQqvv9o2mFieiFOGHjXYgVQ12AlGvK4ZnVlvuP82Gr2Avp1WrHJg4BGj22PVhVy8BPlg5bxFfb7ZUK88DGcfyG-47i3AQ-tiZRw_gM"
+    "web" : "https://routinerun.com/r?w=1&d=bVFdixsxDPwrwn01oRyl0PSpUI4rtFwpB3kofVC8Siy6ay2W9vZCyH-vvLn00o-XXVvWaEYzx5Ckl6mGdXj19s3Hm9vbEENHmiqPxlK8_skUjAeqCpUwZTjIBDNbBoSEtXsPSgZSCExgxp-0NPAOLBOMuT3M3PewJdhhIuhkLiv40hrZ_AaDVFpfAIMzsENYfSTcyUAgFTKqs2mWammyCONkDewdnwW7dsTSLXg1Gv2Dtan2-4yaV75TwYF8mY1fuewjUOuX9vNHqR01C7jcL6cYqkzmMr5N7sBNDEqPVLH_YPcl-RirE3nRqTSsvx-DHoat9D6gsS14Y-sb37O8cIrHv2x9uIilJ1YXq7LoLfR0NhNr5UfSFTxk94Kft8nSU4tBffVWwHFczDkH1BYduExGruvd6_giLHvG-x5Vr7Rt0H3bubtXvv9H6Maj5jNbmxJbHg7kJRFK4kZeTH6hw7L_w4c7LzTUlpxwCT61LVxnI_yNM0-n2hXu6zlonPEQTj_iP06ffgE"
   },
   "colour" : "#64D2FF",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down. Make it do more: if the machine is on Home or has a shortcut, put it on Load it and the step starts the wash.",
   "name" : "Washing, end to end",
+  "order" : "inOrder",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
+      "symbol" : "washer",
       "title" : "Load it"
     },
     {
       "description" : "The step exists so the next one arrives. This is the whole reason the app has timers.",
       "minutes" : 90,
+      "symbol" : "hourglass",
       "title" : "Wait for the machine"
     },
     {
       "description" : "Within the hour, or it is a second wash.",
+      "symbol" : "hanger",
       "title" : "Hang it before it creases"
     },
     {
-      "readiness" : "confirm",
+      "symbol" : "tshirt",
       "title" : "Put it away"
     }
   ],

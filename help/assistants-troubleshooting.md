@@ -1,5 +1,10 @@
 # When asking an AI goes wrong
 
+Most of the time it is one of three things: a writer that needs the Routine Run Ask shortcut,
+which is not installed; the bridge automation in Shortcuts set to ask before it runs; or an
+answer the app cannot read, which **Try again** sends back to be fixed. Find what you saw
+below.
+
 **I pressed Write it and nothing happened.**
 The writer beside it needs the Routine Run Ask shortcut and it is not installed. The page
 should offer **Get Routine Run Ask**. If it did not, choose **On this phone** (or **Apple's

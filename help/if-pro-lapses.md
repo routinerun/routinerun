@@ -13,7 +13,7 @@ Nothing is deleted and nothing stops working. Every routine you have keeps runni
 
 - **A new routine**, while you have 3 or more. Have fewer, or take Pro again, and the next one is yours to add.
 
-The 3 are the ones you are keeping: archived routines do not count, so archiving one is how you have fewer. A routine with a run still going counts whichever shelf it is on — archiving it does not end the run, so the run is still yours and so is the routine. Finish or stop it and the count comes down.
+The 3 are the ones you are keeping: archived routines do not count, so archiving one is how you have fewer. Nor does a routine you published under a code and are not using: no run going, none started in the last week, and nothing that starts it by itself. A routine with a run still going counts whichever shelf it is on — archiving it does not end the run, so the run is still yours and so is the routine. Finish or stop it and the count comes down.
 
 ## Why it works this way
 

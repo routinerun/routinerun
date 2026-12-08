@@ -12,6 +12,7 @@
           "title" : "+1 glass"
         }
       ],
+      "symbol" : "drop",
       "title" : "Water, before anything"
     },
     {
@@ -22,16 +23,19 @@
           "title" : "Open Calendar"
         }
       ],
+      "symbol" : "calendar",
       "title" : "Look at today"
     },
     {
       "about" : "One. A morning that produces three is a morning that produced none.",
       "buttons" : [
         {
+          "nextWhenDone" : true,
           "note" : "The one thing today is about",
           "title" : "Write it down"
         }
       ],
+      "symbol" : "target",
       "title" : "The one thing today is about"
     }
   ],

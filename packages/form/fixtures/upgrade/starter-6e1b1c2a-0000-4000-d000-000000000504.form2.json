@@ -6,23 +6,29 @@
   "steps" : [
     {
       "description" : "Both batteries, both cards. This is the only step that cannot be done later.",
+      "symbol" : "battery.100.bolt",
       "title" : "Charge and format"
     },
     {
       "description" : "Write each one in as a step while you are standing here. They belong to today's shoot, and at the end you decide whether any of them belong to the routine.",
+      "symbol" : "list.bullet",
       "title" : "Add the shots you want"
     },
     {
+      "symbol" : "lightbulb",
       "title" : "Light and sound, one frame to check"
     },
     {
+      "symbol" : "camera",
       "title" : "Shoot it"
     },
     {
       "description" : "Once is not a backup. Doing it here rather than at home is the difference between a bad day and a lost one.",
+      "symbol" : "externaldrive",
       "title" : "Back it up twice before you leave"
     },
     {
+      "symbol" : "tag",
       "title" : "Label the cards"
     }
   ],

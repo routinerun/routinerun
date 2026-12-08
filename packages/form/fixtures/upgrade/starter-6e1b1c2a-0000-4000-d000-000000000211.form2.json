@@ -6,16 +6,20 @@
   "steps" : [
     {
       "description" : "Every note here goes somewhere: a step, another routine, or away. This waits until none are left.",
+      "symbol" : "tray",
       "title" : "Empty everything you wrote down"
     },
     {
+      "symbol" : "checkmark.circle",
       "title" : "What actually moved"
     },
     {
       "description" : "Some of it does not. Saying so is the point of looking.",
+      "symbol" : "xmark.circle",
       "title" : "What did not, and whether it matters"
     },
     {
+      "symbol" : "target",
       "title" : "The one thing next week is about"
     }
   ],

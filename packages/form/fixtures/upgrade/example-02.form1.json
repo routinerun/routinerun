@@ -11,21 +11,25 @@
   "steps" : [
     {
       "about" : "One line. The rounds are cheap; deciding what they are for is the part that gets skipped.",
+      "symbol" : "pencil.line",
       "title" : "Write what the four rounds are for"
     },
     {
       "about" : "Twenty-five minutes on that one thing. Anything else that comes up gets written down, not done.",
       "minutes" : 25,
+      "symbol" : "brain.head.profile",
       "title" : "Focus"
     },
     {
       "about" : "Away from it. The round after a break you skipped is the round that goes badly.",
       "minutes" : 5,
+      "symbol" : "cup.and.saucer",
       "title" : "Five off"
     },
     {
       "about" : "Fifteen minutes, and away from the desk for them.",
       "minutes" : 15,
+      "symbol" : "sofa",
       "title" : "The long one"
     }
   ],

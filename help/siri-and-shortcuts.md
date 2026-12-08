@@ -1,6 +1,9 @@
 # Siri and the Shortcuts app
 
-Everything below also works as an action in the Shortcuts app, under Routine Run.
+Siri can start a routine, move a run to its next step, put a step off, write a note on it,
+say what is coming today and stop a run, with phrases such as "Routine Run me through
+Morning". Everything Siri does is also an action in the Shortcuts app, under Routine Run,
+beside actions that write and change routines.
 
 The phrases, with a morning that uses them, are on [the Siri page](https://routinerun.com/siri).
 

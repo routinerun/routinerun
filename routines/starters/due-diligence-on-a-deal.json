@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "work",
@@ -14,61 +14,143 @@
     ],
     "slug" : "due-diligence-on-a-deal",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=dVZNj9s2EP0rA196EXzocXsymhQImjZFNsUeih7G1FgiLJEqP1YRgvz3viEtr2qoBy9scjjz5r352G8H4wefw-HpcB6yHJpDK9EEOyXrHQ4_OaGQHU0SqBUeGuJII7uFOJF3RvT34jP1_CpkHaVeaLKTHOl3nyQ2NFh3jcSuxSfOEiLFxAvewhQ-1OkPUWP8RLMeqDPTs-vg-uxzqh6DNxLh7SpTashG6v1cbpx8rU7UbUjxSL_xFUhw6Gn0QZ6IqeUkZHgYpKV3YmwrdL5BKOk15QusmIL3o-bEBbjaPAuwF0P5J0tMuIjAoBndfLVZSpCFznJByCNodDwK-HuHq9YOthPlCt64gIVBQG7WyecMmn9sDlFeJfBwSp9geHhKIQsOk0zx8PTXtwdVXpSoHiiTR0hSY0JgoLTrGVPnfVuCHek9fC-k3nA1gDmrCSZNxl_AlQJONg2K-CVYkKX54hNhCFE9qiCKS5rE4XvzCOeLR-7NajhCKO7Au3XGh8kHVjOaGDUEBQ1PlPg8SEMX69gZywOOR0gU8JWMdymwSTj78AeUiLZzI2JD2VOhviDRYJMVFEXN5U27UlUcgn2V-Ga1zXBX0J20KmvPp1_eN-RQzEVyX26pC-zSWkGblPjm-n6kiZneuq6WmDe5JrNlvPfkZxdL_f8vjovPrkUXaoSVI0iuVVBJkhLZBpp9uGoVFBx-nNCtKo4Zcqs4SpfhbqE5aFa1ZrVj5CuIkHYXW3XW7sn_GaXr8r37R1gNxB1bB25HlMSyFaVVHTvQU3QrAsBNYZgWgZU2O4gbtzC-aKfn8azjY_Wssc7srnuMqQqeoHOzpnefFToGjlQ6qAwJVAlkxNQJNPVav-hLiHuNd6LQROZKkZe4vthC-zPKOqLabMr8ClGGyw6sU7xu2fd5aCnjub0UxzbyNAkHFdJjdAU_bwP9DOCUZk8mR9wrFcVPa9tC3mTNHhfPMD37FvEgpZYG3M829fp4rLTH1aT463SSI4tt7LIG5CJhHWPCpl9LcifoR5tsx1XYIF0ebt8nVAAblKOOwQn6wF8ZxEr8BCtoNUKdMoMK2TNiobyAXmp51S2i1ePwaAvy5JZ06zRwXOkFU1PtdcW6pwldBu4qI-Di8b0ZIIgiKdU6odOoDRhwIDFPdU-sJbyF8tHeClTF1AB1A86PjpXGHVAfHIYXdozGawhdXuaqlvEarAK-bTb8xAwvrGFEN3d5EZ1jBYZvaH4Ah3dMj4sN4wZu3WO77JSlUQnRzW8xalzXFED3U9a_iuNCyY5Y_b8KHtn0Ng7ftjS2bR0mZwHYQJht8YG8l9oiYLy8SJy7_j__Bhy-_43duIxnP2g6PdqzjvB_AQ"
+    "web" : "https://routinerun.com/r?w=1&d=lVfNjts2EH4VQpdeDCFJb-6hMNoUDZomQTZFUBQ5jKixRFgiFZJaxVgs0Kfpg_VJ-g0peSXXQdHLwiI5f99887MPhXadG32xL6pu5GJX1By0N0M0zuLwrWXlR6sG9qpm6nbKUs-1omPESWxZadcPZM97dRfJR0XhFNTUGt2W6hBUjytFUTmrGXfq7EbV0j0rY5P0YAYu1RsXOexUZyyEyUK9DRP7oEKkM2TxFDrE_jdB3PkOFnAgynRLtoHqyo0xa_ROc4C2Ew9xp0xQrZvSjeUvWYmo9TGU6lc6wRMcOtU7z3tFqqaImKjrEOSPrE3NqppdSEjs0g-8IuWd6yUmSo7LmzuG7-khfx45RFwE-CARzbrqkZORs6r4CJMlEBdEAfWPuKpNZxoWrKCNkrN44BGbsfx-REZe4HO0b7LIw0Ce-v2cgkc8DXzPnrpDfAslxT76kXEYeQjF_o-Hq-R-FBBbRBAd3FHyWMEpRGCWM1KNc3VypFQvofusRBuuOqBqJPgogbojcJRgPFMNXwPsPRT3JJzaF4AkmFA8wpVzX7lOjpCM8vOIxEMomtjJu4_eAH0BMEsISxwYGNhGQQUaHopqjNHZHI9uWZ9eWbGVGAAdQAcaZwKlR_k3roQAuOsI3uPzd-Ecsp_sFI-fICUKnj_bP3uGZ4LkWTQjW1D0LbxPSc3Y_SywbZggyF0lRJH35p7r76FuIhPDW3vneq5cfc65eVzFjvsZ_ZXW5NY2ax8cHNot0PSAmhpQ11jt_OA8yTM1ECoW4WkaVKSq4506GktWG-pw3IPlHj9RvTZ60hFnr96BzME0tgfaKI5DYm_CXowNhlFXOeVPQafCzFGGp1dChEumkytDR3ad6ZuVktK7DTZT7u7w00t0HpAl1ZJLt6rxZONSmqtAaVZ9OZJwdWtsk7F1eswhbrwEXM6WL9ZsbJ1ykw2p2XzVt6MbbY1eKFYXNJFFKasMJydvjFeT8ycpq1XXlDTqbqzFt9TScHdWk5dIc4MQgvIXgMP1xl8w_97D4Y6PscTDiXwdOgptudx407TxVjjZfs03QnoP0tvx0p17vOoUNWQsUtSDb-d1xmshSQOUEymW4kiJUmfGK2nGwL_feF6RPdlt3X-Q7jz2lbT8xZrYl6e3gJcEOwUK7RaULv1dWnepUmdLjR20BEMwKbwaWikYdAnw5hQueKO56ZMKKPJFYuMu5ktdRhpW7v4WeBk19ajTHPKBu-MNVw_htE6sG7tajRA3x2TMBBoGJi8ccRhB3k1bVorLK8s_IDoVJ6f0GCAgeCXFtakT6oPRtwBbmg5ccYmGsDeZ2Ipwn_MVlidJXyMjGmHdKhHt3VBq43XHZUV1w-WS-Z78aeVs2h34yH4ZaEy6XerlhpevTTQNZQp5bsZu_j2Aa6RRKzIQB2Qd-tJIlnSisUQwoEfO0_BIKZxgC0RGuJyJnEeA8NRCaBMVf9Ed9bT4XzodqXF2FcfBnuPcPZDInEOgP-T-JeHcSrw6dtRklIHvtTzAIz8PH5QJOoWqPVo5EjMOealYUN14K0pXrr02c6UIg-Qur0_TtSFB_l_DM3CU8XZiDCN4r00wOW6H71cWHV263sXW5eQ_JN8hmLXc_P1_h7WsGathPe9P1k1FXmiK_fPnovUigPlmQrsSyYY_bcb2YSaCkOd6Wn91SuMYRII0ltt1ZEJw2Rsvqfr7z79uDeynfWaisF_M5qPHUmVgd4kFO4XZ4a71ZhrNyyk-sWolumMp2l0KGRygkOmyWsKw39uj8f3V7NCnRPaQF8wloAzyTTanrS8TGOzsDUabbXbJ1cspyV_x8Kii6bHX_8IQMvFpJD-t4Mh8nkQVR_lXArM0XJO9kwlWjV21mWKpmQLLpCbSiDdLN5bFPyVgG2reLf4B"
   },
   "colour" : "blue",
-  "description" : "One run per deal, as many at once as you have in the pipe. Notes, links and answers stay on that deal's run; what you change about the process, kept, is how the next deal starts. Make it do more: a date called Decide by on the run, the data room as a link on Send the request list, and Decide due a day before.",
+  "description" : "One run per deal, named after the company: Start asks which. As many at once as you have in the pipe. Notes, links and answers stay on that deal's run; what you change about the process, kept, is how the next deal starts. Make it do more: a date called Decide by on the run, the data room as a link on Send the request list, and Decide due a day before.",
   "name" : "Due diligence on a deal",
   "routineRun" : 2,
+  "runName" : "{param:company}",
   "severalAtOnce" : true,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "What has to be true for this to be a good deal?",
+            "value" : "thesis"
+          },
+          "title" : "Write the thesis"
+        }
+      ],
       "description" : "What has to be true for this to be a good deal. Every step below is a test of it.",
+      "readiness" : {
+        "value" : "thesis"
+      },
+      "symbol" : "text.quote",
       "title" : "Write the thesis in one sentence"
     },
     {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, it is in"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "question" : "Has the data room for {param:company} arrived?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Wait for the data room"
+        }
+      ],
       "description" : "Today, in one message: incorporation papers, cap table, financials, material contracts, IP assignments. A list sent in pieces is a data room that arrives in pieces.",
+      "symbol" : "paperplane",
       "title" : "Send the request list"
     },
     {
       "description" : "Every SAFE, note and option grant on the cap table, and the cap table matching the documents.",
+      "symbol" : "person.2",
       "title" : "Who owns what"
     },
     {
       "description" : "Every founder and contractor has assigned their work to the company, including what they wrote before it existed.",
+      "symbol" : "chevron.left.forwardslash.chevron.right",
       "title" : "Who owns the code"
     },
     {
       "description" : "Revenue in the model against money that arrived. A gap is a question, not yet a problem.",
+      "symbol" : "banknote",
       "title" : "The numbers against the bank"
     },
     {
       "description" : "End to end, before the next call. What it does on your phone outranks what the deck says it does.",
+      "symbol" : "hand.tap",
       "title" : "Use the product yourself"
     },
     {
       "description" : "Ask what they would use if it disappeared tomorrow.",
+      "symbol" : "phone",
       "title" : "Call two customers they did not pick"
     },
     {
       "description" : "Somebody who worked with them, not somebody they gave you.",
+      "symbol" : "person.crop.circle.badge.questionmark",
       "title" : "One reference on each founder"
     },
     {
       "description" : "Litigation, regulation, privacy, a dependency on one platform. Write it down even when the answer is none.",
+      "symbol" : "exclamationmark.octagon",
       "title" : "Anything that would stop the round"
     },
     {
       "description" : "A flag with nothing that would clear it is a pass dressed up as a question.",
+      "symbol" : "flag",
       "title" : "List the red flags and what would clear each"
     },
     {
-      "description" : "Invest, pass, or one more question with a date on it. Written, with the reason.",
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Invest"
+          },
+          "title" : "Invest"
+        },
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Pass"
+          },
+          "title" : "Pass"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Decide now",
+                "step" : 11
+              },
+              {
+                "answer" : "finish",
+                "label" : "Pass"
+              }
+            ],
+            "question" : "Answer in on {param:company}?",
+            "waitsOnSomebody" : true,
+            "when" : "ask"
+          },
+          "title" : "One more question…"
+        }
+      ],
+      "description" : "The thesis was: {param:thesis}. Invest, pass, or one more question with a date on it. Written, with the reason.",
       "readiness" : "confirm",
+      "symbol" : "checkmark.seal",
       "title" : "Decide"
     },
     {
       "description" : "A step that was missing, one that was a waste of time. Keep it, and the next deal runs the better version.",
+      "symbol" : "lightbulb",
       "title" : "What this deal taught the process"
     }
   ],

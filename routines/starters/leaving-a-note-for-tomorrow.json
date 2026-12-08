@@ -14,7 +14,7 @@
     ],
     "slug" : "leaving-a-note-for-tomorrow",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZFBSwNBDIX_SpjzUlQ89SaeBEFRoQfrIe2k3YGZyTKT6bqU_neTrUoRT8sm7-V9mRzdliO34pZuaGWI5DqXMZH-PxIeQt4DQmYh2HEB4cSl8Kiiwk1CppeW3fKmc1VoqG75fnSe6raEQQJrx63dCoPYGM4gPcHd8wMIYVo7_cRYf2daSq_CBazdfY9VpR4BN5ozG2-vrquaQlWgWahO8LxQFgkSjXhVgoKaONOnAG4NorPBc7EKSqvu1P2FfNNm8IQwcYMePeDZkDhRlrlahYeBvMVbh7PlqGwMMc4BtZVDOHynh30vl2CvOMFochs1UqGfvRikTP8QPQ2UIWTYFVYA3pnxvIgWUW8RPZXzNG7RK7RFMxRKlDZklwLWGZcQdk_dU5l7I5jNRh8xe3f60BtOacNRlXbvhegTutMX"
+    "web" : "https://routinerun.com/r?w=1&d=bZJPS8QwEMW_ypBzKSqe9iaeBEFRYQ-uh2kzawNppiSTXZdlv7szXZUqnkrnz3u_l-Toeo5cs1u5qeYpkmtcwpH0_55wF9I7ICQWgi1nEB45Z97rUOYqIdFTTW511bgiNBW3ej06T6XPYZLA2nEbt8YgJsMJZCC4ebwDIRw3Tj8xlh9Ncxl0sIWNux2w6KhHwE595sXri8uiS6Eo0Dyom-C5VZZyGDuO6oYm1ObwPkjbh9zPcSRItDzrHDSGSSX6EMDeEBuznYtFUGpxp-ZvhBdtBk8IB64woAc8L4w8UpK5WoSnibzBWYeT-ejYPsQ4G5Sad2H35T7jLbGjVboauwXtMx5gbxqmv6dM30fBIPnwD-bDRAlCgm1mpeKtLZ7TaRH1-qKnfFbjGr0mMR6GTCONHdnlAqvGL7IppAWTvQg9C801GNCsZQkjJu9Ob4s9ezGt6DG70yc"
   },
   "colour" : "purple",
   "name" : "Leaving a note for tomorrow",
@@ -22,14 +22,17 @@
   "steps" : [
     {
       "description" : "\"Waiting on the API team\" tells tomorrow nothing. \"Chase Ada about the 401s\" is a thing to do.",
+      "symbol" : "arrow.right.circle",
       "title" : "Write the next action, not the status"
     },
     {
       "description" : "The idea you had at the moment you stopped is the one that will not survive the night.",
+      "symbol" : "lightbulb",
       "title" : "Say what you were about to try"
     },
     {
       "description" : "Open in front of you, not in a folder you would have to remember to open.",
+      "symbol" : "pin",
       "title" : "Leave it where you will land"
     }
   ],

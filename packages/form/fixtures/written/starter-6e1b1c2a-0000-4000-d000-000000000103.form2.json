@@ -5,15 +5,22 @@
   "routineRun" : 2,
   "steps" : [
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Keys, wallet and phone on you?"
+      },
+      "symbol" : "key",
       "title" : "Keys, wallet, phone"
     },
     {
+      "symbol" : "bag",
       "title" : "Anything you promised to bring"
     },
     {
       "description" : "The two you will think about on the train otherwise.",
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Windows shut and the hob off?"
+      },
+      "symbol" : "stove",
       "title" : "Windows and the hob"
     }
   ],

@@ -1,44 +1,73 @@
 {
+  "about" : "One run per post, named after the one line it is about. Sleep on it asks you again tomorrow at nine, and once it is out, it asks three hours later whether the replies are answered. Those come as notifications, so allow them when it asks.",
   "colour" : "orange",
   "name" : "A post, idea to published",
+  "order" : "inOrder",
   "routineRun" : 1,
+  "runName" : "{param:line}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "about" : "If that line is dull, the post is dull, and this is the cheapest moment to find out.",
+      "symbol" : "text.quote",
       "title" : "Write the one line it is about"
     },
     {
+      "symbol" : "scribble",
       "title" : "Draft it badly, all the way to the end"
     },
     {
-      "about" : "Nothing to do. Come back tomorrow and the bad half will be obvious.",
+      "about" : "Nothing to do. Tomorrow morning the bad half will be obvious, so press Tomorrow and it asks you at nine.",
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Read it now"
+              }
+            ],
+            "at" : "09:00",
+            "days" : 1,
+            "question" : "Read the draft of {param:line} again?"
+          },
+          "title" : "Tomorrow"
+        }
+      ],
+      "symbol" : "bed.double",
       "title" : "Sleep on it"
     },
     {
       "about" : "It is nearly always throat-clearing.",
+      "symbol" : "scissors",
       "title" : "Cut the first paragraph"
     },
     {
       "about" : "The one step here with no way back, which is why it asks.",
+      "symbol" : "paperplane",
       "title" : "Publish it"
     },
     {
-      "about" : "Put it somewhere other than your memory, so the thread does not go cold.",
+      "about" : "The thread goes cold if nobody answers. Press In three hours and it asks you then, so it is not your memory doing it.",
       "buttons" : [
         {
-          "open" : "https://routinerun.com/help/reminders",
-          "title" : "How to set this up"
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "finish",
+                "label" : "All answered"
+              }
+            ],
+            "hours" : 3,
+            "question" : "Answered the replies to {param:line}?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "In three hours"
         }
       ],
-      "does" : [
-        {
-          "reminder" : {
-            "in" : 180,
-            "title" : "Answer the replies to {instance}"
-          }
-        }
-      ],
+      "symbol" : "bubble.left.and.bubble.right",
       "title" : "Come back to the replies"
     }
   ],

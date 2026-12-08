@@ -16,6 +16,7 @@
         }
       ],
       "minutes" : 5,
+      "symbol" : "figure.walk",
       "timeUp" : {
         "advances" : true,
         "reminds" : false
@@ -24,6 +25,7 @@
     },
     {
       "minutes" : 1,
+      "symbol" : "figure.run",
       "timeUp" : {
         "advances" : true,
         "does" : [
@@ -37,6 +39,7 @@
     },
     {
       "minutes" : 1.5,
+      "symbol" : "figure.walk",
       "timeUp" : {
         "advances" : true,
         "does" : [
@@ -55,6 +58,7 @@
     },
     {
       "minutes" : 5,
+      "symbol" : "lungs",
       "title" : "Walk until your breathing is back"
     }
   ],

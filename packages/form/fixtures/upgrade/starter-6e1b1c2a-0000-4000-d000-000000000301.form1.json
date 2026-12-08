@@ -7,15 +7,19 @@
     {
       "about" : "The list you write from memory is the list that buys a third jar of mustard.",
       "minutes" : 3,
+      "symbol" : "refrigerator",
       "title" : "Look in the fridge before writing anything"
     },
     {
+      "symbol" : "fork.knife",
       "title" : "Meals you actually intend to cook"
     },
     {
+      "symbol" : "basket",
       "title" : "The dull half: paper, soap, coffee"
     },
     {
+      "symbol" : "exclamationmark.circle",
       "title" : "Anything running out that nobody has mentioned yet"
     }
   ],

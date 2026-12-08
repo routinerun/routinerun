@@ -14,7 +14,7 @@
     ],
     "slug" : "handing-the-pager-over",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bVHBSsRADP2VMOfSg8e9iRcF8aCCB_EwbbNt3GlSJmnXsuy_m7YqyyIMTCZ5eS95cwq1JBlz2AXJkVsMReDYo7_vIzfELViHMMQWM8iE2etZRiPG55HD7qYIajho2L2fQoNaZxqMxCvhges0_jEIo3oQDfb0hc2S6xXThFrCayeKEDNeIWvpEapYH0pXNbK0jPVIanDciPJKRAra0d7Cubie4Y2sczA69SwjtGJgUgD7_Tk6zypDfhRkQL7UeYnzJrPQG6W0Iv7RuAWlhFyj01bSzHBgOSrEym1amiODR27gb13Rl75QenK_HTX7Jm7WMucPYbOqZYzuIqp77J_FvnV_0Xy3ZRbnZujihL5OOH_4t8x9JckRMWc5lgn3Vm5hprZzzDc"
+    "web" : "https://routinerun.com/r?w=1&d=bZI9b9wwDIb_CqH54KHjLUGQDi1QdEgCdCgyyDbPUk8WDZG6q3HIf-9rXz6coIABUaRePvzwxXWSpBa3d1J8HtjtXPYj4_7N5z7mgSwwTX7gQnLigniRajHzfc1u_2Xn1HhSt_99cT1rV-JkURBx33OX6lsGyawwvNEh_uV-8Y3K6cTa0GMQZfKFP73sZGRqfXdsQNV5bCUhb4pqTVtTYoPboqWl2h_w0vmav6z5o5KGeDD3vPtc2q9oAY8ZxFkqDWJksqOM809FnpUe8SnJxPkD3oqfmwPwG_iDn6_shWkxpVX2H_AtaUycOwarlX6mY5azkm8x0kXsM8HCsF_jyhjQFt9ySo0mr2HD_4mNQTujaYx7aekF0681FPbYAyu2dHFejzjd17juAATUvhrBnxhN30Dyjgv4CRoLdWy1ThvinWTMefygdM9PG6UvRc5N4oM1V7PEIeDNPw"
   },
   "colour" : "orange",
   "name" : "Handing the pager over",
@@ -22,18 +22,24 @@
   "steps" : [
     {
       "description" : "Including the ones that fixed themselves. Those are the ones that come back.",
+      "symbol" : "list.bullet",
       "title" : "List what fired this shift"
     },
     {
       "description" : "With where you got to, not just that it is open.",
+      "symbol" : "tray.full",
       "title" : "Say what is still open"
     },
     {
       "description" : "A silence nobody knows about is an outage nobody sees.",
+      "symbol" : "bell.slash",
       "title" : "Name anything you silenced"
     },
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Did they say they have it?"
+      },
+      "symbol" : "hand.thumbsup",
       "title" : "Confirm they have it"
     }
   ],

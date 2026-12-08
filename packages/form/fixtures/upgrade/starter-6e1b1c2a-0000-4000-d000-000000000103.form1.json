@@ -5,13 +5,16 @@
   "routineRun" : 1,
   "steps" : [
     {
+      "symbol" : "key",
       "title" : "Keys, wallet, phone"
     },
     {
+      "symbol" : "bag",
       "title" : "Anything you promised to bring"
     },
     {
       "about" : "The two you will think about on the train otherwise.",
+      "symbol" : "stove",
       "title" : "Windows and the hob"
     }
   ],

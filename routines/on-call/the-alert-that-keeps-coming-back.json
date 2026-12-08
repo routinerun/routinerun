@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "onCall",
@@ -14,28 +14,55 @@
     ],
     "slug" : "the-alert-that-keeps-coming-back",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bVM7b9wwDP4rhJYuhlFk9Ba0Q7NcizZb00Fn8WzBsmhIVFzjcP-9pHyH5oIshkzx8T2os-kpUEmmMxuGQKtpjMPcJ7-wpyjhA6LLEIlHHwc4FgY5ZVhGitjCo3NQFgkhzD4Wxgw-1t9U4qcMrzYUzA3Y6MBqTL4zRR4hWMYEeaQ1wzqilKRad_J_YaU0oWsFS7QzCohnubABkw63DBPikqGnuUKy_SSZiQr7iD-LgH5oTMZXTDY88vfYSwdOBSXIUme63-d3HL_RCrONG7CflQELioRuhz3eLm8E0fYjCHtgogk2Ki38qLJohG1QBW65ecHILSj-WOajcBTtNNOmocz17kBHchssyVPy7LNUvZgrhCxyBeIXo1qw56BifKES93GLHTDvfqyIk7k075k9nfZpMa__Z2cRVQ4JUTUUbk4cqsJeE9QDpe5rRLzfm6gBb4H8sptYJ2WiATjahVEJPwDyXMc5opRra2m4iQjaNcARmav9dt-dk2wkV40bGeClqwKj6vuVizrv79B8xd477MAWplmWq4GEXLQFJXAYkD_CdRBytE_VRQo0tPDEqosoqxEBd6KEbzOEBua70VSvdSdUin6kLH7LY7r8kaXb5iMFybIp0dpy8jYOAUe0rn1o-0D9tIrr0m5_LKY7m7v1Md3ny-Uf"
+    "web" : "https://routinerun.com/r?w=1&d=dVSxctswDP0VHJcuPp2bblp6uWZolqRtsjUdKAm2eKYIlQTj6nz-9wKkncS5dpNAEHh474EH05OnHE1rFvSe9mZlBkx9dDM7ChK-QxwSBOLRhS10mUG-EswjBWzgPiDEHGDGCNZj5BUEO-EAdsMSctzCA9vIYNMuwX50_djA9TBAnqUOwuRCZkzgQvmVUh8SPFufMa3ABqkDEwUeT_U0Z-P-SN1zQZRQjZf2chq1-9a60MgsCkaGeHw559Ey7BDnBD1NZSTb7yQzUmYX8EeWoa_kN4e7evcw22intlw_SmLCZ4zWX_N96OWcY0YJslQ07c_DO_a-0h4mGxZgN-mYJ4B1tvF8eGYBbT-C8ApMtIOFcgPfCuEaYeuVpnNumjFwAzpZyFOnZKfKQ9zmqZzdUUfDAnN0FB27JLeezAlCEmY98ZNRltIydeQFbq0kEXbsdfgvlEMFMNstpqr9HnFnjqv3s95uav-Q9q9okpAoHxFR-ZZpBxG2iHBKUDmVDFci4rNXMS-gRZzR8htoD3YR_aWQ8AQDVfKU5n9AeywABqKYSjNpsQhR2sdDh1y9ZasJN7IPXHRYVccWqFRcc5pOfeMu8dkYad9wdDZsPTZdtKEf38C9wd4N2ILNTJNlqR2Rs_agCAN65ApcNowpVC_1I_a7WxngYGwn_lQaxJ8rU1HUpPotRxsXXNKW3naokL5nh1yKvuSoT99kPLATAsQPMpCpLjbtx-Mv6aDNPq7b9VpfBLtIr0_rlfkti3m2tk1wsRun3UtO9uIs7Wdp_2omHUc9fFpqo43evTaiP1UZdC89bRu4ZbWOmE8jotaGIr7NEF0xXWgx2mm6sPENlQu6WuqWfqQkayOvnSL4j4Qj2qG5anpP_W4vyyPl6sOkclxsoWnXx-Nf"
   },
   "colour" : "yellow",
-  "description" : "Needs nothing but this phone. Add up the minutes in the run's values, and a run a month later shows whether the fix worked.",
+  "description" : "Needs nothing but this phone. One run per alert, named after it: Start asks which. Add up the minutes in the run's values, and a month after the fix it asks whether the alert fired again.",
   "name" : "The alert that keeps coming back",
   "routineRun" : 2,
+  "runName" : "{param:alert}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "How many times it fired, and how many minutes each one took you. Put the total in minutes spent. The number is the argument. Nobody prioritises \"it fires a lot\".",
+      "symbol" : "number",
       "title" : "Count the pages this week"
     },
     {
       "description" : "If the answer is the same three commands, that is the fix and it is not the alert.",
+      "symbol" : "repeat",
       "title" : "Say what you do each time"
     },
     {
       "description" : "Three doors and they are all better than the fourth one, which is to keep answering it.",
+      "symbol" : "arrow.triangle.branch",
       "title" : "Decide: automate, retune, or delete"
     },
     {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "finish",
+                "label" : "Quiet"
+              },
+              {
+                "answer" : "step",
+                "label" : "Still firing",
+                "step" : 1
+              }
+            ],
+            "at" : "10:00",
+            "days" : 30,
+            "question" : "Has {param:alert} fired since the fix?"
+          },
+          "title" : "Check in a month"
+        }
+      ],
       "description" : "Not on the backlog. It comes back before the backlog does.",
+      "symbol" : "hammer",
       "title" : "Do the one you chose now"
     }
   ],

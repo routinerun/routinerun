@@ -14,7 +14,7 @@
     ],
     "slug" : "ai-prepares-i-decide",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fVTLbtswEPyVhc6CDz36FvRkIEgAp0APRQ-0uLJYS1yHpKwahv-9s6T8iBvkqOU-ZmZndaoa6WUM1bJy3rqtVHVlOTbB7ZMTj_CTJ7Nln8gKR0od02B2zm_JeEtHGRHPUcuNs4jX1AYZcuhZmh29NYHZk2tzcu92vKBVIs9sI3qQidHFZDCgEe-5SWwpCa1lTM4zrUePXkHGbUcuxUuShCU-KbCxCspFCqOvaQouAeXUmaTPg7GMAWTIS-I6Qx7kMPNABYlf0M_O9azpk4Td7WkyOq-VgCd0dqlDF3rhv2lBr76k8cHxlIkZHycO9LTfBwyoac3vI0eQ6ozfKiStN9QiHWNsrAmN1_wHXAqu_8dqpEi_4TSpiBgU5kkRKrYKeqtreR8dp1zUmb5VWTtNxXc0x1mPSTtNQXRFKyToUBNBWOGr4pzCUUuwUPTVWZH7dgFHeDOwWmFF-8B7ExjwV2XjjOdQdoVVVctvdRX5wMH0T-nVNyhLYWQEE-9jtfx1erDXqih5MP3I4NnLVJODKygCLqOBIkqTLAsJ4IT9oK9ynToZinj5bStiqRcBpWKzH1cBi0_A6upNSK3M4nHYSA8cSfe6GTebXhkll3pl_GaO89xrqwhle5tRIDHjBq9TtQmOW5RU53N9qnIuwufHc3oRuBXXo_hn4aF3x2G252yx5Vd-qHEFo0_aZtzna_rS9zD59UTuTgB5-iDFVcXKHySJ2PSuB7ubHjdFlb8OaF2Ay7HwqPyU-sPv43IQF4-X8sYE6FVAjDioh3Mp6epuTrEAzFeTw40MqNwY_Fzmq_K4qhlClnIxXxaxt_F-3YVl2cuVZ9NxsxvAdRHZ9Hdsn-El0su5k_UTijdR8rEhEVpb8YCRO4i6OCPNRGTyxEdlwNgqZxe0zrvYfVAfKXdQvivG_I8ypXd1_v3Zqs7_AA"
+    "web" : "https://routinerun.com/r?w=1&d=fVTLbtswEPyVhc6CDz36FvRkIEgAp0APRQ-0uLJYS1yHpKwahv-9s6T8iBvkKHK5OzM7o1PVSC9jqJaV89Ztpaory7EJbp-ceBw_eTJb9omscKTUMQ1m5_yWjLd0lBHn-dRy4yzOa2qDDPnoWZodvTWB2ZNrc3HvdrygVSLPbCN6kInRxWQwoBHvuUlsKQmtZUzOM61Hj15Bxm1HLsVLkYQlPimwsQrKRQqjr2kKLgHl1Jmk14OxjAFkyEviOkMe5DDzwAsSv6CfnetZyycJu9vVZHReKwFX6OxShy70wn_Tgl59KeOD4ykTMz5OHOhpvw8YUNOa30eOINUZv1VI-t5Qi3KMsbEmNF7zH3ApuP4fqydF-g2nSUXEoDBPilCxVdBbXcv76DjlR53pW5W101J8R3Oc9Zi00xREV7RCgQ41EYQVvirOKRz1CRaKvjorct8u4AhvBlYrrGgfeG8CA_6qbJxxHcqusKpq-a2uIh84mP4pvfoGz1IYGYeJ97Fa_jo92GtVlDyYfmTw7GWqycEVFAGX0UARpUmWhQRwwn7QV7lOnQxFvHy3FbHUi4BSsdmPq4DFJ2B19SakVmZ6AegR0E5VBgFMm-C4rc4AfRw20uMk6dY342bTK9_kUq91b-Y4o7oOitC9txkjCnPD3Lq0XFbV-VyfqlyL4_Nj2F4EXka2lN28Fmyj4zCbdzbg8iu31MjI6JO2Gfc5a1-mAhG4BuguIKjTCymeK0ZXwa6SRPhg14PdTY-b3spfB7QuIAOwQ1R-Sv3h53KJyyUB5XljAvQqIEbE7SFMpVy9zykWgDlT-biRAS83Br-eOXMemZshZCkXc-6IvY0fzaAsy16uPJuOm90ArovIpr9j-wynkebqTtZPKN5EyVFEIbS24gEjdxD1eEaaicjkiY_KgLFVzi5onXex-6A-Su6gfFeM-Q9mSu_q_PuzVZ3_AQ"
   },
   "colour" : "indigo",
   "description" : "An agent does the making and you do the deciding, from the Lock Screen if you like. It needs an assistant connected to Routine Run through its connector: it reads this run, writes what it made as a note, and moves the run on. While it works the run waits for it, with no Next. On the review you answer Approve, Request changes with a few words, or Reject, and the run waits for the agent between your answers. If it goes quiet for half an hour or says what went wrong, In hand asks you to Retry or do it yourself.",
@@ -23,7 +23,20 @@
   "severalAtOnce" : true,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "What should the agent make, for whom, and what does good look like?",
+            "value" : "brief"
+          },
+          "title" : "Write the brief"
+        }
+      ],
       "description" : "In the value below, in a sentence or two: what to make, for whom, and what good looks like. The agent reads it from the run.",
+      "readiness" : {
+        "value" : "brief"
+      },
       "symbol" : "text.bubble",
       "title" : "Say what the agent should make",
       "values" : {

@@ -1,0 +1,262 @@
+{
+  "asksWhatToKeep" : false,
+  "colour" : "pink",
+  "description" : "Think of someone, find the words, say hello, hear back. Each person gets a run of their own. The check-in comes as a notification, so allow those when it asks.",
+  "name" : "Get back in touch",
+  "order" : "inOrder",
+  "routineRun" : 2,
+  "runName" : "{param:name}",
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "description" : "Think of someone you haven't talked to in a while. An old friend, a former colleague, or someone you'd simply like to say hello to.",
+      "symbol" : "person.crop.circle.badge.questionmark",
+      "title" : "Who comes to mind?"
+    },
+    {
+      "description" : "A shared memory, a quick hello, or a few words to catch up. Following up? Shorter, with one easy question.",
+      "symbol" : "square.and.pencil",
+      "title" : "What would you say to {param:first}?"
+    },
+    {
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "open" : "sms:%7Bparam%3Aphone%7D&body=%7Bparam%3Adraft%7D",
+          "title" : "Message"
+        },
+        {
+          "open" : "https://wa.me/%7Bparam%3Aphone%7D?text=%7Bparam%3Adraft%7D",
+          "title" : "WhatsApp"
+        },
+        {
+          "open" : "tel:%7Bparam%3Aphone%7D",
+          "title" : "Call"
+        },
+        {
+          "nextWhenDone" : true,
+          "open" : "mailto:%7Bparam%3Aemail%7D?subject=Hello&body=%7Bparam%3Adraft%7D",
+          "title" : "Email"
+        },
+        {
+          "open" : "facetime:%7Bparam%3Aphone%7D",
+          "title" : "FaceTime"
+        },
+        {
+          "open" : "routinerun://meetup?title=Meet%20%7Bparam%3Afirst%7D",
+          "title" : "Plan a meetup"
+        },
+        {
+          "nextWhenDone" : true,
+          "open" : "routinerun://share?text=%7Bparam%3Adraft%7D",
+          "title" : "Another app…"
+        },
+        {
+          "copy" : "{param:draft}",
+          "title" : "Copy message"
+        }
+      ],
+      "description" : "Choose how you'd like to reach out. You'll see your message before it goes, and sending it moves on. Called, or wrote somewhere else? Next. Changed it somewhere else? Edit message.",
+      "symbol" : "hand.wave",
+      "title" : "Say hello to {param:first}",
+      "values" : {
+        "email" : "",
+        "phone" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "routinerun://reply/%7Bparam:where%7D",
+          "title" : "Open {param:where}"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, heard back"
+              },
+              {
+                "answer" : "step",
+                "label" : "Write a follow-up",
+                "step" : 2
+              },
+              {
+                "answer" : "step",
+                "label" : "Let it go",
+                "step" : 7
+              }
+            ],
+            "at" : "10:00",
+            "endsAfter" : 3,
+            "every" : {
+              "days" : 2
+            },
+            "pattern" : "lessOften",
+            "question" : "Did {param:first} reply?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check back in 2 days"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, heard back"
+              },
+              {
+                "answer" : "step",
+                "label" : "Write a follow-up",
+                "step" : 2
+              },
+              {
+                "answer" : "step",
+                "label" : "Let it go",
+                "step" : 7
+              }
+            ],
+            "every" : {
+              "days" : 2
+            },
+            "pattern" : "lessOften",
+            "question" : "Did {param:first} reply?",
+            "waitsOnSomebody" : true,
+            "when" : "ask"
+          },
+          "title" : "Another time…"
+        },
+        {
+          "run" : "next",
+          "title" : "Yes, heard back"
+        },
+        {
+          "run" : "next",
+          "title" : "No follow-up needed"
+        }
+      ],
+      "description" : "Give {param:first} some time to reply. Check back, and the run waits on this step and asks you in 2 days: heard back, write a follow-up, or let it go. Not yet waits twice as long each time, and after three asks it stops.",
+      "symbol" : "envelope.open",
+      "title" : "Hear back from {param:first}"
+    },
+    {
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "how",
+            "to" : "We talked"
+          },
+          "title" : "We talked"
+        },
+        {
+          "set" : {
+            "key" : "how",
+            "to" : "We're meeting"
+          },
+          "title" : "We're meeting"
+        },
+        {
+          "set" : {
+            "key" : "how",
+            "to" : "Quick hello"
+          },
+          "title" : "Quick hello"
+        },
+        {
+          "note" : "Anything to remember for next time?",
+          "title" : "Write it down"
+        }
+      ],
+      "description" : "Say how it went, and write down anything to remember for next time.",
+      "symbol" : "face.smiling",
+      "title" : "How did it go?"
+    },
+    {
+      "buttons" : [
+        {
+          "run" : "step",
+          "step" : 2,
+          "title" : "Write to {param:first} now"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Yes, write again",
+                "step" : 2
+              },
+              {
+                "answer" : "next",
+                "label" : "No, done for now"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 30
+            },
+            "question" : "Talk to {param:first} again?"
+          },
+          "title" : "Again in a month"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Yes, write again",
+                "step" : 2
+              },
+              {
+                "answer" : "next",
+                "label" : "No, done for now"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 91
+            },
+            "question" : "Talk to {param:first} again?"
+          },
+          "title" : "Again in 3 months"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Yes, write again",
+                "step" : 2
+              },
+              {
+                "answer" : "next",
+                "label" : "No, done for now"
+              }
+            ],
+            "every" : {
+              "days" : 30
+            },
+            "question" : "Talk to {param:first} again?",
+            "when" : "ask"
+          },
+          "title" : "Another time…"
+        }
+      ],
+      "description" : "Let this run come back and ask you in a month, in three, or on a day you pick. Or write to {param:first} again now. Not this time? Next.",
+      "symbol" : "calendar.badge.clock",
+      "title" : "Talk to {param:first} again?"
+    },
+    {
+      "description" : "Finish keeps this run with everything you two have said. To pick it up some day, find this run: search for {param:first} on the Routines tab, open it and press Reopen. To get back in touch with someone else, start Get back in touch again.",
+      "symbol" : "checkmark.circle",
+      "title" : "Done for now"
+    }
+  ],
+  "symbol" : "hand.wave"
+}

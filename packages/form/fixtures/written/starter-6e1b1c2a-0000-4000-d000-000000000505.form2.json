@@ -1,24 +1,64 @@
 {
+  "asksWhatToKeep" : false,
   "colour" : "#A2845E",
-  "comesRoundAgain" : {
-    "after" : {
-      "days" : 1
-    }
-  },
-  "description" : "Comes back the next day, measured from the day you actually read.",
+  "description" : "One run for each book, a chapter at a time. Each chapter keeps its own line, so by the end the run holds the whole book. Tomorrow brings the next chapter back at the same time the next day. That comes as a notification, so allow those when it asks.",
   "name" : "A chapter at a time",
+  "order" : "inOrder",
+  "rounds" : {
+    "called" : "chapter",
+    "from" : 2,
+    "through" : 3
+  },
   "routineRun" : 2,
+  "runName" : "{param:book}",
+  "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "Keep it as a value called Chapter, and this stops being a thing you have to find again.",
-      "title" : "Where you got to"
+      "description" : "The run is called by the book, so two books are two runs.",
+      "readiness" : {
+        "value" : "book"
+      },
+      "symbol" : "books.vertical",
+      "title" : "Which book?"
     },
     {
+      "description" : "One chapter, or as far as you get. A word to look up, a line to copy out? Press + and add it as a step. It stays in this book.",
+      "symbol" : "book",
       "title" : "Read"
     },
     {
-      "description" : "Enough to know, in a year, whether the book was any good.",
+      "buttons" : [
+        {
+          "note" : "One line about this chapter.",
+          "title" : "Write the line"
+        },
+        {
+          "comeBack" : {
+            "hours" : 24,
+            "name" : "Follow-up"
+          },
+          "run" : "anotherRound",
+          "title" : "Tomorrow"
+        },
+        {
+          "run" : "anotherRound",
+          "title" : "Another now"
+        }
+      ],
+      "description" : "Enough to know, in a year, what this chapter was. Then Tomorrow, and the next chapter is back at this time tomorrow. Finished the book? Next.",
+      "symbol" : "pencil.line",
       "title" : "One line about it"
+    },
+    {
+      "buttons" : [
+        {
+          "note" : "What did you make of it?",
+          "title" : "What you thought"
+        }
+      ],
+      "description" : "Every chapter's line is above this one. One more for the whole book, and the run keeps the lot.",
+      "symbol" : "text.book.closed",
+      "title" : "The whole book"
     }
   ],
   "symbol" : "book"

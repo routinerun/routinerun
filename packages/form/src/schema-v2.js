@@ -105,13 +105,21 @@ export default {
                   "additionalProperties" : false,
                   "properties" : {
                     "kind" : {
-                      "description" : "Asked for with these words as the prompt, or written with them. Left out, asked.",
+                      "description" : "Asked for with these words as the prompt, written with them, somebody picked from Contacts (their name kept under value, their number and address as phone and email), asked with the phone's model offering to write it from a line, written by the phone's model from these words as its prompt (model: the answer kept under value, or as a note), or a picture Image Playground makes from them (picture: kept as a note). Left out, asked.",
                       "enum" : [
                         "asked",
-                        "written"
+                        "written",
+                        "contact",
+                        "helped",
+                        "model",
+                        "picture"
                       ]
                     },
                     "text" : {
+                      "type" : "string"
+                    },
+                    "value" : {
+                      "description" : "Asked only: the run value the answer is kept under, so {param:…} can say it later. Left out, a note.",
                       "type" : "string"
                     }
                   },
@@ -188,14 +196,18 @@ export default {
           "type" : "object"
         },
         {
-          "description" : "moves the run on: next, pause, finish or stop",
+          "description" : "moves the run on: next, pause, finish or stop, or to a step by its number with {\"run\": \"step\", \"step\": 2}",
           "properties" : {
             "run" : {
               "enum" : [
                 "next",
                 "pause",
                 "finish",
-                "stop"
+                "stop",
+                "step",
+                "anotherRound",
+                "keepAsking",
+                "startOver"
               ]
             }
           },
@@ -300,7 +312,7 @@ export default {
           "type" : "object"
         },
         {
-          "description" : "asks a question about this step, or the run with \"about\": \"run\", once (\"hours\" or \"at\") or \"every\" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless \"meanwhile\" is false; \"answers\" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run",
+          "description" : "asks a question about this step, or the run with \"about\": \"run\", once (\"hours\" or \"at\") or \"every\" so many minutes, hours or days until it is answered; meanwhile the step goes to the end or the run pauses unless \"meanwhile\" is false, and a run waiting on somebody's reply says Waiting rather than Paused with \"waitsOnSomebody\": true; \"answers\" are now, later, last or skip for a step and resume, pause, next, finish or stop for a run",
           "properties" : {
             "checkIn" : {
               "properties" : {
@@ -312,16 +324,55 @@ export default {
                 },
                 "answers" : {
                   "items" : {
-                    "enum" : [
-                      "now",
-                      "later",
-                      "last",
-                      "skip",
-                      "resume",
-                      "pause",
-                      "next",
-                      "finish",
-                      "stop"
+                    "anyOf" : [
+                      {
+                        "enum" : [
+                          "now",
+                          "later",
+                          "last",
+                          "skip",
+                          "keepAsking",
+                          "startOver",
+                          "resume",
+                          "pause",
+                          "next",
+                          "finish",
+                          "stop"
+                        ]
+                      },
+                      {
+                        "additionalProperties" : false,
+                        "properties" : {
+                          "answer" : {
+                            "enum" : [
+                              "now",
+                              "later",
+                              "last",
+                              "skip",
+                              "keepAsking",
+                              "startOver",
+                              "resume",
+                              "pause",
+                              "next",
+                              "finish",
+                              "stop",
+                              "step"
+                            ]
+                          },
+                          "label" : {
+                            "description" : "What the answer is called on the card, in place of the word's own.",
+                            "type" : "string"
+                          },
+                          "step" : {
+                            "description" : "For \"step\": the step of the run it goes back to, counted from 1.",
+                            "type" : "integer"
+                          }
+                        },
+                        "required" : [
+                          "answer"
+                        ],
+                        "type" : "object"
+                      }
                     ]
                   },
                   "type" : "array"
@@ -330,7 +381,35 @@ export default {
                   "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
                   "type" : "string"
                 },
+                "atTheEnd" : {
+                  "additionalProperties" : false,
+                  "description" : "What happens when endsAfter runs out with nobody answering. Left out: comesBack, the step or the run back in hand.",
+                  "properties" : {
+                    "answer" : {
+                      "description" : "For \"answer\": which of its answers, counted from 1.",
+                      "minimum" : 1,
+                      "type" : "integer"
+                    },
+                    "does" : {
+                      "enum" : [
+                        "comesBack",
+                        "markLate",
+                        "answer",
+                        "stop"
+                      ]
+                    }
+                  },
+                  "required" : [
+                    "does"
+                  ],
+                  "type" : "object"
+                },
                 "days" : {
+                  "type" : "integer"
+                },
+                "endsAfter" : {
+                  "description" : "Beside every: stops asking after so many asks. Left out, it asks until it is answered.",
+                  "minimum" : 1,
                   "type" : "integer"
                 },
                 "every" : {
@@ -359,11 +438,37 @@ export default {
                 "meanwhile" : {
                   "type" : "boolean"
                 },
+                "pattern" : {
+                  "description" : "Beside every: how the gap changes. lessOften doubles it after each Not yet, up to a month, and asks again after the same gap when nobody answers; moreOften halves it after each ask.",
+                  "enum" : [
+                    "same",
+                    "lessOften",
+                    "moreOften"
+                  ]
+                },
                 "question" : {
                   "type" : "string"
                 },
                 "quietly" : {
                   "type" : "boolean"
+                },
+                "tellMe" : {
+                  "description" : "How it reaches you. Left out: a card each time. calendar: each ask an event in the day. reminders: the next ask waits in Reminders. alarm: every ask rings, in the alarm hours set on the phone.",
+                  "enum" : [
+                    "notification",
+                    "calendar",
+                    "reminders",
+                    "alarm"
+                  ]
+                },
+                "waitsOnSomebody" : {
+                  "type" : "boolean"
+                },
+                "when" : {
+                  "description" : "\"ask\": the day and time are picked when it is pressed. With every beside it, it asks then and on that rhythm after; without, once, then.",
+                  "enum" : [
+                    "ask"
+                  ]
                 },
                 "workdays" : {
                   "type" : "boolean"
@@ -1480,6 +1585,34 @@ export default {
               "description" : "The Action button may press it too, with nobody looking.",
               "type" : "boolean"
             },
+            "comeBack" : {
+              "description" : "With {\"run\": \"anotherRound\"}: once the new round is in hand, the run is put down until then. {\"hours\": 24} is the same time tomorrow.",
+              "properties" : {
+                "alarm" : {
+                  "type" : "boolean"
+                },
+                "at" : {
+                  "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
+                  "type" : "string"
+                },
+                "days" : {
+                  "type" : "integer"
+                },
+                "hours" : {
+                  "type" : "number"
+                },
+                "name" : {
+                  "type" : "string"
+                },
+                "soonerIf" : {
+                  "type" : "string"
+                },
+                "workdays" : {
+                  "type" : "boolean"
+                }
+              },
+              "type" : "object"
+            },
             "inApp" : {
               "description" : "Beside \"open\" only: an https page opens over the step, and closing it comes back to the step. Left out, it opens in Safari.",
               "type" : "boolean"
@@ -1487,11 +1620,27 @@ export default {
             "label" : {
               "type" : "string"
             },
+            "nextWhenDone" : {
+              "description" : "The step moves on once this has done its job: a message or mail it opens is sent, or what it asks for is kept.",
+              "type" : "boolean"
+            },
             "onNext" : {
               "type" : "boolean"
             },
             "pass" : {
               "$ref" : "#/$defs/pass"
+            },
+            "step" : {
+              "description" : "With {\"run\": \"step\"}: the number of the step the run goes to.",
+              "minimum" : 1,
+              "type" : "integer"
+            },
+            "then" : {
+              "description" : "What else the press does, after this, in order: [{\"run\": \"pause\"}].",
+              "items" : {
+                "$ref" : "#/$defs/action"
+              },
+              "type" : "array"
             },
             "title" : {
               "type" : "string"
@@ -1499,6 +1648,33 @@ export default {
           }
         }
       ]
+    },
+    "controls" : {
+      "additionalProperties" : false,
+      "description" : "Which buttons a run's card carries on the Lock Screen and in the Dynamic Island. Each left out is as usual.",
+      "properties" : {
+        "again" : {
+          "description" : "When Again is offered: \"byItself\" where the step is done more than once (the usual), \"always\", or \"never\".",
+          "enum" : [
+            "byItself",
+            "always",
+            "never"
+          ]
+        },
+        "decideLater" : {
+          "description" : "Decide later. Left out, on.",
+          "type" : "boolean"
+        },
+        "next" : {
+          "description" : "Next. Left out, on.",
+          "type" : "boolean"
+        },
+        "putOff" : {
+          "description" : "Later and Last. Left out, on.",
+          "type" : "boolean"
+        }
+      },
+      "type" : "object"
     },
     "deadline" : {
       "additionalProperties" : false,
@@ -1660,6 +1836,113 @@ export default {
         }
       ]
     },
+    "occasion" : {
+      "additionalProperties" : false,
+      "description" : "Whether the step is in this run at all: some days ({\"weekdays\": [\"sat\"]}), not done lately ({\"notDoneFor\": {\"days\": 7}}), a value ({\"value\": \"mood\", \"kind\": \"oneOf\", \"words\": [\"calm\"]}), or several: {\"match\": \"any\", \"rules\": [...]}. A run walks past a step it is not for.",
+      "properties" : {
+        "dayOfMonth" : {
+          "anyOf" : [
+            {
+              "maximum" : 31,
+              "minimum" : 1,
+              "type" : "integer"
+            },
+            {
+              "const" : "last"
+            }
+          ]
+        },
+        "kind" : {
+          "enum" : [
+            "oneOf",
+            "matches",
+            "between"
+          ]
+        },
+        "match" : {
+          "description" : "How several \"rules\" go together. Left out, all.",
+          "enum" : [
+            "all",
+            "any"
+          ]
+        },
+        "max" : {
+          "type" : "number"
+        },
+        "min" : {
+          "type" : "number"
+        },
+        "month" : {
+          "maximum" : 12,
+          "minimum" : 1,
+          "type" : "integer"
+        },
+        "notDoneFor" : {
+          "allOf" : [
+            {
+              "additionalProperties" : false,
+              "minProperties" : 1,
+              "properties" : {
+                "days" : {
+                  "type" : "number"
+                },
+                "hours" : {
+                  "type" : "number"
+                },
+                "minutes" : {
+                  "type" : "number"
+                }
+              },
+              "type" : "object"
+            }
+          ],
+          "description" : "Only when it was last done this long ago, or never: {\"days\": 7}."
+        },
+        "nth" : {
+          "description" : "Which of those weekdays in the month: 2 is the second, -1 the last.",
+          "maximum" : 5,
+          "minimum" : -1,
+          "type" : "integer"
+        },
+        "pattern" : {
+          "description" : "For \"matches\": a regular expression.",
+          "type" : "string"
+        },
+        "rules" : {
+          "items" : {
+            "$ref" : "#/$defs/occasion"
+          },
+          "type" : "array"
+        },
+        "value" : {
+          "description" : "Only when the value under this name says so; \"kind\" says how.",
+          "type" : "string"
+        },
+        "weekdays" : {
+          "items" : {
+            "enum" : [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ]
+          },
+          "type" : "array"
+        },
+        "words" : {
+          "description" : "For \"oneOf\": the words it may be, without case.",
+          "items" : {
+            "pattern" : "\\S",
+            "type" : "string"
+          },
+          "type" : "array"
+        }
+      },
+      "type" : "object"
+    },
     "pass" : {
       "anyOf" : [
         {
@@ -1811,9 +2094,129 @@ export default {
             "waitsFor"
           ],
           "type" : "object"
+        },
+        {
+          "additionalProperties" : false,
+          "properties" : {
+            "value" : {
+              "pattern" : "\\S",
+              "type" : "string"
+            }
+          },
+          "required" : [
+            "value"
+          ],
+          "type" : "object"
+        },
+        {
+          "additionalProperties" : false,
+          "properties" : {
+            "asks" : {
+              "pattern" : "\\S",
+              "type" : "string"
+            }
+          },
+          "required" : [
+            "asks"
+          ],
+          "type" : "object"
+        },
+        {
+          "description" : "Several, every one of them holding, in the order they are checked.",
+          "items" : {
+            "anyOf" : [
+              {
+                "enum" : [
+                  "confirm",
+                  "confirmSaying",
+                  "nothingLeftUnplaced",
+                  "whileFocusIsOn"
+                ]
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "notBefore" : {
+                    "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "notBefore"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "after" : {
+                    "additionalProperties" : false,
+                    "minProperties" : 1,
+                    "properties" : {
+                      "days" : {
+                        "type" : "number"
+                      },
+                      "hours" : {
+                        "type" : "number"
+                      },
+                      "minutes" : {
+                        "type" : "number"
+                      }
+                    },
+                    "type" : "object"
+                  }
+                },
+                "required" : [
+                  "after"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "waitsFor" : {
+                    "pattern" : "\\S",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "waitsFor"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "value" : {
+                    "pattern" : "\\S",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "value"
+                ],
+                "type" : "object"
+              },
+              {
+                "additionalProperties" : false,
+                "properties" : {
+                  "asks" : {
+                    "pattern" : "\\S",
+                    "type" : "string"
+                  }
+                },
+                "required" : [
+                  "asks"
+                ],
+                "type" : "object"
+              }
+            ]
+          },
+          "minItems" : 1,
+          "type" : "array"
         }
       ],
-      "description" : "What Next waits for before it moves on."
+      "description" : "What Next waits for before it moves on: {\"value\": \"name\"} until that value is said, {\"asks\": \"Did you send it?\"} for the question the first Next asks, the second going. A list for several: [{\"value\": \"draft\"}, {\"asks\": \"Sent it?\"}]."
     },
     "step" : {
       "properties" : {
@@ -1877,6 +2280,21 @@ export default {
               "pattern" : "^#[0-9A-Fa-f]{6}$",
               "type" : "string"
             }
+          ]
+        },
+        "controls" : {
+          "allOf" : [
+            {
+              "$ref" : "#/$defs/controls"
+            }
+          ],
+          "description" : "Its own Lock Screen buttons. Left out, the routine's."
+        },
+        "counting" : {
+          "description" : "How its \"repeats\" count: again each time the run arrives (the usual), or over the whole run.",
+          "enum" : [
+            "eachVisit",
+            "wholeRun"
           ]
         },
         "deadline" : {
@@ -1959,6 +2377,9 @@ export default {
           },
           "type" : "array"
         },
+        "occasion" : {
+          "$ref" : "#/$defs/occasion"
+        },
         "readiness" : {
           "$ref" : "#/$defs/readiness"
         },
@@ -1968,8 +2389,15 @@ export default {
           "type" : "integer"
         },
         "review" : {
-          "description" : "A step the person answers rather than does: what an agent prepared, answered Approve, Request changes with a note, or Reject. The answer is written on the run as the values @verdict and @note, and the step's buttons that Next presses are pressed with it.",
+          "description" : "A step the person answers rather than does: what an agent prepared, answered Approve, Request changes with a note, or Reject. The answer is written on the run as the values @verdict and @note (on the step with \"after\": \"next\"), and the step's buttons that Next presses are pressed with it.",
           "properties" : {
+            "after" : {
+              "description" : "Who moves the run on after the answer. \"agent\" (left out): the run waits on this step for the agent. \"next\": the person walks on, and the answer is written on this step as @verdict and @note, for a review of many things in one run.",
+              "enum" : [
+                "agent",
+                "next"
+              ]
+            },
             "waits" : {
               "allOf" : [
                 {
@@ -1993,6 +2421,10 @@ export default {
             }
           },
           "type" : "object"
+        },
+        "showsDescriptionInFull" : {
+          "description" : "Its description opens whole on its card (true) or folds (false). Left out, as the routine says.",
+          "type" : "boolean"
         },
         "symbol" : {
           "type" : "string"
@@ -2333,6 +2765,13 @@ export default {
       "description" : "Whether a run asks what to keep when it ends. Left out, it asks.",
       "type" : "boolean"
     },
+    "buttons" : {
+      "description" : "Buttons on every step of every run, each said as a step's button is. Written once here rather than on each step. Read from 1.7; an earlier build skips it.",
+      "items" : {
+        "$ref" : "#/$defs/button"
+      },
+      "type" : "array"
+    },
     "catalogue" : {
       "description" : "Where a starter sits in the catalogue: its file name, its shelf, what it needs. The app reads a routine with one and ignores it.",
       "properties" : {
@@ -2452,6 +2891,9 @@ export default {
       ],
       "description" : "Whether a run of this is offered again after it, and how soon."
     },
+    "controls" : {
+      "$ref" : "#/$defs/controls"
+    },
     "dates" : {
       "items" : {
         "description" : "A date the steps and starts are counted from, by name.",
@@ -2472,6 +2914,14 @@ export default {
         "type" : "object"
       },
       "type" : "array"
+    },
+    "deadline" : {
+      "allOf" : [
+        {
+          "$ref" : "#/$defs/deadline"
+        }
+      ],
+      "description" : "The time every run answers to, from the moment it starts: {\"within\": {\"days\": 3}}, or a time of day."
     },
     "description" : {
       "description" : "What it is for, in Markdown.",
@@ -2526,9 +2976,25 @@ export default {
       },
       "type" : "array"
     },
+    "readiness" : {
+      "allOf" : [
+        {
+          "$ref" : "#/$defs/readiness"
+        }
+      ],
+      "description" : "What every step waits for before the run may leave it, where the step says nothing."
+    },
+    "requiresApproval" : {
+      "description" : "An event handed over by something else asks before it starts a run. Only true is read.",
+      "type" : "boolean"
+    },
     "rounds" : {
       "description" : "Steps that go round, by number, counting from one. No \"repeats\" is until I have had enough.",
       "properties" : {
+        "called" : {
+          "description" : "What one lap is called in the steps' names: \"chapter\" makes \"Read · chapter 3\". Left out, \"round\".",
+          "type" : "string"
+        },
         "from" : {
           "minimum" : 1,
           "type" : "integer"
@@ -2558,6 +3024,14 @@ export default {
     },
     "severalAtOnce" : {
       "description" : "Several runs may go at once.",
+      "type" : "boolean"
+    },
+    "showsDescriptionInFull" : {
+      "description" : "Every step's description opens whole on its card rather than folded to two blocks. Left out, folded; a step may say otherwise.",
+      "type" : "boolean"
+    },
+    "showsLiveActivity" : {
+      "description" : "Whether a run is shown on the Lock Screen and in the Dynamic Island. Left out, it is.",
       "type" : "boolean"
     },
     "startsFrom" : {
@@ -2595,6 +3069,93 @@ export default {
         "$ref" : "#/$defs/step"
       },
       "type" : "array"
+    },
+    "stepsBelongToEachRun" : {
+      "description" : "Each run is written out as it goes: the steps here are only where every run starts. A list that stays open says it by staying open.",
+      "type" : "boolean"
+    },
+    "suggestWhen" : {
+      "additionalProperties" : false,
+      "description" : "When it is offered under Start, said rather than guessed. Every part said must hold.",
+      "properties" : {
+        "after" : {
+          "description" : "For a while after this named date.",
+          "type" : "string"
+        },
+        "dayOfMonth" : {
+          "anyOf" : [
+            {
+              "maximum" : 31,
+              "minimum" : 1,
+              "type" : "integer"
+            },
+            {
+              "const" : "last"
+            }
+          ]
+        },
+        "from" : {
+          "description" : "From this time of day.",
+          "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
+          "type" : "string"
+        },
+        "month" : {
+          "maximum" : 12,
+          "minimum" : 1,
+          "type" : "integer"
+        },
+        "nth" : {
+          "description" : "Which of those weekdays in the month: 2 is the second, -1 the last.",
+          "maximum" : 5,
+          "minimum" : -1,
+          "type" : "integer"
+        },
+        "place" : {
+          "description" : "While you are at this saved place, by name.",
+          "type" : "string"
+        },
+        "until" : {
+          "description" : "Until this time of day; before \"from\", it runs past midnight.",
+          "pattern" : "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
+          "type" : "string"
+        },
+        "weekdays" : {
+          "items" : {
+            "enum" : [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ]
+          },
+          "type" : "array"
+        },
+        "within" : {
+          "allOf" : [
+            {
+              "additionalProperties" : false,
+              "minProperties" : 1,
+              "properties" : {
+                "days" : {
+                  "type" : "number"
+                },
+                "hours" : {
+                  "type" : "number"
+                },
+                "minutes" : {
+                  "type" : "number"
+                }
+              },
+              "type" : "object"
+            }
+          ],
+          "description" : "How long after \"after\". Left out, two hours."
+        }
+      },
+      "type" : "object"
     },
     "symbol" : {
       "description" : "An SF Symbols name.",

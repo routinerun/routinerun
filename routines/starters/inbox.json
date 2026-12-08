@@ -14,7 +14,7 @@
     ],
     "slug" : "inbox",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=hZG9bsMwDIRfhdBseOjoTp2KDP1BMxYdGIeOCciiQVFJhCDvXsrd2qGLJErUnb7TLYwSpWgYwkmphi4cKY_Kq7Ek33xK1WZOJzCBI2GEC9sMEY20g0zJYFJZwGaCPKO2kciAE-xxQuUOXpAjiAKmCuJ9vlrXAcZZJBN8SDFOPpfUNZUEu3SQaw_P4qVKOc3ABpd2UqXAjGcChIVTMXpsR4nOrjlGV8uduxy3fmTLP7e84gy0rFZ7x0u4kHNtLl7qj7_bh-GhC9mw5reVvDIt1DZozWH4vP3NxdWd17bRHRD2WwCHYiZpgFUpZ3fv_kXdGaAqn8lFmk7zdJLJM3YEj7oBukOD8q_o4X2TfqXr72BMmRp_AzW22Ej35JG0_5lYs4H4C9qTw_3L6epykOhNplj7qcQY7t8"
+    "web" : "https://routinerun.com/r?w=1&d=hZG9bsMwDIRfhdBseOjoTp2KDP1BMxYdFIeOBciiS1FxjCDv3pO7FO3QRTYl6o7f6ep6iVLUde6kvLrGHTn3GmYLkrD5kFYbQzqRCR3ZR1qCjRS9sTaUORkNKhPZyJRHr3VlNgqJ9n7wGhp68iGSKPm0kqAPf_PcUT-KZKY3KRYSviU1VSXRLh3k0tKjoFQpp5GC0VJPVik0-jOTpymkYnxfjxKfodlHqOUGLset3wfL37dQhUw8zba2wEt-YnBtLij12x_2rrtrXDa_5peZUZkWrhs8Z9e9X__mAnXw2rbCwdN-C-BQzCR1NCvnDPfmX9SdkVcNZ4ZI1ameIBmQMRAQdQWEQ4XCU7T0ukk_8-V3MKaBK38Fzet0kIhR82fBXC2SaWEjS3uUJaHBgsUaxZ6RWX3AIWg2EoxYmdzt44eIqV_bocTobl8"
   },
   "colour" : "grey",
   "description" : "Anything to deal with later, sent from the share sheet in Safari, Mail or any other app: choose Routine Run, then Inbox. Go through it when you have a minute; it never closes, and it waits when it is empty.",
@@ -24,6 +24,7 @@
   "steps" : [
     {
       "description" : "Anywhere there is a Share button: press it, choose Routine Run, then Inbox. It arrives as a step, after whatever is waiting. Press Next when you have tried it.",
+      "symbol" : "square.and.arrow.down",
       "title" : "Send the first one here"
     }
   ],

@@ -14,7 +14,7 @@
     ],
     "slug" : "five-sets",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZFBi9wwDIX_ivB5mkNLL7OnuSz0Usp2YQ9lD06ixCKOHGS57rDMf1_ZAy20hRyCLet97703N6WYirizO4ocEd3JzZgnoUMpsR1_0QxKO0oGQT8FuKYClTSAh8nL_AAZFRIjaILqN-wDtIAGhCO0i0oxwoiw-AlhTpUHU2G_o61_pJ_YNmQ7klSUGJ-K6X48uax4ZHf-8fYX0XNNEGkN2t8N8GxCC0lWqEk24rUTUQZO2imql_1DOZrqTlwUbeunk1PS2BBe7BrKcTfV5kcv7nb6RzYgWwQmU1gpNpsCo2WioWma3uinbYBvNpPhsnpiWJL0jYy_ekYNYUOz9X0SRL60vNxZpaC5x8N2GdrnP2iXZuU_LC_Y_XueIaTaJaLPPRBYMOoAX5ti680uDc2-NpQ4XuHOe6_RiqmetXW3caqN73csQnqvC2rw2h9EWhRnd3u1dq77mKLNLbQWwSGrIK8aVMy4CQz2M1Pj9dHd3gE"
+    "web" : "https://routinerun.com/r?w=1&d=lZIxi9wwEIX_yqB64yIhzabaJpAmhMvBFSGFbI-twfLIjEZRlmP_e0ZaCEuSJuDCSOP3vvfGr25KMRVxZ3cUOSK6k5sxT0KHUmI7_qQZlHaUDIJ-CnBNBSppAA-Tl_kDZFRIjKAJqt-wD9ACGhCO0C4qxQgjwuInhDlVHsyF_Y4m_5F-YFPIdiSpKDE-FfN9e3JZ8cju_O31D6LnmiDSGrR_N8CzGS0kWaEm2YjXTkQZOGmnqF72N-VorjtxUTTVd6Z_3ccUTXCJjeXklDQ2phebh3LcUzaB0Yu7nf7iCMjWifkWVoott8BoJWloEAYw-mkb4IvNZLisnhiWJF2R8WcvrTFtaDm_ToLIl1agO6sUtDrwMC1jff_ISmsRHLIK8qpBxVTNbbCXmRqYjw9JLq2Kf6C_YO_P8wwh1U4Ufe6FwoJRB_jcANve7dKS2NOGEscr3OPdfwNbbPWsbfcbp9ri_EY9kCeKQ7SVPpYrpPe_AGrw2nUiLYqzu33_z6C3Xw"
   },
   "colour" : "purple",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -24,16 +24,19 @@
     {
       "description" : "Two light sets. The first working set is not the warm-up.",
       "minutes" : 3,
+      "symbol" : "flame",
       "title" : "Warm up with the bar"
     },
     {
       "description" : "Then rest until your breathing is back. Press Again for the next one.",
       "keepsScreenAwake" : true,
       "repeats" : 5,
+      "symbol" : "figure.strengthtraining.traditional",
       "title" : "A set"
     },
     {
       "description" : "Weight and how the last set felt. Next time this is the only thing you will want to know.",
+      "symbol" : "pencil.line",
       "title" : "Write down what you lifted"
     }
   ],

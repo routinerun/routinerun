@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "home",
@@ -14,16 +14,22 @@
     ],
     "slug" : "something-that-runs-out",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=rVRNa9wwEP0rg3roxV1CSxvYWwjpsYE20EPpYdYer0VkjdHHOmbZ_94nOSFpetgcepIZzcd7b558NK06zcFszbvry8vLiwvTmE5iG-yUrHrEb71QyJ4mCdRpm0fxqSHPo3TEfULUpi0xTRzjpAF3TM624lspnwcbuZyTIrhs6KpDGXWchFp2Dk1uHiYbJFJSSkOd9T7SgV1GjH1XgzHJFKnVUUraopnSrDSqT0OknfQaZEPXA_u91Pza_7F4Qd5BaLZpANQNCBbwYPYD7dJg_R5ZnMrgSJoTEgIO6-V7hgAfGxPlIIHdVboFKbNNIQuCBZLZ_jq-0usMQRv_YghBzijnyfqYAyP6KOK2UlRfWhbgHIR6wKXsk3Ur5RLzmjb0TVeKO3E6VwUBQDOkWbNtooFjRbwUbZJNrorDC82D-JIgKwFzagpZ7hyGme3R9EHHcqIUSnz4ctGYygrlN08lp9d-ugP2PRYSfHEShNBQ-VSWEkpghtsYm8RaKYiXed0RpAPppvACXlzmcfUTID6bhyobQLxvqgO8PODawjlIQwt2ARQWGgSeeUH4q330mva9bS27iuH_cP5Z1gSIuwAmDQ3YhFNwKsD5HhvxOjdFbswv7wmgpSvuJ54mtT4Vqf4BC5Oipjj3SSNuU4bnlrX-HPbPn96C_e75odlYBdrztBpvrNjrYrrsHAWu-HHni2fER3uoGhfFgSFiKn44vrdhfGm1xAGrSeb0G89qGXfqEMW_ZrPjbi-b1ml7b05_AA"
+    "web" : "https://routinerun.com/r?w=1&d=rZRBb9swDIX_CuEddsmCYsNWIJehKLZjC6wFdhh2oG0mFiJLhkQnNYL89z3KaZe1A7rDTnEoiuL7-KRD1UQfx1StqjfXl5eXFxfVomolN8kN6mJA_DYIpTHQIIna2Iy9BF1Q4F5a4rUi6nRFd8pJifM2075zTbcgpoFzHmJS-_aukdCIfe5c5rIcEZyWdN8JrV3KSllloD07zbSOCSktq1DD3uOsLw-DS5KxM7Sk2GPZmZrYC2mkKY6k-0h9DNplqgUVZEnXHYeNlPxS7LR5Qt5OaO-0Q_ulh2kuxZlCVLd2DRsAnJcjoYO4x76YsaeTgD1F6xK0jAQw3WGzdi5skMZqxDLFUZEQUysG2IXb8rWoEhZckG8j-L7H3zHczEUOAyfuV4-Yj8jNspPE_kpvga9aaRoFQZNerX4cns3qqm3_Ts0Iobtsfb3NtGM_Sl7S1SszgtCQx8SInsa1KihjsJKmk5MNDxYZgzo_o7UYGC7pJs5EajF8hhcNxBEjmLNBsQNv63gqnG_kQc8MgMkYLeEWJ2QIPlSlcyg96aqOgDH1dfSIQbKElo2wOvVlKjw9DUyethg2bj2KWsl1ir39ogkc8e7TxeLlKcfnt8JMu4GFUrBBASnaNTKFlyQL7HFnGN4zJUmC7GdzYAjAtzBCUI7FsccgMDi0WKY0X7fCBS1uZ8MHI6MOBkUaSrA3LBN1ApdXZxA2PtZyRuCrO12XuIanHfvS1P-B8N0cgJ7rBGkL6jBkHyHSlPBW7CbtF8Yf59s0oULabLbiYYguqLH7o3vvsi7rEdbVZePdUEdO7XM1uD0oapfskSo3OsLv03zAa-I-fvgXcfe_HxOXC8END7Pp-yKujLJFr5S4CMRaMJdJyG4nL6xrD4ZZ0l5KmWdSBLD__IeNB8_TuYXLy-q0Ov48S8ITsay53QgwxWZbHX8B"
   },
   "colour" : "#C77700",
-  "description" : "One run per document, named after it: a passport, a licence, a visa, a policy. Add a date called Expires to the run's values and the steps come to you two months before. Change the date and they move with it.",
+  "description" : "One run per document, named after it: Start asks which, a passport, a licence, a visa, a policy. The first step waits for a date called Expires, and the steps come to you two months before. Change the date and they move with it. They come as notifications, so allow those when it asks.",
   "name" : "Something that runs out",
+  "order" : "inOrder",
   "routineRun" : 2,
+  "runName" : "{param:document}",
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "Add a date called Expires to this run's values. A passport, a licence, a visa, an insurance policy: the ones that are fine until they are not. Nothing below comes round until it has a day.",
+      "description" : "Add a date called Expires to this run's values. A passport, a licence, a visa, an insurance policy: the ones that are fine until they are not. Nothing below comes round until it has a day, so Next waits for it.",
+      "readiness" : {
+        "value" : "Expires"
+      },
+      "symbol" : "calendar",
       "title" : "Say when it expires"
     },
     {
@@ -34,6 +40,7 @@
         }
       },
       "description" : "The government's or the insurer's own page for renewing this one, not a forum. Add it to the run as a link, and next time it is already here.",
+      "symbol" : "globe",
       "title" : "Find the official page"
     },
     {
@@ -44,6 +51,7 @@
         }
       },
       "description" : "What to bring, how long it takes now, whether it needs an appointment.",
+      "symbol" : "list.bullet.clipboard",
       "title" : "Find out what renewing actually needs"
     },
     {
@@ -54,7 +62,10 @@
         }
       },
       "description" : "Two months is the gap that makes this dull rather than expensive.",
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Started the renewal?"
+      },
+      "symbol" : "play",
       "title" : "Start it"
     }
   ],

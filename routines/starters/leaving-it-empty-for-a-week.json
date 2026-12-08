@@ -14,7 +14,7 @@
     ],
     "slug" : "leaving-it-empty-for-a-week",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=jVRLb9QwEP4ro0jlFFaoHJBW4lBREEjAASr1gDg48SSx4ngi22kaqv53vvF2YVn1wGHt2JnH95jsQ9WKlyVW-2p2YazqynJqo5uzk4DLL2Zkcpms0CSR9zQvmTYk0NVqNkotByYJdLPEQNJ1tA5GozlRkEyB2VIWajSoJhOsFnMJEYe8PDClzPOOrqwlQ9ZkptZ4j7zPbO5c6EtW7-64BM-ScrkpB29CTvroIlK3hEYdYKJJTUn0xUatTKwYgJocOrqJd-AZzMQgeGwCWDzNeSPkA8fKrGJEWbIL_G2BFpd1pUhTtf_xcKbSDbA0qO1C6xfLFmxKBWXqBdU5yNIPh9reQyjtpywU1OpwpWpBpYFjAYujawvO7LJXoO8LuiJvSehF9a4e63Mw19w6y4h07bCjj8Z3L61eFZaJBlmPuln3T4dbaB9rUoxphHwTN2I3oHmmyRV1C0B4zshp5F4rG0quf3JZ6ajFhR-aHb22IvG05zUbDz55-GPuM82-opi-7qKzPdel-OHM_Esh64UJWx6U4yC-cNWIgU0uI9TI3VM8jqcA_mdwC6RmyVnCwX2ZWXGlKe1fqEZvP11cvpkuLl8ZfBTY4LMe8NMp2GF_J4u32KEH1pF51oCAhTfGKvoIxFgHWRJfvP5wCpLvC-Opevx5_oXeqnjrwKFobTA-jWnHHX0_-pcG7U1jgPHFAtd1mLLQIpIzAIanyVff1ihn-rDOK5ycOSb526QXCFmEiWygNydIgz-T0Lk4nQ6VC1bWVBfnaxp5S4VE2qZGvIq4uNyaxNXjbw"
+    "web" : "https://routinerun.com/r?w=1&d=jVTBbtQwEP2VUaTlFFaoPVRaCaFCQSABB0DqAXFw4klireOJbKdpqPrvvPG2ZbfiwGGdtTMz783zm9xVrXiZY7WrJhf2VV1ZTm10U3YScPjF7JlcJis0SuQdTXOmFQl0uZiVUsuBSQL9mGMg6TpaBqPRnChIpsBsKQs1GlSTCVaLuYSIQ14emFLmaUuX1pIhazJTa7xH3mc2Ny70Jat3N1yCJ0m5nJSNNyEn_esiUtcEoA40AVJTEn2xUisjKwewJgdEN_IWfQYzMhp8BAEtHqe8EvLBY2FWMaLM2QX-NkOLs7pSpqna_bx7ptIPcGlQ24XWz5YtuikVtFMvqM5B5n441PYeQimedqGkFocjVQsqDRwLWWxdW3imdWzEAyRyF13P0WSJOM8ue23gfWFdZC-FetF7qO7r5ySvuHWWEenaYUsfje9eWj0q3ScaZHnU07pTZM-mO0K8xh3FmrSXtIfMIzdiV7D-B-gldTNIec7IaeRWkQwl1z-4QdtWKxQdAP7oCSsSTzhwuGEvEx_xuGLj0XMenozxDwJfAaCvoZ3tuS6Ahz3zb21DD0xY86A6DOKLHhoxsMnFfo3cPMRje0JqkoWP7-J_pqBwbOacJRysFPg2Xw8crqBDtctx5rpCo0o-jWm3uXg7mWjGzfnlNCBkc3H1QvV-_WlzdjFuzl4ZDCIe8JZu8FPnbfF8J7O3eEJbrHvmSQMCFl4Zq-hfdIp1kDnx5vzDcS-gpTqM1f2v51-FaxV9AedybwaWbUy739L3Ry-kQbFpH2Cqcp2u6-Ds0CKSMwiGh2lTDywRI7Kld4NIKkM-1k8TnpVFr0JmeZjzMI8Nn5pj5JRMzyfsdcxgrIljkr88e8EdliuIbHDVSKx2dxWMnEpfwcqSQH_GB0Q9iPFt92xr2jO-LodCb5D_FxsvjmfjUOGQfMgq-j2Fp9nl1iSu7v8A"
   },
   "colour" : "pink",
   "description" : "Make it do more: put your Away scene on Turn off what does not need to be on, and it is done on the step. Add a date called Leaving and give the post and the plants their days before it, so they come to you in time.",
@@ -23,32 +23,49 @@
   "steps" : [
     {
       "description" : "The bin included. A week is long enough for all of it and you will not be here to notice.",
+      "symbol" : "refrigerator",
       "title" : "Empty what will go off"
     },
     {
       "description" : "Decide which. Half-deciding is how plants die.",
+      "symbol" : "leaf",
       "title" : "Water, or ask somebody to"
     },
     {
       "description" : "A full letterbox is a sign, and not one you want on the door.",
+      "symbol" : "envelope",
       "title" : "Deal with the post"
     },
     {
       "description" : "Not the fridge, not the freezer, not anything holding the heating above freezing.",
+      "symbol" : "power",
       "title" : "Turn off what does not need to be on"
     },
     {
       "buttons" : [
         {
-          "open" : "sms:&body=I%27m%20away%20for%20a%20week.%20Could%20you%20keep%20an%20eye%20on%20the%20house%3F",
+          "note" : {
+            "kind" : "contact",
+            "text" : "Who should know?",
+            "value" : "who"
+          },
+          "title" : "Choose from Contacts"
+        },
+        {
+          "nextWhenDone" : true,
+          "open" : "sms:%7Bparam%3Aphone%7D&body=I%27m%20away%20for%20a%20week.%20Could%20you%20keep%20an%20eye%20on%20the%20house%3F",
           "title" : "Text them"
         }
       ],
-      "description" : "With when you are back. Somebody should know the difference between empty and wrong.",
+      "description" : "With when you are back. Somebody should know the difference between empty and wrong. Choose them, and the text goes to their number.",
+      "symbol" : "message",
       "title" : "Tell one person you are going"
     },
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Windows shut, door locked, keys on you?"
+      },
+      "symbol" : "key",
       "title" : "Windows, door, keys"
     }
   ],

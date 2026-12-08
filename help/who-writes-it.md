@@ -1,5 +1,9 @@
 # Who writes it, and where your words go
 
+Apple's cloud model writes it on iOS 27, and the model on your iPhone writes a new routine
+where there is no cloud. What you type goes only to the writer named beside **Write it**,
+and choosing **only on this phone** keeps it on your iPhone.
+
 Beside **Write it** is the name of who writes. Tap it to choose another for this page.
 
 What every page starts on is in **More → Assistants → Write it uses**. It is Apple's

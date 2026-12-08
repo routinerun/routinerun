@@ -15,7 +15,7 @@
     ],
     "slug" : "into-deep-work",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=dVPLbtVADP0VK-v7QEhsLisElHZBkapKXSAWk4xDrObaoxlPo6iqxEfwhXwJdtIrSgurKDP2OcfHZ-6bTkapuTk0qeY0YrNpIpYuU1IStuPrAUEHyhGKYgKtmQsIwweBS1H4QMWOWphIBwjQZ0Qog2Ttqm7gTLpa4AvDHQW4kqrECFeVNzAN1A0GjCus9D3mAioQYgRiYzDakHbwie4QSJdSDke0Uggs9psf4a3JVVlF0KXP1BEbbIg7uFAroKODZwxGOUs9ie1Cjm-h4NplMFO4xaWA-oUvDX4x0ThCi9CHDiHKxDszyaWYOxdsbRFtgknyrZ3ndUibsTm83jQ-XGkOX--fuXrjWk_AmitCWEdEjj6hOV7Wgexr0641LJNzK-no5DeZFJcul1mQFbnD5mHznO06tMUs6cYa0Tz5WBJ2FMZxNovb8hTy_SjFRNxhnk0Cf_9LA-mC3VZV4XWq06qt9X-7XnqI36XUHHyKTSMJXdWgmsphv3-0LFfedXLcDzimfe9g2z7LcRu2buITjecy-bJ8b4tNNTUP357H9jxwLB4r-PXj51pnBMW2fpL8dOxrz094zJPwPyz0rLOp1HkHl8vXXQnA9dhaEhOKPR4oYbZwRnOrlThbWHBx90hcFc2xN6_-cJ5RbyCnq5eMnyluTzt1rt79dHDyXXoa1cKjivllJjyl9sQwr3EuKilhXGwq87GV0SrbHIh3g7-SlKUna3_4DQ"
+    "web" : "https://routinerun.com/r?w=1&d=dVNBbttADPwKobMtFwV6cU9F2zQ5NAWCADkUPay0VLSwRG53uVGMIEAf0Rf2JSWlGLGT9iR4Tc4Mh8OHquWBS6q2VSwpDlitKo-5TSFKYNLn6x5B-pA8ZMEIUhJlYIJPDJcs8ClkfWpgCtKDgy4hQu45SVtkBWfclgzfCO6CgysuEgjhqtAKpj60vQLjAstdhymDMDjvIZAyKK2LNXwJdwhB5lJyI2opOGL9mZ7gtclUaYWTuU_VBVJY52u4EC0Io4EndEq553IQ27rk30PGpUthJrfDuSB0M1_s7Y8pDAM0CJ1rETxPVKtJJkXduSBt86gTTJx2-p6WIXXGavt2Vdlwudp-f3jh6o1pPQBLKghuGRHJ24TqeF4G0q9Ou9QQT8ad92PDg6II3kv9s7DY2iTIYJJuUhCcsUx8RhKkFqvH1UsN167JalQ7FI_q1OccsQ1uGPZqfJNPiO5Hl3Z1wlYc3Q7HbB8Hzqr6DtNeNdPtieggM21TRJgWGw7Z0Nb_hWPuCfQhxmprY68qjmiCe5GYt5vNk8epUN3yuOlxiJvOwNZd4nHt1ub6kcZznmy7tujZ1xKrxx8vc37uyGfLIfz59XupU4KsMTlIPnFkZO16pri2ALqnQDL9w207FlLVsq_hcv6aSw6ojI1GOSLr9UF2e023V_ca9ntNG86LGAMVQXXw3Zvj9Vuuj0SchU5RD7WvJXwNfn3Ig5F3ZrixBcuB5Vs0jiKYTkZtmHe2_1cZs1vQQ8a0HE0WjhH97O1zc3KB6t5uMSbugrY__gU"
   },
   "colour" : "purple",
   "description" : "The third step turns on Do Not Disturb with a free shortcut, Focus On via Routine Run, which the step offers to add in one tap. Give it the name of another Focus to turn that one on instead. Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -24,10 +24,12 @@
   "steps" : [
     {
       "description" : "What will be true at the end of this that is not true now.",
+      "symbol" : "text.quote",
       "title" : "Write the one sentence"
     },
     {
       "description" : "Tabs included. Especially tabs.",
+      "symbol" : "xmark.rectangle",
       "title" : "Close everything that is not it"
     },
     {
@@ -42,15 +44,18 @@
         }
       ],
       "description" : "Hands off — this runs a shortcut.",
+      "symbol" : "moon",
       "title" : "Turn a Focus on"
     },
     {
       "description" : "Not ninety. Ninety is a number people say and nobody does.",
       "minutes" : 50,
+      "symbol" : "timer",
       "title" : "Fifty minutes"
     },
     {
       "description" : "Mid-sentence is fine and is in fact better.",
+      "symbol" : "bookmark",
       "title" : "Write down where you stopped"
     }
   ],

@@ -15,10 +15,10 @@
     ],
     "slug" : "good-night-house",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=dZJBb9swDIX_CqGzlwzZzbcCBdZdiqI9Dj0oFm0Js0RBpGEEgf_7KDlB2wG7yRbJ994nXs1AMy3F9CYkFyYynXHIQwlZAiX9_YzoGCw8UUTgARPCYOcZHfwkcvAcJi8H-DXCRccwTIQM5wvYROKxQLIROxi8TRNCEKAE4q0AC2YtcvoVGFYqf1SEa0Xgg5qofareNFLV6MDTwqhXhRYJCV8XtXfqTJ3Epv99NedFhNJ-DukhZ9NLWbAzlLFG8SKZ--PxNqAs6TBQPHqc89FrvG8tnipIkLmqP9EKQsAou80lm-39X0Dqg_X6v3A6WH0YvObS8Ag0tmI97l2Nq80ZeJkmZOFPMLXlNo61Si2kCXDmD6B1QCW1Y9XyCqPic_oMjcMe6Qay-WkR7gnfWjTc2YKjNZmtu5qC1ikh1hm6IGkMJX7C8kik5urjrbo0tHLrud---BYzVXJqs0xq1672AmOh2MTO6L50PMy2xEZ5pHK3UyoDiGiTEtRl-vrf65PW6haGL_FMsw6KROnAYgtXtyUo0LJjWH3dgKuxomWnU__ju9m29-0v"
+    "web" : "https://routinerun.com/r?w=1&d=dZPBbtswDIZfhdDZdbLslssQYMDaSzF0x6EHxaYtIbZoiDSMIMi7j5TTNRmwmyX9JH9-pC-uoYHm7PYupjb25CrXIjc5ThIp6fUrYsvg4ZlGBG4wITR-GLCFH0QtvMY-SA0vHZw1DUNPyHA8g08kATMkP2IFTfCpR4gClECCF2DBSUWtniLDQvmkRdgUkWs4COx2-6_bEtF1mO2FcehM40Fzxy423ixWwARqiBZNRYywBEwW5_nEtbZjDrSP4jaZ2woCzYz6lGmWmPBt1kZ3lTNP7Pa_L-44i1Bav2M6TJPbS56xcjShQQkiE-83m1uCPKe6oXETcJg2QUE9FVBaQaIMVv3Z7BEwytrwPLnr-7-o1Qfr838xV9pbbIISUoyoYIpYP9eoMiE_TcBz3yML341FQ27pWFVqIfWAA3-OxhIYqXVAKjcYhq_VgRYOa0s3kMVPaYHP45EGY3KD-tHyr9IrrrChpSW5a3VxGX2ryFiTXpzNSKXfidTjQM1JDdpSLLqMtKiJMMs3DfusYqK7ImvkXUip8Vd99CKYz_WX7bbWG7mL_BkKw2RjUQa5VxZ-8WfoMo3F-BHbx2x-8Hm8S3Gwc5lpR_mj12zEYUSfdF66qI_3QRfI1I_oRqJUs_jMlj1HHV9eodsyF1CisvJLuOv1_foH"
   },
   "colour" : "indigo",
-  "description" : "Needs a Home scene called Good Night. If yours goes by another name, change it on that step and this works as it is.",
+  "description" : "Needs a Home scene called Good Night. If yours goes by another name, change it on that step and this works as it is. At 22:30 it offers itself as a notification, so allow those when it asks.",
   "name" : "Good night, house",
   "routineRun" : 2,
   "steps" : [
@@ -36,16 +36,22 @@
           "scene" : "Good Night"
         }
       ],
+      "symbol" : "house",
       "title" : "Set the house down"
     },
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Doors locked and windows shut?"
+      },
+      "symbol" : "lock",
       "title" : "Doors and windows"
     },
     {
+      "symbol" : "battery.100.bolt",
       "title" : "Phone on to charge, away from the bed"
     },
     {
+      "symbol" : "alarm",
       "title" : "Alarm set for the hour you meant, not the hour you hope for"
     }
   ],

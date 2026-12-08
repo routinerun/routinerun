@@ -17,13 +17,16 @@
           "scene" : "Arrive Home"
         }
       ],
+      "symbol" : "thermometer.medium",
       "title" : "Lights and heating"
     },
     {
+      "symbol" : "hanger",
       "title" : "Shoes, coat, bag — all the way away, not by the door"
     },
     {
       "description" : "Written now, while you are still standing. The list is short and it is always the same three things.",
+      "symbol" : "sofa",
       "title" : "Anything that has to happen before you sit down"
     }
   ],

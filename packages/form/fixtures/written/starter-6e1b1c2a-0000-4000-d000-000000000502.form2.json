@@ -3,19 +3,22 @@
   "comesRoundAgain" : {
     "spaced" : "days"
   },
-  "description" : "Comes back a day later, then three, then a week, then three weeks.",
+  "description" : "Comes back a day later, then three, then a week, then three weeks. It comes as a notification, so allow those when it asks.",
   "name" : "Something worth remembering",
   "routineRun" : 2,
   "steps" : [
     {
       "description" : "Out loud, from memory. Reading it again feels like learning and is not.",
+      "symbol" : "eye.slash",
       "title" : "Say it without looking"
     },
     {
+      "symbol" : "eye",
       "title" : "Now look, and find what you missed"
     },
     {
       "description" : "Only that half. Next time this is what you start from.",
+      "symbol" : "pencil.line",
       "title" : "Write the half you got wrong"
     }
   ],

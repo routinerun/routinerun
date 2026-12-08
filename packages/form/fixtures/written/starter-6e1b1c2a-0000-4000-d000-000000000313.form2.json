@@ -7,18 +7,46 @@
   "steps" : [
     {
       "description" : "If not, call the number on the back of the card now, before anything else on this list.",
+      "symbol" : "person.fill.questionmark",
       "title" : "Was it you?"
     },
     {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes"
+              },
+              {
+                "answer" : "finish",
+                "label" : "Let it go"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "question" : "Has the refund arrived?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Sent back: watch for the refund"
+        }
+      ],
       "description" : "Decided today, while the return window is open and the box is still in one piece.",
+      "symbol" : "arrow.uturn.backward",
       "title" : "Keep it or send it back"
     },
     {
       "description" : "A photo of it as a note on this run, so it is found by the merchant's name later.",
+      "symbol" : "doc.text",
       "title" : "Keep the receipt"
     },
     {
       "description" : "The category it goes under in your budget, written as a value if you keep one.",
+      "symbol" : "folder",
       "title" : "File it"
     }
   ],

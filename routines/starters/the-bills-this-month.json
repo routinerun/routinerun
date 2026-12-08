@@ -14,7 +14,7 @@
     ],
     "slug" : "the-bills-this-month",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=bVLNa90wDP9XhHfYJTzaUhjLbbAWeiiFMthh9ODYSmKeY2W28tLwyP8-yWGwjd2sj9-HJF-No0hLNq35cPfw6ev9o2mMx-JymDlQkvwTg6MJC2RakgdKELgArUmeDsHCRInHBtYxuFFq4KyW4gaeNBkREnHog7PKWMBmQcVIK_oTPNszKkh6J8rYCl-3MJNSAI8IfciFoTDOEloGmlE4NvEMnU3nBqyYQivSXYjxYwG_IHjLoiFScLFRYuH6ruBQyyeZMdkJZbhvoqC4IuRSrKNIVUblkPB1kQXcNUbVi2l_XA0HjoqrbCsm8bPwYUwsgQ9ehwV8n9Gx2ZvrP8tUPUoIPxcsmjqgs90K9JR1sxj7EzxVqwkvmJVvDGlQ07_Vv6St5sCNNg_6UHElsHAUNC5M84weliKZ6uUv98cuoEPBYV11wneu7qjXuOB_BngMF1TZNMiPCKWeyw_IYrMjv8EZZVUneBGWWh1tJ9ftNjl0duOfQ2jLQdTUnfXCbPY32fY2dRSlw2X0gZ3NXmE5DAPm4wzriGLmaixL2-3n9uZGv63dXvrnesH2dt_f9l8"
+    "web" : "https://routinerun.com/r?w=1&d=bVPNatwwEH6VQT30YkySFkr3VkgDOYRAKfRQchhLY1usLLnSeHfdZd-9MzK06ZKbR6P5_jQ-G5tCWrLZmXd3Xz_df3wwjXFUbPYz-xTl_JHBpokK5LREBymC5wLpGOXTEiBMKfLYwHH0dpQeWNRWWMElPQwEMbHvvUVFLIBZpkJIR3ItPOGedEjuTinTTvC6hTkpBPBI0PtcGArTLCUypJkEYxXN0GHcN4AiilCoOx_C-wJuIXDIwiFUcMAgtWD90GFf2614jDiRmPsuDDpXBFya1Yp0xSr7SN8WCeCuMcpezO7n2ZR16lKQQTrZgFN1NGHet9ZnG0hG2XNQ5Mp3pCiKF96ki2hw3mkcQKeZLJtLc76KWxWlSPBroaJH2-iMa4E-Zc2eQt_CYzUT6UBZ8UYfB7X1V5_N5DxbzK7l7DEOgTp0A7VXwl8p_hLXigN2xDzohwpWUoStoXXhNM_kYClyUvX_48RA0WG-TmFLHToSLKqPGunE1WXqtS70RhAP_kAqJQ6ye77UxRADLHa75FbYkzxKC8-CUrsjdrJH3Sorle34XxgleEe5HVP2v-WFMbQfXmlUhI2nqU_TC7G5vLwZpo5lPwyUt304jiRazwZZrt1-3t3c6P-D63P_VFdpd3u5vFz-AA"
   },
   "colour" : "#2E7D4F",
   "description" : "It comes round on its own once a month, which it can only do while notifications are allowed. Make it do more: a button on the first step that opens your bank, and each bill's due date as a value on What is due.",
@@ -22,17 +22,21 @@
   "routineRun" : 2,
   "steps" : [
     {
+      "symbol" : "exclamationmark.circle",
       "title" : "What went out that you did not expect"
     },
     {
       "description" : "The one question that pays for itself. It is never nothing.",
+      "symbol" : "creditcard.trianglebadge.exclamationmark",
       "title" : "Anything charging you for a thing you stopped using"
     },
     {
+      "symbol" : "calendar",
       "title" : "What is due before the next one of these"
     },
     {
       "description" : "Five changes is a budget nobody keeps. One is a habit by March.",
+      "symbol" : "slider.horizontal.3",
       "title" : "One change, not five"
     }
   ],

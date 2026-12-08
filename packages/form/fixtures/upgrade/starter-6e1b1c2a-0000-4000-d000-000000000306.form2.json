@@ -1,20 +1,24 @@
 {
   "colour" : "grey",
-  "description" : "One run per thing that broke, named after it. Make it do more: write the model and serial as values on Find what it is and how old, so the warranty and the call have them, and put the number of whoever fixes these on Make the call as a button.",
+  "description" : "One run per thing that broke, named after it: Start asks what broke. Make it do more: write the model and serial as values on Find what it is and how old, so the warranty and the call have them, and put the number of whoever fixes these on Make the call as a button.",
   "name" : "When something breaks",
   "routineRun" : 2,
+  "runName" : "{param:what broke}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "Now, before anybody touches it. This is the one that decides an insurance claim.",
+      "symbol" : "camera",
       "title" : "Photograph it"
     },
     {
       "description" : "Water off, power off, a bucket. Fixing comes later; spreading is what costs.",
+      "symbol" : "hand.raised",
       "title" : "Stop it getting worse"
     },
     {
       "description" : "Model, serial, when it arrived. Half of these are still under a warranty nobody looked up.",
+      "symbol" : "magnifyingglass",
       "title" : "Find what it is and how old",
       "values" : {
         "model" : "",
@@ -22,11 +26,58 @@
       }
     },
     {
-      "description" : "Say which. The default is living with it for four months and then replacing it anyway.",
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Fix"
+          },
+          "title" : "Fix it"
+        },
+        {
+          "set" : {
+            "key" : "decision",
+            "to" : "Replace"
+          },
+          "title" : "Replace it"
+        },
+        {
+          "run" : "finish",
+          "title" : "Live with it"
+        }
+      ],
+      "description" : "Say which. The default is living with it for four months and then replacing it anyway. Living with it ends the run here.",
+      "symbol" : "arrow.triangle.branch",
       "title" : "Decide: fix, replace, or live with it"
     },
     {
-      "description" : "Today. The queue for a tradesperson is measured in weeks and starts when you ring.",
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "finish",
+                "label" : "Yes, sorted"
+              },
+              {
+                "answer" : "step",
+                "label" : "Chase them",
+                "step" : 5
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 7
+            },
+            "question" : "Is the {param:what broke} sorted?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check back in a week"
+        }
+      ],
+      "description" : "Today. The queue for a tradesperson is measured in weeks and starts when you ring. Then check in, and the run waits on them.",
+      "symbol" : "phone",
       "title" : "Make the call or place the order"
     }
   ],

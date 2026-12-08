@@ -14,7 +14,7 @@
     ],
     "slug" : "out-of-the-door",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fZFPS8QwEMW_ypBz2YPHvXkTVAQRPIiHtJltw6YzZZJYyrLf3ZddWBTES5jMnzfvl5zcoEmrub0bjVlc5wLnweJSogqyz_7IFAsFpVmN96RC71GCrpm8BCoT06R9R54edGbKAwvOOkzkMz2x_-JroVSTTHo40Dr5QoMX6q9ZDi3dXeQ8FYvjyNb2JExHGaGP-d4QZuyLmepCkGirg6qReYSGOzQx1vLFfJQdaMTPDIyXWrDkNoKCaS1R-LWC8q5zufCS3f7j5Ix9QCHjhseRQ7QZ7SWW1IQeecsdrT4lLh0tkwq7c3e61e9lg0WY3rTSYjrHDL6iV_-X1t8P_NbcrnrpX2NKjVCO5Httln_QkDbKFXqN63-Xf_yQO3-Ccpt7TWg4xLEa78Bx3AVevOEjAPIN"
+    "web" : "https://routinerun.com/r?w=1&d=bVJNS8QwEP0rQ85lDx73It4EFUEED-Jh2s62oW2mTBJLWfzvvuyidmUv-ZiZ9ybvTY6u0VGzub3rTCS4yrUSG_Nz8hoQfeJByCdqlSY12ZMGevOh1SUSh5ZSL9RrXRHTvU5CsZGANTc9caRH4U85J1K2EEkPB1p6TtRwoPoclbaEqxMdUzLfdWKlzwi0Dx34ga8Nx4h-PlKeCRSldatqZIyj4Q5OwEo8Gfuwg5rAk0DGc05o8gtBwjQnH-QlQ-VN5WKSObr9-9GZcItExO3oOA7Y3YOssaKFx1HS6Z1zr5CJZqvmW_cF_DrVOqJ0kBXsyadR_gGrMwrVx7_ymrtN-V1YIRCSQUuz6eQj3El6Vn9CXo7ntWhd9FS_-HEs_oSBuNYieOMFafFoAV9x5ZrGn6nGPqftaMtwLiXGpJ-yefWV_-C-PjaAg--yyQ42DLtWZjaMHT58Aw"
   },
   "colour" : "green",
   "description" : "Make it do more: on Windows and the hob, a Home scene such as Leave Home turns off what can be turned off, and a trigger on leaving home brings this up at the door rather than on the train.",
@@ -22,15 +22,22 @@
   "routineRun" : 2,
   "steps" : [
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Keys, wallet and phone on you?"
+      },
+      "symbol" : "key",
       "title" : "Keys, wallet, phone"
     },
     {
+      "symbol" : "bag",
       "title" : "Anything you promised to bring"
     },
     {
       "description" : "The two you will think about on the train otherwise.",
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Windows shut and the hob off?"
+      },
+      "symbol" : "stove",
       "title" : "Windows and the hob"
     }
   ],

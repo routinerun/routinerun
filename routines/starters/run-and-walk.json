@@ -14,7 +14,7 @@
     ],
     "slug" : "run-and-walk",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fVJNa-QwDP0rwucw0C6Fkt7a08Ke-kEPpQeNoyRmHDvIckMY5r9XdrbdtrBzCebp5X3YOhobfcxsWjMwUTCN6ShZdrO4GBR9HAl6x0lgITpA7MHGyYUB9mgPIBGctICgUBYCziHosAH9kqyQyMbQJVjQHypObhgFxE2UdvBbUj1yAia0I6wxw-JkVEGL3N3o_wIxUPFZ8ECV4HoQDTWPZbA472GvEdESdHEJO20QcCKNfp8DYOiquaIcs0Yx7dH0HCfTXipEM6Eodt0YGZUwjKb9dapc0QaqUHlJaFbWy9F0kbZDwlUtHgRZPlqb02tjtotQzpVKarenuThi94bBFlg4UzFWXgnTo090KlTxJfOzZt3a8gR5Nqfm-E_y4pzkj2RFqAb6r1Up911-dzbzp8GMSQ-G3ojXR6XfZtEt-YNJ9JY39w_tv1Svs8L8nN_F6OtznY-4lfia8erHVeUgzpe1YNjrDslYVtOlup1VO63TPnql927ITDsuyd4B"
+    "web" : "https://routinerun.com/r?w=1&d=nZJLS8UwEIX_ypB1uaAiSN3pSnClV1yIi7nptA03TUoysZRL_7uT1Pdr4aaEyZmc70znoLS3PgVVqy4QOVWphqIOZmTjnVS3PUFrQmSYiPbgW9B-MK6DHeo9sAfDNSBIKTFBSM7JZQXyJZ4hkvauiTCh3Zc6ma5nYDNQ3MAVx3IMEQKh7mH2CSbDvTyoMTTn0s_gHWWfCfdUBKYFFqixzxeTsRZ2goiaoPGT20gChwMJ-k1ygK4p5lINPgmKqg-qDX5Q9bGUaCRkqZ1VinsRdL2qT5aiZUkgLxRdZBpF9XBQjaf1EHEWi1vGwK-p1fJYqXUQojmVtnnYeSuy1nQp0OYFJEe-GzMINk_odFZzSJR5pD0ztmgjLVnKNke5l851CGGANKqlOrw7HX13EqI_jb7EyM8X-l8B8iQ-m27-E_DNd8QoB0VPFOatyC8Sy6ZdY2TpX6FeLV-kVu6y8u3-0ntbfvnf5Gu2j-gfwW1yXVRfBp0cG5t3LcBOFpP7vO8mlpUvZj-Ne3kG"
   },
   "colour" : "green",
   "description" : "The first week of coming back to it: a minute running, ninety seconds walking, eight times. Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -33,6 +33,7 @@
         }
       ],
       "minutes" : 5,
+      "symbol" : "figure.walk",
       "timeUp" : {
         "advances" : true,
         "reminds" : false
@@ -41,6 +42,7 @@
     },
     {
       "minutes" : 1,
+      "symbol" : "figure.run",
       "timeUp" : {
         "advances" : true,
         "does" : [
@@ -54,6 +56,7 @@
     },
     {
       "minutes" : 1.5,
+      "symbol" : "figure.walk",
       "timeUp" : {
         "advances" : true,
         "does" : [
@@ -72,6 +75,7 @@
     },
     {
       "minutes" : 5,
+      "symbol" : "lungs",
       "title" : "Walk until your breathing is back"
     }
   ],

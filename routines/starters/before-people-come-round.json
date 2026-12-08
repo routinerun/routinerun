@@ -14,7 +14,7 @@
     ],
     "slug" : "before-people-come-round",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=XVE9b9wwDP0rhGbjgBToct06JUPQIslWdNBJvBMRWTQoKoZxuP8eSk6GZLIlvsf3oasLnLmJO7qLIBY3uYg1CC1KXOz2QSsozSgVBH1IsHGDlTSBh-Al_oKKClwQlGH1rzgAdAZNCEvqg5VyhhPC2QeEyGs5wGMHktoJZhY82rJ7nhFqQCNwGezsq0JVXODMst_QJZkfXyLMrVLYzfiisCYcpA28CL3hwYIUP6Ml-I1GNy_IS0YIXUa4lWgI-yoVfGqW9MfkulZ1x39XN1NpivZ_93NySpr7opfUmTzXXWjE8kGbz3nr-ai423T91t-z6Zk5Gf0sTY1L5VJHD0AVVhbrspdgE18A31C2nXBCQ1r5cetpPl38sYJqk1GmhbFMiqYfMnoZ-p_ArjzEunIUKq-TWQy5xX7XK10Td7luo7DuGJt92fJ3WLZH9HXs8qvfwLg1fQwi28lejNTd_luH23zibMTEraK7vQM"
+    "web" : "https://routinerun.com/r?w=1&d=XVLBrhMxDPwVK-eqEkhcyo0THBAIuCEObtZtombjle281arqv-NkEa9w2o3tGc9Mcg-RCzcJp3AVohoOYSKNkhfLXL36yRQszyQKQhgTbNxgzZYAIaJM70HJgCuBMax4ozGQL2CJYEm9seZS4ExwwUgw8VqP8LkPZvMTzCx0crKPPBNoJAdwHeiCaqBGC1xY9kq-JteDdYK5aY67GKwGa6IB2gBF8gsd3UjFmdzBB3K4ayFeCkHsa4RbnXzCv5YrfWvu9O0h9F0aTj_vYc61Gfn_m3de3uYzF2dSvqCjLFvpxD9SZ-JZ98XDJkZrWMrW_eYaHof7f3l-9_0uVkZeSzPH5nrVkQtkhZXFs-2heAcr0AvJtgPO5JN-GdPW3b2qWlBuxcW-KvviIWqTEbgbdt9GrikWQhma_oJjW44e51GxRZIniq5zSOs6J8n1dnBDsbSp1_qFrIm7uC66su0z3vuX_4x6I3vi_Tos-6NAHey44gbOpulPY2I_-QvIFh6_nmwmbkrh8Rs"
   },
   "colour" : "green",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down. Make it do more: a Home scene on the last step for the lights and music you want when they arrive.",
@@ -23,16 +23,20 @@
   "steps" : [
     {
       "minutes" : 15,
+      "symbol" : "sofa",
       "title" : "The rooms they will actually be in"
     },
     {
       "description" : "Somewhere to put things down is worth more than everywhere being tidy.",
+      "symbol" : "sparkles",
       "title" : "One surface completely clear"
     },
     {
+      "symbol" : "cup.and.saucer",
       "title" : "Something to drink, including for whoever is not drinking"
     },
     {
+      "symbol" : "basket",
       "title" : "Put the washing away or shut the door on it"
     }
   ],

@@ -14,7 +14,7 @@
     ],
     "slug" : "winding-down",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=bZJBixsxDIX_ivA5LGmO6S8oPbR0F3ooOTgezdhkbAVLZkhD_nufvVu6LL2YQX5675M1dxdklVbd0aUypUXczk2soaarJSkofzElS5mrUmUfIt2k0ZYskqfg6_SZlI2kMJnQ5i88BGkmi0zX2C-2tK50Zpp9YJpkK09IKT4z7H_22LKMMqpVmqXCPxqiDzunxld1x1_3D1DP8mrvK6LnkWjRG10YenBG9lW7bTJAFlKTaw-1ZGtP_d4MuFlqlY1UMm-RK7-NBtgZVOh1j93d5VSaMSg-7f8ZfE0WIpc-82-uMoQfEf-6DrKkVMQG9ZmnKpJ3CKaFzd44zz5cuszTxCEpXN4TP4fKXPT1nf6Tlj2wg7Ri-kQvSJn8jbKorTdsRUm74L3ht76x2LMH38bFqKYlYugTHv6Wz7JClgUcanjO3gvBgj9hbATDIfnuvEF2OBz3eyg25guSuwKtfaPWeNSn_h0bzrkmnIo-nFj06fE4Pf4A"
+    "web" : "https://routinerun.com/r?w=1&d=bZLBbtswDIZfhdA5MLIc0ycYetiwFuihyEGRaYuwJQYiDTcL8u6l1A5wi12CgP7J__sp3lzgmZfijo5yTyO7netRQqGLEmcr_1QBpYRFoKAPEa68wEoawUPwpX8AQQXOCMqw-gmbgAbQiHCJ9cNK8wxnhMEHhJ7X3JlL9glt_Eu1zWMrW7XwopTxz2LWh50TxYu44-vtG9QTf4z3xayH5qjRK0xoeuOM6IvUsaQGmUGUL9VUrunMsw3IrNgpvqkVlXSuKL8XtQyJS-EVhBOuEQt-5rUEg6HaQHff3VyivCga2o_9ZurAZeqmTANuxj6Shoi5rucvFm7t39P882ohSMDwWsAz9oU57QwHRlT9jHT2YaoyDz0GEpvyJRy1tXcye4kbkKdQELN8rPo_FMlbyMBLVung2dx7f4XEovPVHlZAquCLkagvG4Nf9QhiZWw5VswKhcZoKzttuhIbb22V2muC0Y6rPbItwUhuzqvJDofjfm-KFXEykqqw1nokumCr9_V_XOx3KFS5fH1Osds53e-n-zs"
   },
   "colour" : "indigo",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -23,18 +23,22 @@
   "steps" : [
     {
       "description" : "So the part of you that keeps rehearsing it can stop.",
+      "symbol" : "note.text",
       "title" : "Put tomorrow somewhere you will find it"
     },
     {
       "minutes" : 10,
+      "symbol" : "fork.knife",
       "title" : "Kitchen to zero"
     },
     {
       "description" : "Somewhere that is not the bedroom, so getting it back is a decision.",
+      "symbol" : "iphone.slash",
       "title" : "Screens down"
     },
     {
       "description" : "Small counts. The day mostly was small.",
+      "symbol" : "star",
       "title" : "One thing that went right"
     }
   ],

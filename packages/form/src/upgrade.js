@@ -93,6 +93,7 @@ function stepWritten(step) {
     const said = {};
     if ("waitsMinutes" in out[key]) said.waits = { minutes: out[key].waitsMinutes };
     if ("prompt" in out[key]) said.prompt = out[key].prompt;
+    if ("after" in out[key]) said.after = out[key].after;
     out[key] = said;
   }
   if (Array.isArray(out.triggers)) out.triggers = out.triggers.map(triggerWritten);

@@ -14,25 +14,38 @@
     ],
     "slug" : "work-until-you-drift",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZGxTsQwDIZfxQpr6QCI4ZhA6MYbEBIDYkhbt4maxlXiEJ1O9-44KQwHLE0T2__32z6pnhyloHbq6v7u-Wa_V43yekF5eKMwQ_JsHRwpwRDsyBINlNh6fEle7W4aFRnXqHbvJzVg7INd2ZJE1IGA7YIByAMbG-XEFl4NQu-on0FeWC4S8hN0WL6MIja0wmDLrloIlhGy0Vwt6IAQWQfhT-rc_EaKuJc4rS0ciG1fNL8xcbbOPWzE6irrWKT8UJM8jBTA8gX7sn1fFLH-Gv2JlbPi8I-Nx5EFoCEjzkBjgcatMIsJmD3lcpPJZA8-LR2GBsSJ8LcMQclEgDN6Pl6PVmiL9UnG83c2QxHJBsNGmKSUqaoZwTgq3XHpthr9qX0KqGeBdrJLcTrKZs1mVbM6f8hWj0tHTjKz9NretsFORiJf"
+    "web" : "https://routinerun.com/r?w=1&d=jZJNjxMxDIb_ihUOXEoOC-JQTovQSkioB4TEAXHIzHiaaDLxyHEYqqr_HSdddmnZRVzmIx_2875-j6anSIXN1rx4--bDzd2d2ZgBc89hkUBJ13cEEmbkLRyowEo8QUkSYvtNJKHH9undD4QstCw4bMClAXb4U2DlIJhhoDWBpxUipT0EXXfZwu0oyOBgRZyARhCP-VxtSnpWPxjqxVTmDtkqW3IzKtTXS4yBwyi6y1QkJPxcFPxmY7Lgks322_EZSUBJW4asb7TwxSP0kfoJdEVJ6paydlifqkFwqAT5MHcUtcqCqQ_RRm2oyxIkNrKqF1bvpJE5rqY4Vqy9OW2OpisilM5U6scntUNvZWGU3msdStU2sxUu-Fj148tHc83p-_WMFD21bQu7OpFKfC8iTyHGd2c9TbMaX4nS0A4lGIl1HhfKOnYhWY9usAvTGOKFwP9KQNN6Dena2OG4OHbz9l7zCeaQivr7rzisKuLJTJyTVvNUTyiMzgtkxSSHV2NQnt_FL_QRTbPj6a-xtZSuHvncda_lhFqHq-g-Ie8WRg2hr9zPCNyA5nPv4-ECpi-L1Q42u9Ij_4H0ntFNqq_TUKspD9VFfWwZeCixqvH2teWw97rzCw"
   },
   "colour" : "#64D2FF",
+  "description" : "No timer: you work until you notice you have stopped, and Next writes down how long it was. After a week of these you know your own number.",
   "name" : "Work until you drift",
   "routineRun" : 2,
   "steps" : [
     {
       "description" : "No timer on this one. The clock is the thing being tested.",
+      "symbol" : "pencil.line",
       "title" : "Write what you are starting"
     },
     {
+      "buttons" : [
+        {
+          "howLong" : "stretch",
+          "onNext" : true,
+          "title" : "I've stopped"
+        }
+      ],
       "description" : "Then stop. Noticing is the skill; the timer was standing in for it.",
+      "symbol" : "brain.head.profile",
       "title" : "Work until you notice you have stopped"
     },
     {
-      "description" : "After a week of these you will know your own number, and it will not be twenty-five minutes.",
+      "description" : "That was {param:stretch} minutes. After a week of these you will know your own number, and it will not be twenty-five minutes.",
+      "symbol" : "bookmark",
       "title" : "Write down where you got to and how long it was"
     },
     {
+      "description" : "A fifth of {param:stretch} minutes, roughly.",
+      "symbol" : "cup.and.saucer",
       "title" : "Break, about a fifth of that"
     }
   ],

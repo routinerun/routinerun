@@ -7,6 +7,7 @@
   "steps" : [
     {
       "description" : "Anywhere there is a Share button: press it, choose Routine Run, then Inbox. It arrives as a step, after whatever is waiting. Press Next when you have tried it.",
+      "symbol" : "square.and.arrow.down",
       "title" : "Send the first one here"
     }
   ],

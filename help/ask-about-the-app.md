@@ -1,11 +1,10 @@
 # Asking how the app works
 
-**More → Ask about Routine Run**, under Triggers and Data.
+Ask in the app: **More → Ask about Routine Run**, under Triggers and Data. It answers from
+the Routine Run method, then says which buttons to press.
 
 Type a question, such as "How do I start, if my mornings are a mess?" or "What does
-Keep do?", and tap **Ask**. It answers from the Routine Run method first, then says which
-buttons to press. The answer appears on
-the page. Ask a follow-up and it remembers what you asked before. **Start over** clears
+Keep do?", and tap **Ask**. The answer appears on the page. Ask a follow-up and it remembers what you asked before. **Start over** clears
 the conversation.
 
 ## Who answers

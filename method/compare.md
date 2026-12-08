@@ -5,7 +5,8 @@ Compared as of 26 September 2026. Facts about other products are from their publ
 The method is easiest to see beside the tools people already use. Each of them is good at
 something, and several are good at what Routine Run does not try to do. This page compares
 kinds of tool and the thinking behind them, principle by principle, not feature lists.
-Product names are examples of a kind, not a ranking.
+Product names are examples of a kind, not a ranking. One app at a time, side by side and
+checked against its own App Store page on a stated date, is [Compare](https://routinerun.com/compare).
 
 ## The families
 

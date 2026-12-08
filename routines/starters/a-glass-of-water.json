@@ -15,10 +15,10 @@
     ],
     "slug" : "a-glass-of-water",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=XZDBagIxEIZfZUivi65Se9ibIOK5FHooHuI6boJJJiQTFhHfvZNdC8XLEv7J_vN9uaueHJWkOvX28b5b7_eqUWfMfbKRLQXJv5NlzIC6NzA4nTMwwQG1Y9PAaKzEOl8lNQgXmzIDW49gGc6EeSF9QXuUou3zd7rAqBmTTBIVtgE_iyxaNyozxqy6n7s6FWYK89mGbYyq41SwURSxQhnmmLvl8lmQSlj05JcGXZRPZZN2tuzq4gONlTmjoBmboUT1OL5qfhkM83ichUXgn2imSZCJtQO5lMnjaDAhkORJhjrATV4SPHpKt-pd_SeDJ1F3V9pTCSzr1ptWbjga5Dy_xqMy_SHvkg1XQZhA882fyEl6ThSrV7LDgGnuFogwNdfWVdu1rTQ1r_lmzo-PXw"
+    "web" : "https://routinerun.com/r?w=1&d=XVFLawJBDP4rYXpdfFF72Jsg4rkUeigexjXrDs5OhkkWEfG_N1ktbb0M4Usm3yNX11Ckobjavby9rhebjavcAbkpIUugpPhnCYIM6JsOjtEzgxBs0UfpKjh3QWHPJ0U7hDYUFpDQIwSBAyFPYCUwn9WzGfh0gPnSKu1R22JhrRhjqwvAQyIJbWi88VbABD5GOuteYlQiTPbPqCaqMfkeVdzqIYlaOHvBop1Cg4SE74OKX1SOBTO7-uvq9oMIpXsd0ipnV0sZsHKU0Yx2Ipnr6fSxoAxp0lA_7TBmfcyvbpcg0Yi3poyAUe12gWHI7rZ7ju7DRI_t8z1ENfAnPLVooQmJj6BDTD2qz4JAihdt-gQXvQ702FO5mG_LdHTwUFRfne9pSKJ0i-VMJyIdtb6ncTNNfOn3FH-wPYk5-HWyLiGdVJn7N3solG2ohONRDzVS2g1GQiMbb6oE1TO-vOO72zc"
   },
   "colour" : "#64D2FF",
-  "description" : "Writes each glass to Health, which asks the first time it does.",
+  "description" : "Writes each glass to Health, which asks the first time it does. At 10:00 and 15:00 it offers itself as a notification, so allow those when it asks.",
   "name" : "A glass of water",
   "routineRun" : 2,
   "steps" : [
@@ -39,6 +39,7 @@
           }
         }
       ],
+      "symbol" : "waterbottle",
       "title" : "Drink it"
     }
   ],

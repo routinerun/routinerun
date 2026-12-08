@@ -1,0 +1,224 @@
+{
+  "asksWhatToKeep" : false,
+  "colour" : "indigo",
+  "description" : "A refund, a quote, a repair, a signature, a reply. One run for each thing you are waiting on, named after it: what you asked for, who has to answer, and when. Then it asks until they answer, and each Not yet makes it wait longer before it asks again. The check-ins come as notifications, so allow those when it asks.",
+  "name" : "Waiting to hear back",
+  "order" : "inOrder",
+  "routineRun" : 2,
+  "runName" : "{param:what}",
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "description" : "One run for each thing, named after it, so five things waiting are five runs you can tell apart. Got a claim, order or ticket number? Put it in reference: every message can quote it.",
+      "readiness" : {
+        "value" : "what"
+      },
+      "symbol" : "hourglass",
+      "title" : "What are you waiting for?",
+      "values" : {
+        "reference" : ""
+      }
+    },
+    {
+      "description" : "A person, a company or an office. From Contacts, their number and address come with them. A company? Put its number and address in phone and email on the next steps.",
+      "readiness" : {
+        "value" : "who"
+      },
+      "symbol" : "person.crop.circle.badge.questionmark",
+      "title" : "Who has to answer?"
+    },
+    {
+      "description" : "Say what you want and by when, and quote the reference if there is one. Following up? Shorter: the date you first asked, and one plain question.",
+      "readiness" : {
+        "value" : "draft"
+      },
+      "symbol" : "square.and.pencil",
+      "title" : "What will you say to {param:who}?"
+    },
+    {
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "open" : "mailto:%7Bparam%3Aemail%7D?subject=%7Bparam%3Awhat%7D&body=%7Bparam%3Adraft%7D",
+          "title" : "Email"
+        },
+        {
+          "nextWhenDone" : true,
+          "open" : "sms:%7Bparam%3Aphone%7D&body=%7Bparam%3Adraft%7D",
+          "title" : "Message"
+        },
+        {
+          "open" : "tel:%7Bparam%3Aphone%7D",
+          "title" : "Call"
+        },
+        {
+          "nextWhenDone" : true,
+          "open" : "routinerun://share?text=%7Bparam%3Adraft%7D",
+          "title" : "Another app…"
+        },
+        {
+          "copy" : "{param:draft}",
+          "title" : "Copy it"
+        },
+        {
+          "now" : "Asked",
+          "title" : "Asked just now"
+        }
+      ],
+      "description" : "Send it the way they read things: you see it before it goes, and sending moves on. Called, or used their own form? Press Asked just now, so the run keeps the day, then Next.",
+      "readiness" : {
+        "asks" : "Did you ask {param:who}?"
+      },
+      "symbol" : "paperplane",
+      "title" : "Ask {param:who}",
+      "values" : {
+        "email" : "",
+        "phone" : ""
+      }
+    },
+    {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Yes, they answered",
+                "step" : 7
+              },
+              {
+                "answer" : "step",
+                "label" : "Write a follow-up",
+                "step" : 3
+              },
+              {
+                "answer" : "step",
+                "label" : "Take it further",
+                "step" : 6
+              },
+              {
+                "answer" : "step",
+                "label" : "Let it go",
+                "step" : 7
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 3
+            },
+            "pattern" : "lessOften",
+            "question" : "Has {param:who} answered about {param:what}?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Check back in 3 days"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "step",
+                "label" : "Yes, they answered",
+                "step" : 7
+              },
+              {
+                "answer" : "step",
+                "label" : "Write a follow-up",
+                "step" : 3
+              },
+              {
+                "answer" : "step",
+                "label" : "Take it further",
+                "step" : 6
+              },
+              {
+                "answer" : "step",
+                "label" : "Let it go",
+                "step" : 7
+              }
+            ],
+            "every" : {
+              "days" : 3
+            },
+            "pattern" : "lessOften",
+            "question" : "Has {param:who} answered about {param:what}?",
+            "waitsOnSomebody" : true,
+            "when" : "ask"
+          },
+          "title" : "They said by…"
+        },
+        {
+          "run" : "step",
+          "step" : 7,
+          "title" : "They answered"
+        }
+      ],
+      "description" : "Check back, and the run says Waiting and asks you in 3 days: answered, follow up, take it further, or let it go. Not yet makes it wait twice as long before the next ask, up to a month. Promised a day? Press They said by… and pick it.",
+      "symbol" : "envelope.open",
+      "title" : "Hear back from {param:who}"
+    },
+    {
+      "buttons" : [
+        {
+          "open" : "mailto:?subject=%7Bparam%3Awhat%7D&body=%7Bparam%3Acomplaint%7D",
+          "title" : "Email it"
+        },
+        {
+          "copy" : "{param:complaint}",
+          "title" : "Copy it"
+        },
+        {
+          "note" : "Where did it go, and when?",
+          "title" : "Write down where"
+        },
+        {
+          "run" : "step",
+          "step" : 5,
+          "title" : "Wait for an answer"
+        }
+      ],
+      "description" : "No answer after asking twice? Go one level up: a manager, the company's complaints address, your card issuer, or the regulator that covers them. Say what you asked for, the dates you asked, and what you want now. Sent? Wait for an answer, and the run asks again.",
+      "symbol" : "megaphone",
+      "title" : "Take it further"
+    },
+    {
+      "buttons" : [
+        {
+          "set" : {
+            "key" : "outcome",
+            "to" : "Got it"
+          },
+          "title" : "Got it"
+        },
+        {
+          "set" : {
+            "key" : "outcome",
+            "to" : "Got part of it"
+          },
+          "title" : "Got part of it"
+        },
+        {
+          "set" : {
+            "key" : "outcome",
+            "to" : "Let it go"
+          },
+          "title" : "Let it go"
+        },
+        {
+          "note" : "What got an answer, for next time?",
+          "title" : "Write it down"
+        }
+      ],
+      "description" : "Say how it ended, and write down what got an answer: the wording, the person, the address that worked.",
+      "symbol" : "checklist",
+      "title" : "What came of it?"
+    },
+    {
+      "description" : "Finish keeps this run with everything you asked and when. Waiting on something else? Start Waiting to hear back again: each thing gets a run of its own.",
+      "symbol" : "checkmark.circle",
+      "title" : "Done"
+    }
+  ],
+  "symbol" : "hourglass"
+}

@@ -1,6 +1,6 @@
 # A shortcut a step runs
 
-A step can run a shortcut from the Shortcuts app, by its exact name. That is how a routine does what an app cannot do by itself: turn on a Focus, open an app that has no link, set the volume. If no shortcut on your iPhone has that name, the step does nothing.
+Ours are added from the step: tap its shortcut row, then **Add it to Shortcuts**. To open an app, add **Open App via Routine Run**, or make a shortcut with the **Open App** action and name it exactly as the step says. A step runs a shortcut by its exact name, so if none on your iPhone has that name, the step does nothing.
 
 ## One of ours
 

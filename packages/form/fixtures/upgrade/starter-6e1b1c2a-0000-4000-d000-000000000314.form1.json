@@ -1,12 +1,16 @@
 {
-  "about" : "Add a date called Power out to the run's values, with the time the lights went: the fridge, medicine and freezer steps come 4, 24 and 48 hours after it. Put the numbers for your utility, your pharmacy and, if someone at home runs on a device, your supplier on the run's values. Make it do more: a shortcut that dims the screen and turns on Low Power Mode on step 1.",
+  "about" : "Press It went out just now on the first step, or add a date called Power out with the time the lights went: the fridge, medicine and freezer steps come 4, 24 and 48 hours after it. Put the numbers for your utility, your pharmacy and, if someone at home runs on a device, your supplier on the run's values. The checks come as notifications, so allow those when it asks. Make it do more: a shortcut that dims the screen and turns on Low Power Mode on step 1.",
   "colour" : "yellow",
   "name" : "When the power goes out",
   "routineRun" : 1,
   "steps" : [
     {
-      "about" : "First add a date called Power out to this run's values, with the time the lights went. Nothing below comes round until it has one.",
+      "about" : "Went out just now? Press It went out just now. Otherwise add a date called Power out to this run's values, with the time the lights went. Nothing below comes round until it has one, so Next waits for it.",
       "buttons" : [
+        {
+          "now" : "Power out",
+          "title" : "It went out just now"
+        },
         {
           "open" : "tel:%7Bparam%3Autility%7D",
           "title" : "Call the utility"
@@ -16,6 +20,7 @@
           "title" : "Text the family"
         }
       ],
+      "symbol" : "phone",
       "title" : "Report it, and tell the family",
       "values" : {
         "family" : "",
@@ -30,6 +35,7 @@
           "title" : "Call the supplier"
         }
       ],
+      "symbol" : "battery.50percent",
       "title" : "Medical device on battery",
       "values" : {
         "battery hours" : "",
@@ -42,6 +48,7 @@
         "days" : 0.16666666666666666,
         "value" : "Power out"
       },
+      "symbol" : "refrigerator",
       "title" : "4 hours: read the fridge",
       "values" : {
         "fridge °F" : ""
@@ -59,6 +66,7 @@
         "days" : 1,
         "value" : "Power out"
       },
+      "symbol" : "pills",
       "title" : "24 hours: medicine that needs the fridge",
       "values" : {
         "pharmacy" : ""
@@ -70,6 +78,7 @@
         "days" : 2,
         "value" : "Power out"
       },
+      "symbol" : "snowflake",
       "title" : "48 hours: the freezer",
       "values" : {
         "freezer °F" : ""
@@ -83,18 +92,22 @@
           "title" : "Ready.gov: power outages"
         }
       ],
+      "symbol" : "exclamationmark.triangle",
       "title" : "Generator outside, never indoors"
     },
     {
       "about" : "It asks every 3 hours until you answer.",
+      "symbol" : "bolt",
       "title" : "Is the power back?"
     },
     {
       "about" : "The temperatures you wrote are above. Use them, not your memory, for the food and the medicine.",
+      "symbol" : "checklist",
       "title" : "Decide with the readings"
     },
     {
       "about" : "Battery hours, fuel used, which medicine needed cold. Keep what should be there next time.",
+      "symbol" : "lightbulb",
       "title" : "Keep what you learned"
     }
   ],

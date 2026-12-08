@@ -14,31 +14,37 @@
     ],
     "slug" : "session-agenda",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=dVNNy9QwEP4rQy9eyh487kUUEQRZwRU8iIc0mW7DppmSTKnlZf-7z7QLri_rraST53Py0nhJMpfm2ExzmRI3bRO4-hInjZJx_EkKOfLi_NCSCpU5k1PSgamqK0rS43_lWjFPS9TBxlPkrAc6MYdKWXSI-ULdbPdipWmQzAf6MQBolZmWEpUpZmKwAJanN9strsax1h3WKMF-gMTsRoa2853VXTgHh_Mis8bM32Yof9s2hlSb48-XV56-ZjYPjjSO3BqxYe-iwbxICfVAH8U0wPo44pxWVqPWqMm4v7gKBG-I9UiLWVlcpQBnLbkc_h4BpLm1rzW8r1fqkW1U6hgfvPvjitjOE_vYR48_Tit18XJnCDFsgQVpydIeIvIKbn33IGxLdTHFC6f0hPn7YFxWSNTKqW83mzu7q4CFJJQ058AF8SPZLqGtk1hH_2SwUV1w-Z7g4tYnfGe37sUiGuqcvx7oc_-QOHmXTUHFXNywbJ-ycvZWziZGRSyGR_IT_34oQBchpKlD4f81-kTaB9aFOSOAZessG6YtBexixSBkQgaSW8M2fdu2xpTID-yvm5tdMGCuj-rO8zQJXkfGC-Cwb0RfZERnMja3X1jOdewkYTRFdN7NKWHBoHjqxJXQ3P4A"
+    "web" : "https://routinerun.com/r?w=1&d=dZNBi9swEIX_yuBLL8aHPeZSWkqhUFJoCj2UHsbSOBKRJSON8JqQ_94ZeWGTZXtLxtK8b94bXTuTQqq5O3RLzUugru8sFZP9wj5FKX9NGRBMQuN64AS5RkAGdgSFMTOkSb4XKkXOw-rZ6fHgKXIPEWeygBNTbjf2-gFO7SaWS4HVpQGORLZATOx8PMNYtb8vsLgUaYDfTgS3VGHNngl8BBIakaflQ7tFRVm2ssurkFAOMorqywynFzo8U7Qo9Zwq-0g_q0z4JH9rPO4nrwtmnA87501OqkjpDn-ub2z5EUltQGA_U69Mr_MJ1JqyLQN8SYon7s2z1GEjVqqyzWMK0sQ4MpfgC0uRPQcl-I5F2hqVKQdxR0RWLGDFiR4w2teSdO5u_VuwT-UCk2TmGUaSH7T7QYUHOC1k_OSNfEEuMPrzi4L1thlsUw-aovPir8Xt4z2tE_WBXZ3HUpc74hbPqvOtFMI7SL-cQmiynguFqW-m7FhYRE9YJe0aLWXJUSIag8R-TBr2o2P0bALOqI1nzJeBs8d4bmv7gHMWgZdMVtzeYTrhtm-R-AojmssA36a7DMFgVMoi53zrpUsemaLRuBswp6QePgBizmkdsj87HozP5gHtSM932fKaIOm7yPS_DXoH_DPxShTFwrWtQ9SeuoRimOywYC7iYoq99lb69nB8CNC2rc26jyNtLg_s-8Xh6Y74VJclyVON8kDJ7gs45TTrs52729-727rHw1hDkCWXKZYxYbbd7R8"
   },
   "colour" : "purple",
-  "description" : "For a coach, to run at the start of a session with a client. Needs nothing but this phone. What you write in each step's notes stays with the run.",
+  "description" : "For a coach, to run at the start of a session with a client, named after the client: Start asks who. Needs nothing but this phone. What you write in each step's notes stays with the run.",
   "name" : "Session agenda",
   "routineRun" : 2,
+  "runName" : "{param:client}",
   "steps" : [
     {
       "description" : "One at a time, in the client's words. Do not comment yet.",
+      "symbol" : "checklist",
       "title" : "Last actions: what was done, and what was not"
     },
     {
       "description" : "Ask for it before the rest. Specific beats big: what did you do, on which day?",
+      "symbol" : "hand.thumbsup",
       "title" : "What went well"
     },
     {
       "description" : "The thing itself, not the reason it is understandable. Note it.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "What got in the way"
     },
     {
       "description" : "Say each one back. If the client cannot say it in a sentence, it is too big.",
+      "symbol" : "arrow.right.circle",
       "title" : "Next actions: two or three, in the client's words"
     },
     {
       "description" : "Between now and next time. Name a person, or say you will check back in a week.",
+      "symbol" : "person.2",
       "title" : "Support needed, and from whom"
     }
   ],

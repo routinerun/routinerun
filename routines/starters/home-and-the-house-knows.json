@@ -14,7 +14,7 @@
     ],
     "slug" : "home-and-the-house-knows",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fZLBrtMwEEV_ZeR1aCWW2XUHEmIBSCwQCyeZxtZLPZZnQlRVlfgIvpAv4drpQw8k2ESOPb73zvHc3CiLrMX1TopPM7vOTaxjidmiJGy_Z56UPL2RC5OOnJhGvyw80amU-I3bwYHenukKHaVZWGm4kk9igQslf-GOxlDFKRpJIgveSI0ziib8RaVNyhNctFZEPSBFvQf7qt496piCrMr0lGRTlBRZLSb-sCLn685VRXX9l5sbVjNJ-zqmU86ut7Jy5yRz7SmYZe2Px4dAWdNhlMsx8JKPAYavWp9wsGjLnmIjE1K2Pe6a3f3r36SQQ1vKf1HqaAtxDK2m4fQ5k5zPDGxb4FQJNg9AWPMLpgFg_ssTkWr3ldsE_q3xvYfevQjQQj_39C7OwbShDezBYXb37vb7-GOAEIzEW0eDn-nn9x-Ellr6zeOB8ekIqepr181JpDSJP7F8LtEMzeHRGoCFW5--AJRFCKohA-wP9AkqS9Q6AqRBirV0bSRgDb8HXyDAonD94mKbl-fcp3Rtm_uUVXJ4uADSiDDwWcpur1CdZEsNiV4vgyx1MOp8Hc5I5e6_AA"
+    "web" : "https://routinerun.com/r?w=1&d=fZLBrtMwEEV_ZeR1SCWW3XUHEmIBSCwQCzeZ1NZLPJZnQlRVlfgIvpAv4dp5gj4k2ESOPZ577_Hc3CCzrMUdnRSfLuw6N7IOJWaLkrD9nnlU8vRGFiYdODENfp55pFMp8Ru3g57eTnRFH6WLsNL5Sj6JBS6U_MIdDaE2p2gkiSx4IzXOKBrxF5U2KU9Q0VoRtYeLeg_ytXv3XMcUZFWmpySboqTIajHxhxU-X3eudlR3_HJz59VM0r6O6ZSzO1pZuXOSuWYKZlmPh8Nzg7KmfpDlEHjOhwDBVy0nFCzavLvYyISUbbe7Znf_-jcp-NDm8l-UOtpCHEKraTh9ziTTxMC2BU6VYNMAhDU_MA0A81-esFTTV24j-Lfge4ajezDQTOt1OcuMg9puwa5x6Rce47o8JH4XL8G0gQ_sQeni7t3tz-WmXx4ufAwQhjHx1tHZX-jn9x8EBC3t5jEQ-HSEFHU66uYoUlrTlxg_l2gGGHjkBmzmxsUXgLWIhmpwBUM9fUKXOWodGdIgxZrfNkKQht7zewAZFoXrFxfbfP1OojL5hxyndG1F-5RW8nj4gJeCpTNPUnY7CpVRtvQSaZvPfoJLd_8F"
   },
   "colour" : "orange",
   "description" : "Needs a Home scene called Arrive Home. If yours goes by another name, change it on that step and this works as it is.",
@@ -35,13 +35,16 @@
           "scene" : "Arrive Home"
         }
       ],
+      "symbol" : "thermometer.medium",
       "title" : "Lights and heating"
     },
     {
+      "symbol" : "hanger",
       "title" : "Shoes, coat, bag — all the way away, not by the door"
     },
     {
       "description" : "Written now, while you are still standing. The list is short and it is always the same three things.",
+      "symbol" : "sofa",
       "title" : "Anything that has to happen before you sit down"
     }
   ],

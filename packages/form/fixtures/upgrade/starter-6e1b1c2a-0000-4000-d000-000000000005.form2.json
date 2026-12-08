@@ -1,24 +1,51 @@
 {
   "colour" : "yellow",
-  "description" : "Needs nothing but this phone. Add up the minutes in the run's values, and a run a month later shows whether the fix worked.",
+  "description" : "Needs nothing but this phone. One run per alert, named after it: Start asks which. Add up the minutes in the run's values, and a month after the fix it asks whether the alert fired again.",
   "name" : "The alert that keeps coming back",
   "routineRun" : 2,
+  "runName" : "{param:alert}",
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "How many times it fired, and how many minutes each one took you. Put the total in minutes spent. The number is the argument. Nobody prioritises \"it fires a lot\".",
+      "symbol" : "number",
       "title" : "Count the pages this week"
     },
     {
       "description" : "If the answer is the same three commands, that is the fix and it is not the alert.",
+      "symbol" : "repeat",
       "title" : "Say what you do each time"
     },
     {
       "description" : "Three doors and they are all better than the fourth one, which is to keep answering it.",
+      "symbol" : "arrow.triangle.branch",
       "title" : "Decide: automate, retune, or delete"
     },
     {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "finish",
+                "label" : "Quiet"
+              },
+              {
+                "answer" : "step",
+                "label" : "Still firing",
+                "step" : 1
+              }
+            ],
+            "at" : "10:00",
+            "days" : 30,
+            "question" : "Has {param:alert} fired since the fix?"
+          },
+          "title" : "Check in a month"
+        }
+      ],
       "description" : "Not on the backlog. It comes back before the backlog does.",
+      "symbol" : "hammer",
       "title" : "Do the one you chose now"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-      "Reminders"
+      "Notifications"
     ],
     "firstShelf" : true,
     "group" : "making",
@@ -14,53 +14,93 @@
     ],
     "slug" : "a-post-idea-to-published",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZNPb9swDMW_iqCzl2Q7bbll7WG9bMU2YIdhB9mmY6GyqElUDSPId9-T8qdZUcAHm6bI3yOfDrpjxznqreZo_J50o72ZCN87FThJo2xPRgmrkFtn00g9UiJnsZ6-Z6-3Hxqd6JmicTv55jsclZgJQaGQ9Pb3QfeUumiDWEa6fhiUjEaUQwFlk-qzcw1CVPu9RIzvEcUnnvK3G8kEQsbEE3kpSINFDlBWQBIrrmD_ilaoHmDUPzWpVU2LTH1sDtfU-2gGKX9b07sFHZ2rB2ezlOrllXxfj_wv4SsDzO9LUs8rdQcg1OieEJg4Rp7P8CXaq9G4Qc0WxVtAtc-WcyrEkUwPvIQhHbRn-UwDx8K1-bTdbND2CvrDEQXoAesbNA9VnicT3QINoC8Di2zkXecQBentgO6yVLTBRgwzmGj20YTxjcI_z0Msm1QjRUzGyqg81wkVwY2aR9uNpf88LmWUJj29FgeLeTSbbhgeT1666GmzCPuTWazfhXDxEAcqIKNISNv1-my7mP2q42k9kgvrSBNcQDHdlP-CDWA3ieTkoBz08U_zSt1jrrtPWN5cxWGpFIs3vVpwJdREWCZskU5WwEihCQsnDJtF7Vnh7vRFbIlV-AtM2ahFk_cfNy9UO5_m2oBUpOAs6gDyYH0Sg3tz1McCeV3Tjaluz1QlaZladshKf7OJtILdVhhVZ50-_gM"
+    "web" : "https://routinerun.com/r?w=1&d=nVQ9b9swEP0rhGZVSNupXoKgXbLEQRKgQ9GBEk8WEYpU-BFVMPzf-46SY6lNly62dLqPd-_e3bFonHHJF7vCeWkPVJSFotB4PUTtLMx7S8InKwbyYnAhlsLKnpSQbYQldiQcPIzGj45CByFrl2IlHg3RgG9sleE5iMklIQ9SWxFd77x3o5BRWASWQloF1-acAgnKt7jYeSLRAWQQRnLRsSPUnYt7GowmVPWELGEkT6oST50LJBrXwxiEdVG3upHcUShFcEIag_KI7znZG8YK3XN3aPtmaVYrkgAshlQbHTpScHFeETOm7T4_lYUHYjTykMDYJ7wmezenOQ7Sy37H9JzgF-iVvDQ3cY9mi130iWCMNIRi9-P4B_O3LRCCopnbIFQypsxNM7SLhcmLHV51yF-bjuRA8OjRv42MvtVMMMbCWEkqZAwoeSxepUmMk2sUJ2CZ-toZGCL9itVLcpEVEXU07PXd60j_nDnij5cE3Eldm3X4Nw_RcEQtlZlKnkJONsqJQfIjWZXT1ClGDCuzgn6a51vLcOc6OyYYeed5z07zMz5ZAMc3I2tiGA_olktaNxann4jh8Ksvu6srVrqcEP2xLF4S-JpZzwEMRWW0rhXrGc4Kvmaqzl09LWrO6bcTvHOYiz1wc8pBlWfd489mO8qAC9FJ04pRg44a1Nav2qVZp4PHnC5xPOnNOs37w1N9472G_pVLW-ZXy5jp_UNoeYaWpDcThoJx5K1zMn5oDKyAuikRGh2CA_GXAl9TzN202kN4TNjBy6F7p9jToh5WvcAWY_w6dphPlkEtm-cSO6mbjjGN3bTezY102Yh89-fFhOP1RsIDtsAPRto1E4v7mYj_1xlWCnlWSrvB-M4XKGshn6xi93kjr5vFY3O8oI-1yK6RdZQ6hr19xArXTk3zrVip7tauD-M72mOe2QPyOjjUwJ0HRS2I5nwL0lCJ-yyxbbq_hAawNgtyXnccVDZ70ROUOUHcrGYdt0JMvP6VoTZWyFct714furhWDh9pHvv5BCyk5JYukntJuPA5z0C20aY4_QY"
   },
   "colour" : "orange",
+  "description" : "One run per post, named after the one line it is about. Sleep on it asks you again tomorrow at nine, and once it is out, it asks three hours later whether the replies are answered. Those come as notifications, so allow them when it asks.",
   "name" : "A post, idea to published",
+  "order" : "inOrder",
   "routineRun" : 2,
+  "runName" : "{param:line}",
   "severalAtOnce" : true,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "The one line it is about",
+            "value" : "line"
+          },
+          "title" : "Write the line"
+        }
+      ],
       "description" : "If that line is dull, the post is dull, and this is the cheapest moment to find out.",
+      "readiness" : {
+        "value" : "line"
+      },
+      "symbol" : "text.quote",
       "title" : "Write the one line it is about"
     },
     {
+      "symbol" : "scribble",
       "title" : "Draft it badly, all the way to the end"
     },
     {
-      "description" : "Nothing to do. Come back tomorrow and the bad half will be obvious.",
-      "readiness" : {
-        "notBefore" : "09:00"
-      },
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Read it now"
+              }
+            ],
+            "at" : "09:00",
+            "days" : 1,
+            "question" : "Read the draft of {param:line} again?"
+          },
+          "title" : "Tomorrow"
+        }
+      ],
+      "description" : "Nothing to do. Tomorrow morning the bad half will be obvious, so press Tomorrow and it asks you at nine.",
+      "symbol" : "bed.double",
       "title" : "Sleep on it"
     },
     {
       "description" : "It is nearly always throat-clearing.",
+      "symbol" : "scissors",
       "title" : "Cut the first paragraph"
     },
     {
       "description" : "The one step here with no way back, which is why it asks.",
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Published it?"
+      },
+      "symbol" : "paperplane",
       "title" : "Publish it"
     },
     {
       "buttons" : [
         {
-          "inApp" : true,
-          "open" : "https://routinerun.com/help/reminders",
-          "title" : "How to set this up"
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "finish",
+                "label" : "All answered"
+              }
+            ],
+            "hours" : 3,
+            "question" : "Answered the replies to {param:line}?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "In three hours"
         }
       ],
-      "description" : "Put it somewhere other than your memory, so the thread does not go cold.",
-      "does" : [
-        {
-          "reminder" : {
-            "in" : 180,
-            "title" : "Answer the replies to {instance}"
-          }
-        }
-      ],
+      "description" : "The thread goes cold if nobody answers. Press In three hours and it asks you then, so it is not your memory doing it.",
+      "symbol" : "bubble.left.and.bubble.right",
       "title" : "Come back to the replies"
     }
   ],

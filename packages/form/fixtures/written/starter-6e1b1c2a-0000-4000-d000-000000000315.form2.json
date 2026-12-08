@@ -1,15 +1,26 @@
 {
   "colour" : "teal",
-  "description" : "For a leak or a sensor going off: the first hour and the two days after. Add a date called Leak found to the run's values and the drying step comes 48 hours later. Put your plumber and your insurer's claims number on the run's values. Make it do more: a Home scene that closes a smart valve, on step 1, and a photo of the main valve in a note.",
+  "description" : "For a leak or a sensor going off: the first hour and the two days after. Press Found it just now on the first step, or add a date called Leak found, and the drying step comes 48 hours later. Put your plumber and your insurer's claims number on the run's values. They come as notifications, so allow those when it asks. Make it do more: a Home scene that closes a smart valve, on step 1, and a photo of the main valve in a note.",
   "name" : "A leak",
   "notes" : [
     "Not legal or insurance advice: your policy and your insurer decide."
   ],
+  "order" : "inOrder",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "The main valve, or the one at the appliance. Add a date called Leak found to this run's values, with the time it started.",
+      "buttons" : [
+        {
+          "now" : "Leak found",
+          "title" : "Found it just now"
+        }
+      ],
+      "description" : "The main valve, or the one at the appliance. Then Found it just now, or a date called Leak found with the time it started: the drying step is counted from it, so Next waits for it.",
+      "readiness" : {
+        "value" : "Leak found"
+      },
+      "symbol" : "spigot",
       "title" : "Shut off the water"
     },
     {
@@ -20,6 +31,7 @@
         }
       ],
       "description" : "If water is near power, keep out of it and call the utility. Do not go in to find out.",
+      "symbol" : "bolt.trianglebadge.exclamationmark",
       "title" : "Water near outlets or the panel: stay out",
       "values" : {
         "utility" : ""
@@ -27,6 +39,7 @@
     },
     {
       "description" : "Then photos of the ceiling, the floor and what got wet. Add them to a note on this step.",
+      "symbol" : "video",
       "title" : "Video every wet wall before moving anything"
     },
     {
@@ -41,6 +54,7 @@
         }
       ],
       "description" : "And the neighbour or the condo association below, if there is one.",
+      "symbol" : "phone",
       "title" : "Call the plumber and the insurer",
       "values" : {
         "claims line" : "",
@@ -58,6 +72,7 @@
       "notes" : [
         "[EPA: mold and moisture](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)"
       ],
+      "symbol" : "fan.desk",
       "title" : "Water out, fans and dehumidifier on",
       "triggers" : [
         {
@@ -75,9 +90,28 @@
         {
           "copy" : "I need approval for emergency work after a water leak. Please confirm in writing what is covered.",
           "title" : "Copy the email"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, in writing"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 1
+            },
+            "question" : "Has the insurer answered in writing?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Wait for their answer"
         }
       ],
       "description" : "Many policies cap emergency repairs without the insurer's approval. Write your policy's figure, and ask by email before going over it.",
+      "symbol" : "envelope",
       "title" : "Ask in writing before spending more",
       "values" : {
         "cap" : ""
@@ -85,6 +119,7 @@
     },
     {
       "description" : "Write them here. Photograph each receipt into a note.",
+      "symbol" : "doc.text",
       "title" : "Claim number, adjuster and every receipt",
       "values" : {
         "adjuster" : "",
@@ -93,6 +128,7 @@
     },
     {
       "description" : "The plumber, the valve, where a second sensor should go.",
+      "symbol" : "checkmark.seal",
       "title" : "Keep what worked"
     }
   ],

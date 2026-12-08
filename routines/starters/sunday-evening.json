@@ -14,7 +14,7 @@
     ],
     "slug" : "sunday-evening",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bVJNa-QwDP0rwudsDnucW2EpLHQ_2BZ6KHtwEu2MO45kLLkhlPnvlWMGwnYuwZH09J6e9O5GjlyyO7ghFnSdIz-j_T0WmvwK-IYU6GjxzEUD4Z9C7vC1c6KYxB1e3t2EMuaQNLBl3C8asQPipQNhCApB7E_Bg5ScchAEJngqKNa-t74aNFbCB-YzeAU9ISyI9pYKF_U0ibt0n4mwh7tWugQ9GTAjwsyiX8KcOBuwdjP1AidfVRhiR_jTBt3YLN7q7GsCZq-K-RblHQyRxzME2nCjj2gm5a4NSBZXpFrbw_d_tSRjG3_ZnsqQihmi1ZoZGyVGc6TKs-yR9_ruA03QkObDEmIEP2rxMa4GSAnphsRHU1TbGkKZwvGkMJRVYOVSBYUMP7gutoddZQv9X_iME33a0jf0sdntad2ZRoiTbGMNPK3bVDfUPZlrGUWBN3uu13W9kZQx-eybg7-jpy2ZvGx7FEhsDtfi12KhhfO55u2c2rHudRoT2e1wcpe_dqzrPHC08HVl_eCnI_ZjXae7fAA"
+    "web" : "https://routinerun.com/r?w=1&d=bVJNi9wwDP0rwuc0hz3ObaEUCv2iu9BD6UFJ1Iw7jmRsuSEs898rxwxku3MJjvQkPT29FzdKkJLcyQ2hkOsc40L291R4wg3oL7Hn2eJJinqm74Xd6aFzWSlmd_r54ibKY_JRvVjGfeWROmBZO8gCXsFn-1NAyCXF5DOBMDwXyta-t755WwYJVjliIJuZLKZeQyXxSeQCqKBngpXI3rm2zIo8ZXft3g6nHh4bdPV6tsJEBItkfeeXKMkKazfbKMMZKzOrOJJQTDPpgcIXk2Ofb8hWaV-jtKAqpXskHmEIMl7A8153W6trMrDFlbhie_j4u0ISNZHW_akCsZhsWgVcqI2kYLpVwpad5bVsddiB8AfPE7RWJtXqQwActWAIm3WIkfgO5yejWOdYhQr7-awwlC3DJqUy9Ak-S_VDDwdkC_0P_EETvz1uNK1s44cD0feEoV0JeTsoy0RT3ncfZNr21e8wfjZpE2UF2TW8GfVmt5goYsIm87eAvCcj5v38GaLYGSr4T7HQKulS8-bM5vtX3M_mtj6hWXc60DcCbE6U6K6_7ri4H3CaqW_Xuf4D"
   },
   "colour" : "blue",
   "name" : "Sunday evening",
@@ -22,22 +22,27 @@
   "steps" : [
     {
       "description" : "Once, now, so it is not a surprise on Tuesday.",
+      "symbol" : "calendar",
       "title" : "Look at the week as it stands"
     },
     {
       "description" : "One. A week with three most-important things has none.",
+      "symbol" : "target",
       "title" : "Name the one thing that matters"
     },
     {
       "description" : "A block in the calendar, not an intention. If there is nowhere to put it, something else has to go.",
+      "symbol" : "clock",
       "title" : "Find where it will actually happen"
     },
     {
       "description" : "Sending it tonight buys you their Monday. Sending it Monday buys you their Wednesday.",
+      "symbol" : "person.2",
       "title" : "Deal with anything that needs somebody else"
     },
     {
       "description" : "The rest of the evening is not preparation. Planning past this point is just working on Sunday.",
+      "symbol" : "hand.raised",
       "title" : "Then stop"
     }
   ],

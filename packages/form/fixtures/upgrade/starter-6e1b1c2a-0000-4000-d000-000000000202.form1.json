@@ -6,13 +6,16 @@
   "steps" : [
     {
       "minutes" : 2,
+      "symbol" : "checkmark.circle",
       "title" : "What actually moved yesterday"
     },
     {
+      "symbol" : "hammer",
       "title" : "What you are on today"
     },
     {
       "about" : "Say it even when it is you. Especially then.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "What is in the way"
     }
   ],

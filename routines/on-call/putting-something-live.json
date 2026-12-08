@@ -14,33 +14,39 @@
     ],
     "slug" : "putting-something-live",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bVJNb9swDP0rhM9GsO3YnbKddtrQFcih6IGRaUuILBkSFTco8t_36CJYke1kmaL4vvjWuRxzK91DNxWR1PXdINWVsGjICdUfWknDLKVSEXaeLrnRGtQTk-MyfKUqSjkJaaaVT7I1hJHUCy3eLtYQIx2FRnZCQ17TDiiJZ8H4X001pIlqnkW9nWI4C-5LbriQxwYSX_quylkKx73-TA7vtDRBUWWp3cPz2x3nQwmqkoA55iI9pazEo0rZ0d4-K3hXsokXmgovnmLOpwpo0A8KGZVm4aSmaciQwmqcNWg00r_5Qitqm1R5XcRtnc5zmqS79vd8ntbbZaWQ6N2TBCco1O0vJBcGAd5mrKK9tmpj60fY717cCcCZJFaxt9WHZYFpGybiGeBYhSMINY2hzB85Sxqg7T_s9k4bxwhJrM7v6MlbVCG2AromnWaGnQVoYNwWMAjxPWYuQlUt3i1tLElOG0HHiRoUAtEUzCE1FRD7_Okvo4PBmd0IiSyuW9e_FL9l2zeAjRC4o4ORgnzL1Sp2jsJnWx_M8xxHwvoQQ_KUrYp0YktQd5di2OYMyKAnsCgZUlA7sjt11xds2GU-5ojmm9PH_Npd_wA"
+    "web" : "https://routinerun.com/r?w=1&d=bZIxj9swDIX_CuHZMNobr1PaqdMV1wMyFB0YmY6FyJIrUXGCQ_57H30IkKSdolAy-b33-N64FFLNzXOzzyKxaZteist-Vp8iqt-1kPpJcqEs7EY6p0qL15GYHOf-CxVRSlFIEy18kPWBH0hHoXm0i8WHQDuhgZ1Qn5bYYUrkSdD-R1X1cU8lTaKjnYI_Cu5T7sWofHxZT22TU8VTea3AemqbIkfJHDb6Eh06aa6Cospcmudf7w8qttmrSgTFkLK0FJMSDyq5o439LFBSyDqeaZ95HimkdCiAgSCvEFZoEo5qKvsEcaymopynXQoYoHLS7k9NauzqNZi4n3ymBS9XS-Q0i1u_dyPHvTSX9pHybbleFvKRPryLcIx8Wf_56HwvoFgDUDwvtVjbcgczI60Uu6cblG-juANgEkkoYv3K6OcZhq8ciLaHtwXeYSHi4PN015DRcg4c79RJ7OHNf3RsnFYOAeJZ3djR22jh-1AzhJl1NDHiyGCAtjqDy4ePxeEsVNQWZt2fVciK7ThShReYaFonH6sKcD9_uuGU8y3g1qZbesicLP3rR_8Sf0220Jg9wIWOtsYIj2xNrGLnIHy0_US_kcNA2EZiOLBPVkWsoUaIvbWNc05LV7Xm2O3YHWzLHtbDr3N6hNsSKHOCctTsdXP5fdPrGtcunZrLXw"
   },
   "colour" : "green",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down.",
   "name" : "Putting something live",
+  "order" : "inOrder",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
       "description" : "Written before, not after. Afterwards every graph looks like it was meant to do that.",
+      "symbol" : "text.quote",
       "title" : "Say what you expect to change"
     },
     {
       "description" : "Two changes in one window is one incident with two suspects.",
+      "symbol" : "person.2",
       "title" : "Check who else is shipping"
     },
     {
       "readiness" : "confirm",
+      "symbol" : "paperplane",
       "title" : "Send it"
     },
     {
       "description" : "Actually watch. The failures that matter show up while you are still the person who can undo it.",
       "minutes" : 10,
+      "symbol" : "eye",
       "title" : "Watch it for ten minutes"
     },
     {
       "description" : "Both are fine. What is not fine is leaving it half out and going to lunch.",
+      "symbol" : "arrow.uturn.backward",
       "title" : "Say it is done, or roll it back"
     }
   ],

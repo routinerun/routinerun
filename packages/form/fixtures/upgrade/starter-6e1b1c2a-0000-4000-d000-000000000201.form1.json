@@ -6,10 +6,12 @@
   "steps" : [
     {
       "about" : "What will be true at the end of this that is not true now.",
+      "symbol" : "text.quote",
       "title" : "Write the one sentence"
     },
     {
       "about" : "Tabs included. Especially tabs.",
+      "symbol" : "xmark.rectangle",
       "title" : "Close everything that is not it"
     },
     {
@@ -23,15 +25,18 @@
           "title" : "How to set this up"
         }
       ],
+      "symbol" : "moon",
       "title" : "Turn a Focus on"
     },
     {
       "about" : "Not ninety. Ninety is a number people say and nobody does.",
       "minutes" : 50,
+      "symbol" : "timer",
       "title" : "Fifty minutes"
     },
     {
       "about" : "Mid-sentence is fine and is in fact better.",
+      "symbol" : "bookmark",
       "title" : "Write down where you stopped"
     }
   ],

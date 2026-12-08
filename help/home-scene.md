@@ -1,6 +1,6 @@
 # A Home scene for a step
 
-Some routines start with your lights or heating: a step runs a scene from the Home app by its name. Four starters use the scenes Home suggests for every house: **Good Morning**, **Good Night**, **Arrive Home** and **Leave Home**. The scene has to exist in Home and have something in it, or the step does nothing.
+Make a scene in the Home app with the exact name the step uses, such as **Good Night**, and put at least one light, plug or thermostat in it. A step runs a scene by its name, so a scene that is missing or empty means the step does nothing. Four starters use the scenes Home suggests for every house: **Good Morning**, **Good Night**, **Arrive Home** and **Leave Home**.
 
 ## Make the scene in Home
 

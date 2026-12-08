@@ -1,7 +1,8 @@
 {
   "catalogue" : {
     "dependsOn" : [
-      "Notifications"
+      "Notifications",
+      "Alarms"
     ],
     "firstShelf" : false,
     "group" : "dayEnds",
@@ -14,7 +15,7 @@
     ],
     "slug" : "between-sessions",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=bVTLbtswEPyVBS-9CEaaXFpfirRFgV4SIMmtyYEy1xJhievyUVUI_O-dpe3WcX0xKO5rZnboV7OSQUo0S-OD852YxjhOq-i32UvA9S2lst1KzNRynpgDJU4JsdRQLIHamXLPtOWYBF_sQ0crsaueXUOTz30Np8zbpKeZbBeZHUlY0PeM1JET2UwfljdXDdm0qV_vr_FJU88oibXD2seUKSOBfEI_G7NOsMFRZB2XaJaC7taH2uHj8kobDsMexcpGlxagF-zI4PX5jA0iUUr2gR8KeF83pmI2yx-vZ4rch0E5S2IwWJOlNQTUCZVKFhohJbhHn5l8JidTQM6eRuDf-Tizgh_Y_qppypQVYPZ5UIQPbF2tuSYU3xw03JNUCc2uOYf2NNXpJQPISkrIEPOvWAu6zYg6Z2edV6U-KqxdewBZ0p0CHNkGjGLs-E4yDof0vboqMCr98Abuo045WZUE1mj0XQdvVB1_Fk4HpF-9q0PTWZUu-BPqAAxpr8ZmJFc3mN3uZc_YugFr-hfVTUOMMy0eQXPq4YQODABZZ0x2bk5Ux76RgkXS2pYhqyqTTQt6NmDdw8nPRs1m0UIc6tLE8ZTyfWBSKOB6adSFBWmFUmxoHWVUBeLxQdT1NpRGtSwHKV2vZtoLdGh60Ai2PWz5FM2XXpRKllFilOldOpH0ApTbMJPU5TtVZRthyrrtIFPVCLFAjxu_XdATZh-Xh5ek75xsq_LZMFel6jInKQO09RtFQW3E_Vu5IOW36Ou8_fOASf41vvRGzO4FL3EeWxnQISOyaEvbDv95641hrvTfRF3EvME0zTAjmqGmcL13eu4LftfRmxf11h8"
+    "web" : "https://routinerun.com/r?w=1&d=bVTLbtswEPyVBS-9CEKaXFpfirRFgV4SIMmtyYEy1xZhilT5qCoE-ffO0nYjG74IEvc1MzvUq1oHF0pUK2W9sdugGmU4raMdsw0ex7eUyjiGmKnjPDF7SpwSYqmhWDx1M-WeaeSYAr7Y-i2tg173bBqabO5rOGUek7zNpLeR2VDwLf3MSB04kc70aXVz1ZBOu_r18RqfNPWMklg7bGxMmTISyCb00zHLBO0NRZZxieZQ0F1bXzt8Xl1JQ-f2KNY6mtSCntcDg9fXMzaIxFCy9fxQwPu6URWzWv16PVPk3jvhHBKDwYY0bSCgTKhUcqABUoJ7tJnJZjJh8sjZ0_D8Nx9nVvCO9Z-aJkxZAKZ56ILDIGdTbn0ZOo44zjY7Af7A2tRW14SeNwdp99xFWfXWnCN-miqokoFvHYrP0Pi_hi3dZkSN0bPAqBs4Ci9de-Bb0Z3gHlh7jGKs_i5kvBzS96KL7qi07pTF6PS8gP8oUxcbDZ4lGu12CwtVuX8XTgfk362pINJZlfjgC-oAFGmvSmckV9Oot7eXvQLaOGzzPSqGgDhn2jyC9tTDMFswAgWZMem5WSwHtkAK9k0bXVwWlSadWnpWUKGH4Z-VeFKjRTCoSxPHUwnYr61rK5x3Je49kxxBgksILuxRKoR5Q5sYBhEmHq9TdUFDaRDDsw9l24sV97odmh6kg-kPZjgBmYqPNi0BfuuDkM5hCDGG6UNaiH8B3a2fKVTbGNFvjHB59YkPU1UTMU-POzu29AQ4xzXjasqPg3QnQms_V03r2qdQHLZgd4KCuojzE8zHFoOOu7YrXedOBcZOfkRb4eyvI9z2PvfSnVRvL4v-GZFF36VJT5x3JX8vsSPzDtMkQw1ohprC9dzIe1_w3ESrXsSk_wA"
   },
   "colour" : "indigo",
   "description" : "A support between sessions, run by the person being coached, with the steps they agreed on. It comes at 8:30, asks at 12:30 whether the first task is started, and reaches you again at 19:00, all with cards.",
@@ -23,10 +24,12 @@
   "steps" : [
     {
       "description" : "Only those. If a fourth comes to mind, write it down for the next session and leave it there.",
+      "symbol" : "list.number",
       "title" : "Read the 2 or 3 steps you agreed"
     },
     {
       "description" : "Two minutes counts as started. At midday it asks whether you have: Next means yes, Not yet asks again in a while.",
+      "symbol" : "play",
       "title" : "Start the first one",
       "triggers" : [
         {
@@ -42,14 +45,17 @@
         "at" : "19:00"
       },
       "description" : "Say what got in the way, and leave out whose fault it was. \"Nothing\" is a good answer.",
+      "symbol" : "pencil.line",
       "title" : "One line on what got in the way"
     },
     {
       "description" : "One task, from your agreed steps, small enough to start in the first ten minutes.",
+      "symbol" : "sunrise",
       "title" : "Choose tomorrow's first task"
     },
     {
       "description" : "Any other day, press Not now and then Skip. The question can be about anything you would like to bring.",
+      "symbol" : "questionmark.bubble",
       "title" : "On a Friday, write one question for the next session"
     }
   ],

@@ -1,0 +1,69 @@
+{
+  "asksWhatToKeep" : false,
+  "colour" : "indigo",
+  "description" : "Write a word and what it means. It asks tomorrow whether you remember it, then less and less often while you do. Forgot starts it over, I know it ends it. Each word gets a run of its own. It asks as a notification, so allow those when it asks.",
+  "name" : "A word to learn",
+  "routineRun" : 2,
+  "runName" : "{param:word}",
+  "severalAtOnce" : true,
+  "steps" : [
+    {
+      "description" : "One word or phrase, and what it means in your own words. A sentence you would say it in helps more than a dictionary line.",
+      "readiness" : {
+        "value" : "word"
+      },
+      "symbol" : "character.book.closed",
+      "title" : "Which word?"
+    },
+    {
+      "buttons" : [
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "keepAsking",
+                "label" : "Remembered"
+              },
+              {
+                "answer" : "startOver",
+                "label" : "Forgot"
+              },
+              {
+                "answer" : "finish",
+                "label" : "I know it"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 1
+            },
+            "pattern" : "lessOften",
+            "question" : "Do you remember “{param:word}”?"
+          },
+          "title" : "Ask me tomorrow"
+        },
+        {
+          "say" : "{param:meaning}",
+          "title" : "Say the meaning"
+        },
+        {
+          "run" : "keepAsking",
+          "title" : "Remembered"
+        },
+        {
+          "run" : "startOver",
+          "title" : "Forgot"
+        },
+        {
+          "run" : "finish",
+          "title" : "I know it"
+        }
+      ],
+      "description" : "Say what it means out loud before you look, then Say the meaning. The first time, Ask me tomorrow. After that it asks by itself: a day, then two, then four, while you remember it. Forgot counts from a day again.",
+      "symbol" : "brain.head.profile",
+      "title" : "Do you remember “{param:word}”?"
+    }
+  ],
+  "symbol" : "character.bubble"
+}

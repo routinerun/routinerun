@@ -14,7 +14,7 @@
     ],
     "slug" : "standup-before-the-call",
     "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=VVE7b8QgDP4rFnMUVX0MTecOXXtDh-oGDpzDOgIRmENRlP9eg9ThFoTt72XYlYk-lqQmdfEF1aAsZpNoZYpBml-cgWnBlCGhNg62WKASO9BgdLIfkJEhBgSOUPUNO4BmYIewujao5D1cEGZtEGysYRSXoBcU-RPrYMs6yHyOCTvLaO8FkWJhCvhdJMbzoDLjmtX0u6uFQmHMvcvEvun8OM2gDRfhbrDEO1rYUDjJ6k0dw_6IbBm12MUgsf8Rj4uf9AbEgHcMUJ0cUlBuzBE-84qGupUE7vs8yAuOQt-lNu2zpN-WS_QyX-UlYxhfGiXR9SplX6pZqGlXmgX09D69vgmiIt4kXUOoRVIJp39RRdvursg5J1Ln4zgffw"
+    "web" : "https://routinerun.com/r?w=1&d=ZVG5bsMwDP0VQnNgFD2GpnOHrs3QocjAyExERIchUXENw_9eykXvRdDxTmo2NvlUs9mag69kNqanYjMPwinq5ZMUEA6UC2RC62BKFUYWBwgWc_8AhQRSJJAEI55pBfARxBEMrj2M7D0cCI5oCfo0xk5dIgZS-Z1g7Ouw0fdjyrSyLHqviJyqcKTnqjGuN6YIDcVsX2cTOFah8nE7hUPyKmQd2XPAfO4sZ-tbEWHxzePFoQBaqao7QUgX6mEi1cs9TmbZzN8qDoNW_cttjVDDpaglPzm_x7TDCViALhRhdLrogUtjdvBYBrK8mmu9tf2XIb1ZjwGbyhpeMmM8_Y-vWhzX6YzNf_9DYtC_SbG7aZTMp5Me1zG1GGY7GxQFXd1vb-8UMRKdtUFDmKDJlbN--kh927uq6zGz2S_LfnkH"
   },
   "colour" : "blue",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down.",
@@ -23,13 +23,16 @@
   "steps" : [
     {
       "minutes" : 2,
+      "symbol" : "checkmark.circle",
       "title" : "What actually moved yesterday"
     },
     {
+      "symbol" : "hammer",
       "title" : "What you are on today"
     },
     {
       "description" : "Say it even when it is you. Especially then.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "What is in the way"
     }
   ],

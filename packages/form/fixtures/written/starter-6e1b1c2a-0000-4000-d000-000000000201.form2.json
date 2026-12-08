@@ -6,10 +6,12 @@
   "steps" : [
     {
       "description" : "What will be true at the end of this that is not true now.",
+      "symbol" : "text.quote",
       "title" : "Write the one sentence"
     },
     {
       "description" : "Tabs included. Especially tabs.",
+      "symbol" : "xmark.rectangle",
       "title" : "Close everything that is not it"
     },
     {
@@ -24,15 +26,18 @@
         }
       ],
       "description" : "Hands off — this runs a shortcut.",
+      "symbol" : "moon",
       "title" : "Turn a Focus on"
     },
     {
       "description" : "Not ninety. Ninety is a number people say and nobody does.",
       "minutes" : 50,
+      "symbol" : "timer",
       "title" : "Fifty minutes"
     },
     {
       "description" : "Mid-sentence is fine and is in fact better.",
+      "symbol" : "bookmark",
       "title" : "Write down where you stopped"
     }
   ],

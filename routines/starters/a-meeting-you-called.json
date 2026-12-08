@@ -14,32 +14,51 @@
     ],
     "slug" : "a-meeting-you-called",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=fVM9b9swEP0rBy1dBKNIN3cyOnVoAyQBMhQdaOpsEaZ4KnmKIAT-731HxUnbGN1E3sf74NNz4yXKlJttI9mlIzdt03HxOYwaJOH6qxbSMHAulNn5nhaZaA7akyPvcveZCitJYlKh2Z24NoQDac809laYQ4y0Zzo4z9TJnDb0zRqD4kSDZN5iAd1z6upUxz4UoJPDxdwLYaTgw2kL0P2kihrQAJRJ2Q0fCvnepcSxJcnomXnfi5ywzSmNUqABYNideQOFyQ0MaTsamDWkY6XsXYzcoZplwiXfTZB_0zaFnzi7uNPb5DGleWJcKo-l2f54_setXQH6r4mLnS82LVxWWkkoJDDZ0Bu09QCwOhhs-lKo3GFJsRmXxNhfiiZCg0ZT8ZiD8t--mZzEEHNu3xGsHmNzkr10y-oJwONSJ4r52rPLleVDLwWPyDJGpiNXBzGoXP4k8KVnfyJzaakxqBu9M9JlZtt0hcd3mVtbZeJsa0hPq4zMTENIE0CQmQPCsaE7dp1ZEl7bs8hgdtn3FU9qlCww1rAqM2EI8OrJC0Cz_fTxbQgPfp3rPeJCnVvs2V49fvFvzrCjhhrht-frQvFTsZZ3hP6f7eb8E7lahr1EDIz44bDipjn_Bg"
+    "web" : "https://routinerun.com/r?w=1&d=fVM7b9swEP4rBy1dDKFIN3cKOnVoAiQFOhQdTtTFIkzxVJKKIBj-7_2OjhPngW7i8Y73vXRonAadU7NtNHHcSbNpesku-al4jSh_L5mKHyVlSsJuoFVnWnwZiMlx6r9SlkIahYrSwnupDf6ByiA0DXax-BCoE3pgJ9TrElv6YY2-4ESjJtniAbqX2NepXpzP2E6MwjIoYSTjg8sGS7u5FNxhGxYlKsLjp0xu4BglbEgTehbpBtU9XuNCk2ZwwDK8naQFw8ijgNo1jSLFx12F7DgE6XGbdEZR7mbQv8Jxjjen_sPEicftGd4RvVkeJXG4LrfRoaWkWVAsMuVm-_vwRsrrDGh_Z8l2Pmu4Sj5hjko-AmZLL7isB2iqvN6mzxeVGPTKNsNRjdr50hjCqh4cMmAcmkcOs-E_A2-OwLiOnQYUz3hGTvu2m7suWAaKL8FGfiVf5LUpplUUKHXcvCNYDQSyqJ3260lwgA9rnchm2iCcKsufg2YkRHQKQjup9mCwSDYCz_gmJE9j65JOrfPJBWk77nfSukHc3lBfwP1mNTJP1prIut-xSZQXsb0foL7RZWOLTUrD4OPjiXQSodHHGZAQ3wfktKW7KuzO4vTUnlRHM8e-Lxx4IcCgMAWOl7rWrFuibeykjoljtlWET2ub7ZfP77W4ungIKf2Y1T0ySz2vFqdn7558WRJkrn8i_liLVe-zm7O1vIJeJQ4-l7fI__-XNsc_H4E-_gM"
   },
   "colour" : "orange",
   "description" : "Its timers reach you with a card; set one to wake you if the phone will be face down. Make it do more: on Send the decision and who owns what, a button to your team's channel, or a webhook that posts it there.",
   "name" : "A meeting you called",
   "routineRun" : 2,
+  "runName" : "{param:decision}",
   "severalAtOnce" : true,
   "steps" : [
     {
+      "buttons" : [
+        {
+          "nextWhenDone" : true,
+          "note" : {
+            "text" : "The decision you need, as a yes-or-no question",
+            "value" : "decision"
+          },
+          "title" : "Write the decision"
+        }
+      ],
       "description" : "As a question with a yes or a no in it. A meeting without one is a meeting that ends in another meeting.",
+      "readiness" : {
+        "value" : "decision"
+      },
+      "symbol" : "questionmark.bubble",
       "title" : "Write the decision you need"
     },
     {
       "description" : "And that nobody there only needs to hear it. Those people get the notes.",
+      "symbol" : "person.crop.circle.badge.checkmark",
       "title" : "Check everyone there can answer it"
     },
     {
       "description" : "Now, not in the invite three minutes before. Reading it in the room is the meeting.",
+      "symbol" : "paperplane",
       "title" : "Send what they need to read"
     },
     {
       "minutes" : 30,
+      "symbol" : "person.2",
       "title" : "Run it"
     },
     {
       "description" : "Same day. A decision nobody wrote down was a discussion.",
+      "symbol" : "checklist",
       "title" : "Send the decision and who owns what"
     }
   ],

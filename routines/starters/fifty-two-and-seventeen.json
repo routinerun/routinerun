@@ -13,24 +13,40 @@
 
     ],
     "slug" : "fifty-two-and-seventeen",
-    "startsByItself" : true,
-    "web" : "https://routinerun.com/r?w=1&d=XZJBa9xADIX_ivB5u9BCKKSnXFp6CiS9lR60tuwRGUtmRq4xIf-9b7wsJQHDDHrP0vdkv3a9Z19Ld9-pDTp5d0Jllvrkqw0PE6tB4ni0XiANUvuiS6i38g-XSqUZafRCXCm7Te3cfaWNLUiDws_0HL60-5bEDpGL0OAmZ_oZlUJnKWgl3KfruxqJmHouwzeqEgQrGqHnixwGHSmS0JKasGnOdBEauW9dNzsD1XgWMH7XMfZPsTkxMKv8FQsRgwHgoSZPK6J8OXU1ZKnd_e_XDyEf2-SkNp3pFybaOl-k0LEjGovPYIq-6bSILxk0yWkCMmMbcYQ8keF2mLlhe9kb4ay2hmDmHcaHRn7Pe5PfTh-RHjberz2ZBh1HKQhFcCBYo9RKeNp-EufxxlVfdDmWEO0jbG4DcmxpP4xVehQo4VdAoAq5VHkH-fnrf8jn2xpvkMRAuibU6N7-YJ37fPEMb2s5Za4I8g8"
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=bVPNitwwDH4V4XMa2IVSSE8LbWEvLWx7Kz0ojjI241jBViYNw7x7ZWd2mVl6iy1Z-v5yNpYDL8l0xsfBH9g0ZqBsk5_Fc9Trb36U7YOsDJOPi1AGjg1kOlEUogi44tbAyAkww4Rxg8RLHHI5brzAilE6eIosjtJeAxTQE5B-8ggIfSI8wpp8GV8qkf6K7qEWfkSCtETwe2F1HEi356zoWngWvfYTpQw6wrp9oxenQy2m4bO21kEgrEiOVBv8WGfNrhRWHwL0BCNagoHX2KoEESe6444K9Y2zNuwcTXc2Y-LJdA-NEaeXB2e6x0uti4_0sqiEj43JQrN2_z6_E7ewE-fjoYVfhfYy9SqS5Ul1KIMVs9hSh5l4DpU_HJQSQmBRuJEaUGn3Ziy0OG2FwdUs030s67ep56D7-oQ-to5waOfEow-kreIl0P-cNpfmbPpFhOMOPhU6BncvX4oEN8_vLDaXP--D9FSDUsAiDH4cKamaoB2qaKGvDl9NdhjGV8L56OeqvhYirBwHXbG6rTZmsnoBTgOsSmUtp0x37B8-3bC3y9zqqDbjYindQP_5lubXjJdU76J6qTLcc_l6onQNek3U4IcCHns-qSE1iTWFXvOpkSqsKbfwvcSays-xo99TbG4hOrLHCdOxtT7ZO3u-lLSW_0x4wK0K_PasKHAImNWyfw"
   },
   "colour" : "indigo",
-  "comesRoundAgain" : "atOnce",
-  "description" : "Goes round for as long as you want it to. Stop it when you are done. Its timers reach you with a card; set one to wake you if the phone will be face down.",
+  "description" : "Fifty-two minutes on, seventeen away, for as many rounds as you want: Another round at the end of a break writes the next one. One run is the whole session. Its timers reach you with a card; set one to wake you if the phone will be face down.",
   "name" : "Fifty-two and seventeen",
+  "rounds" : {
+    "from" : 1,
+    "through" : 2
+  },
   "routineRun" : 2,
   "steps" : [
     {
       "description" : "One thing. The number comes from watching people who get a lot done, not from a theory.",
       "minutes" : 52,
+      "symbol" : "brain.head.profile",
       "title" : "Fifty-two minutes"
     },
     {
+      "buttons" : [
+        {
+          "run" : "anotherRound",
+          "title" : "Another round"
+        }
+      ],
       "description" : "Away, not a different screen. This is the half people skip and then wonder why the second hour was worse.",
       "minutes" : 17,
+      "symbol" : "cup.and.saucer",
       "title" : "Seventeen minutes away from it"
+    },
+    {
+      "description" : "Every round you did is above, each with its own notes. Next ends the session.",
+      "symbol" : "checkmark.circle",
+      "title" : "Done for today"
     }
   ],
   "symbol" : "hourglass"

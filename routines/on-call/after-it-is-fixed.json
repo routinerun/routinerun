@@ -14,7 +14,7 @@
     ],
     "slug" : "after-it-is-fixed",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=bZOxbtwwDIZfhdDsGoe2022HTp0CtAE6NB1oi7aEk0VDos4xgnv3UnaatL3bJEokv_-n9GJ6DlySOZq5pDmQaUzEiXR_GoQSeAGfYfDPZPUocREf6VuJ5vixMZkulDCc5CH2miKpkAaF5myOP1-MpdwnP4tnvW4eIkGmKKR3W_g61NKCZ8ogLhE1sHIBhxcCWRjmxF2gKbfaVbyESvTDoUCX-Ezm2vxf_hQtOF4gcBwB_7BnwSRkW3isuSPOVY047eG83ls4iavqdHPTSTjYCnWn2aNWcBgGqAasHdsVAil6BjUIUFHeDyKRvZVRxUryZJVEt9ZbiCwV6HxPHPSO-nMDCLFMHaW6sn4YKKmjm4HZKW4L33miXVvt0GME7KVgCCuMvJFN6vkNzsJFxW7u91hGJ5t5zJHSHZwvJYv2SbkBIZwmFMobES8xS9KQTjpdfB306ZUY_PA-Ya17hM8HmHwse25Xjft0OMBMrM-whSdTpUDRQvnJaGk1tzrUc4nyLz_DQKESN5vAgdPbS7gDr--w2SohBJ9FLcMVFi2ytfD7-LoaorgXnMtmhwYS7eOaFYojLD4EVUp6WoUOHAIvH8qsB_qsIkP9Sir29RehxrP7m73-ibesZk_TkamNalhtrZ7iaq6_9FutU8dBc4SepZ1wjH5Ydc5jwJzN9Tc"
+    "web" : "https://routinerun.com/r?w=1&d=bVM9b9wwDP0rhGbXCNJOtx06dQrQBujQdKAl2hZOFg2Jis8I8t9L2WmSS26TKOnxfVBPxnLgkszBzCXNgUxjIk6k-2MvlMAL-Ay9P5PTo8RFfKSfJZrDbWMyPVLCcJS7aPWJpEJaFJqzOfx5Mo6yTX4Wz3rd3EWCTFFI77bwo6_QgifKIGMiamDlAiM-EsjCMCfuAk251a55nToOCkFnG3DCCjhhOrWSPMZhIy1eQmX9e0SBLvGJzHPzkcIxOhh5gcBxAPyvLwsmIdfCfX074FwVy6g8Rq_3Fk4yVgd0c8GmoxA-dhYOrgq50vxeEUcMPVTT1o7dCoFUbgY1FVCpvR1EIncp_bwJtj7Zz3KrcWoFOWWsW-cdRJZK_HTNBLAj2VMDCLFMHaW6cr7vKWk6Wxh5VBkt_OKJdg9qB4sR0ErBEFYYeGM8aX6XCa2f2C1c1JMtWItlGGXznDlSusLue8mibVNuQAgnDZvyRpCXmCVpSYcoPfo6Q8cXAeD7t-FR3AN8u4HJx7K_7aq_X29uYCbWCW_hwVRlUBQoPxiF1gyqYZZLlAs5s97g2N5eaGLoKVQVzeZBz-l1qK4I0rFvNnSE4LOoq7jCoiBbW78n39USxR1wLptFWki0J7rTgMWHoOpJT6v4nkPg5UuZ9UAnNDLUn6sGvHxa1HoeL_RYDBQdprZDN1A7h5LfSas_9BW02VE1dHVePa7MNAZczfPfd4hCZ2knHKLvV52UIWDO5vkf"
   },
   "colour" : "purple",
   "name" : "After it is fixed",
@@ -23,26 +23,32 @@
   "steps" : [
     {
       "description" : "One sentence. If it takes three, you have two problems.",
+      "symbol" : "exclamationmark.triangle",
       "title" : "What broke"
     },
     {
       "description" : "And how long after it started. That gap is the thing worth fixing.",
+      "symbol" : "bell",
       "title" : "What told you"
     },
     {
       "description" : "The half everybody leaves out and everybody needs.",
+      "symbol" : "xmark.circle",
       "title" : "What you tried that did not work"
     },
     {
       "description" : "A check, a number, a different threshold. Something you can actually go and make.",
+      "symbol" : "eye",
       "title" : "What would have caught it sooner"
     },
     {
       "description" : "Customers, teammates, a downstream service. A number if you have one: 40 minutes, about 300 people. \"Some users\" does not count.",
+      "symbol" : "person.2",
       "title" : "Who felt it, and for how long"
     },
     {
       "description" : "One, not a list. Say who does it and by when, and put it where that person will see it. A follow-up with no name on it is a wish.",
+      "symbol" : "calendar.badge.plus",
       "title" : "One follow-up, with an owner and a day"
     }
   ],

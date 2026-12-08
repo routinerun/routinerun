@@ -5,14 +5,17 @@
   "steps" : [
     {
       "about" : "On paper or here. It stops being a loop once it is somewhere that is not your head.",
+      "symbol" : "pencil.line",
       "title" : "Write down the thing you are chewing on"
     },
     {
       "about" : "It is. Nothing decided at three has ever survived contact with nine.",
+      "symbol" : "sunrise",
       "title" : "Decide it is tomorrow's"
     },
     {
       "about" : "Lying there awake teaches you that bed is where you lie awake. Somewhere dim, something dull, back when you are heavy.",
+      "symbol" : "figure.stand",
       "title" : "Get up if it has been twenty minutes"
     }
   ],

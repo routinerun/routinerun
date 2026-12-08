@@ -5,7 +5,10 @@
   "routineRun" : 2,
   "steps" : [
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Windows shut and the hob off?"
+      },
+      "symbol" : "stove",
       "title" : "Windows and the hob"
     },
     {
@@ -22,10 +25,14 @@
           "scene" : "Leave Home"
         }
       ],
+      "symbol" : "house",
       "title" : "Set the house to leave"
     },
     {
-      "readiness" : "confirm",
+      "readiness" : {
+        "asks" : "Keys, wallet and phone on you?"
+      },
+      "symbol" : "key",
       "title" : "Keys, wallet, phone"
     }
   ],

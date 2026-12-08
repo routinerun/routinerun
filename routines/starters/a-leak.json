@@ -1,7 +1,7 @@
 {
   "catalogue" : {
     "dependsOn" : [
-
+      "Notifications"
     ],
     "firstShelf" : false,
     "group" : "home",
@@ -14,19 +14,30 @@
     ],
     "slug" : "a-leak",
     "startsByItself" : false,
-    "web" : "https://routinerun.com/r?w=1&d=jVZdj9s2EPwrhIBDW0D2tdegKfRSuEmLBm3SoC2ah-AeaGklsSdxVZKyYBj-750lpYt8H0WebJPc5ezuzNCnrOSOR5cVWSDdZXlWkS-dGYJhi8Wf2SmtOtJ3Kn7zZD2-NGxso7iuCxVaUrVxPqgWeZS2VVwKE6tKH73SdSC3VbuqQnilA6lSdx1V6jdJWvMoARxj3Gi_8Oqgu5H8faLKHeUuH2hQJffYefF9vMqrTsfU78egjnL30I39nhKGuGCsHx05JC07bXqvbDrA9tF9W_VW35EyQVWsenZUAO4vuE_5kizqaXVAFvYCTfleuyCRB8olW0T3TR5v1mpoGRVxHS_ptbHpJOBg03KgLfpsdU9o8C42V35j3WfFx-wdB6w1upOOxwq0LUnp6mBKoEqVcmfK46NCVUWlqZD-Ns8cj8FY-mPEGG_yzNOBnO524Xcky4rgRsIiYMudpwdT_-sCdy5ApBRGH9AF-aqHoTOC63Mma_xFq3M1mdAmlpg-9twH9JMq6UswoZPG_NlirGBYPDfJpLNzfsr2YwhsE2geyEbidsXVyx8H7XR_9e0OZXcmHK9evl5lewVkMdO8m51vH1L9TZ2uUYBrSUuTJ3K5uiPMliMYgSo9Lx9k26rXLIOFLmTIKLo2OIagdUUfYvaYGjsdBb80dtAWNUgXjrKFmNSprDhlC-Aiy87SgEeTsolvfiFcSQiwTZ6U2TEnQUxC4AYYJwppaNjvBWviZBIFahdSrGH_DUaxEvocJRZNQvF7qqERCOUg4tT2iFDbfOaEZp0-M6F5N-Z6Oj6J-erma9RJz2SZBS8nnpj1bjYXS6Zp96KgeRIlW-hfe8-l0XIYlXY85crE5qJkdAg62P4P8nvrmlV5Mc41Low0z5ZyP81XV2n3lNWOe_kUI40qjnlw9JPCJOhBcT-93xVCw55hyqUWx-q5AwMMcEaWOp6kIJlmnBsszYnTGqqiNhF880KosVjtdm1QH-MFMaVU2rPxAXXeftmGMPji-nqapi0Netvw4VqOXe-Rud40I5i0kYXNErNBgo042KaF1X4lvnWpFqghV7W26T2oqB17U5naRBOXGTjTNOQS2_5Fjxcx-3tSgtBSOIr9AQFTK4w6ZZHP8iXWlxXfnc_n24f0LXkQ4b0BT9AZeJ5jTACNd4p6cg1ZmPDE7i69clBSchCxdLxL-PCRUngfe5nI5EwQRFGLIFLJQHFpe69wZSQPwYC7J6j7FnUl_zcYbKmHFRSHruMpjjMUx1qREO674N-qD8BB65cEu7VpcG5-wvyd2h8ThEXq85N_EIO8sLUdDq9qm497KLeS3_KWXipAD8-YWYIVbUmkhg6KsTVOD60iXbaoD-Y2oHX23rYueifamt94FFL9M_owyzHZ1xx_AWc5ltRYrlI8b7mL0pPHzo_kFO1B_iKJiSz_lDwGAaE0vAb6qzwpkQRCHqrimP2x33OH3crxsAWxtW1w-vwf"
+    "web" : "https://routinerun.com/r?w=1&d=jVZdj9s2EPwrhIBDW8Cnu6RBU-ilcJsGCdomQRM0KIJ7oKW1xFoiVZKyYhz83zu7lHzyfQB9sSWRXO7Ozs7ubVa61g0-K7JIus1WWUWh9KaPxll8fO280qolvVPyFMgGPNTO2Fq57bZQsSG1NT5E1cCO0raST3F0qtKHoPQ2ks_VB08hqNduwLqJ6p8BB6wblbMLCyFSv5KLqgqXVTqSKnXbUqV-Zxe2fHx1uqPyB3aDT6nSdRTUix_Fi6BanW4dojqwW307dBtK7skHY8PgyX8TVNlq0wVl04bJHz9YLO11O1DI1aeGDnKD0tjootmaUjNCYaWCU_AQkcTGBVJjQ5YD1GGHg3_oHfFb5VTnPBUI6g2bCSVZYNToiOtxLDC0nfaRr9zTit2QsJ6laLXqGxcdEBfvOm1s2ok4sAiXKEfurO4ISVtLwvgd30NWfMneuYhvtW4ZXAld2xLRVHtTwqsEkWtNeXiAkKqoNBXM36wy5ytiqhj7Xp5WmXdDNJb-HECW56ss0J68btfxPcxnRfQD4SMCYS9us80QI0CTZyQflu7SCmPRxJaEdPdYkh1v7hPz0xkMQhpGxgFWgMqPuu9bw2FK_uxD7iWmPcEyNZrYJCabTnIYIvJDVfGAegYcwhGsqa13HfYKK97R16hGbWKARcAZOUOedAW8AjC4zYRe5yAcAdeh27gWn0NvahcXuHxsQGcUnXgwMsOx_xxV15OVWm6Li5c_99rr7uL7NXLUmni4ePlqYe0XhCyWptVHQH67TddwiJY0c2Qkv1I7QthOnBGuA67ynrVcvXLMS0gFcxTc3RpswyGG4RQjfmMePfJUt7TRVU05fUVFdlJeqIjdwuPP4os4AjstAdkp7b22iJhTdOAlnEmlyyjP4RVZdmS4HvDIpuIKc3WVhAO2XiVhap1LsjFytSIhaqSYq3UlGtRxZKkAk3QAKSbFWZB71I9bxPEXvysulQMbA8bAbkNgCTjt9kwsbQ-wZev_meBJ3p5I8LQqth4_nzTw4vk1AqcnrEw6yTseocp60mRLpm42rB9TakpnoX46BFcaSSoibbn4jKCNkAEZyvYMMSQEtzwdyqkFTCJ1lvClo0j6Kpvjv2OArtLqbcYVy__cq0TCHivK4_1of_2wLpjWnYOUlJoFvHMtiwb8FNZ7dAREyOmVRELhPcuGoSQtOPz8BZNnbln5Uq-_yAVikiPtnAkRcd5828TYh-LqahzHnHqd125_xduuNrC8vawHUOuSP1zOZy5h4JIF_bJB5_mOZfwE81bbHIE9rDHU0EphNcj1FTVDZyp0PWmQvNubuiafKPkvcJ8FI5yYizJgMADATzjAbZFhFtLzg8ScFT8cj8eb-xwvXc_l-hZkAlrQce-QFVFR6sjXZNGnRud3abhA_SWV4q6Hno-_ILzDUNFxlkZvInskFSxqDS-oypcEw5VCKEJTaaVSyobK3VvxWm9YVIoMUwHOAJZxjj09Y8lC7bHWarAbr38TRoO7q6VgNJt4dl1cX2PjCYhEvGeg2ALHN5gzFvRW6RqAcWdSUOXu8t5-RGI3rjqkhntcJhPqvE2FaGYrjxTvH0ha6v8GTC51v8DZg2YYzoS0LPkLtzAhzcnJ1We4RctJAqtbU2PfNMKEndocEr6z2E1j5J7m9nhiJtk9VKJfasAaBhbJnEwE6FnF7zxfncuA7p_Q_OSqqDcLECjD-l973TeKdNkgZvSAHlyxJ3U_865yZR5Twk8EYtGZhkgEXPGQMelUEvrJ5pmL87YkU-XCxBOef7qTwNSepulnFCHl8Zzldp7SAxIGBandmfPCa-6seUgT_xzCb9zVpUa4tqgSotzF7F1_6tTZ8T8"
   },
   "colour" : "teal",
-  "description" : "For a leak or a sensor going off: the first hour and the two days after. Add a date called Leak found to the run's values and the drying step comes 48 hours later. Put your plumber and your insurer's claims number on the run's values. Make it do more: a Home scene that closes a smart valve, on step 1, and a photo of the main valve in a note.",
+  "description" : "For a leak or a sensor going off: the first hour and the two days after. Press Found it just now on the first step, or add a date called Leak found, and the drying step comes 48 hours later. Put your plumber and your insurer's claims number on the run's values. They come as notifications, so allow those when it asks. Make it do more: a Home scene that closes a smart valve, on step 1, and a photo of the main valve in a note.",
   "name" : "A leak",
   "notes" : [
     "Not legal or insurance advice: your policy and your insurer decide."
   ],
+  "order" : "inOrder",
   "routineRun" : 2,
   "severalAtOnce" : true,
   "steps" : [
     {
-      "description" : "The main valve, or the one at the appliance. Add a date called Leak found to this run's values, with the time it started.",
+      "buttons" : [
+        {
+          "now" : "Leak found",
+          "title" : "Found it just now"
+        }
+      ],
+      "description" : "The main valve, or the one at the appliance. Then Found it just now, or a date called Leak found with the time it started: the drying step is counted from it, so Next waits for it.",
+      "readiness" : {
+        "value" : "Leak found"
+      },
+      "symbol" : "spigot",
       "title" : "Shut off the water"
     },
     {
@@ -37,6 +48,7 @@
         }
       ],
       "description" : "If water is near power, keep out of it and call the utility. Do not go in to find out.",
+      "symbol" : "bolt.trianglebadge.exclamationmark",
       "title" : "Water near outlets or the panel: stay out",
       "values" : {
         "utility" : ""
@@ -44,6 +56,7 @@
     },
     {
       "description" : "Then photos of the ceiling, the floor and what got wet. Add them to a note on this step.",
+      "symbol" : "video",
       "title" : "Video every wet wall before moving anything"
     },
     {
@@ -58,6 +71,7 @@
         }
       ],
       "description" : "And the neighbour or the condo association below, if there is one.",
+      "symbol" : "phone",
       "title" : "Call the plumber and the insurer",
       "values" : {
         "claims line" : "",
@@ -75,6 +89,7 @@
       "notes" : [
         "[EPA: mold and moisture](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)"
       ],
+      "symbol" : "fan.desk",
       "title" : "Water out, fans and dehumidifier on",
       "triggers" : [
         {
@@ -92,9 +107,28 @@
         {
           "copy" : "I need approval for emergency work after a water leak. Please confirm in writing what is covered.",
           "title" : "Copy the email"
+        },
+        {
+          "checkIn" : {
+            "about" : "run",
+            "answers" : [
+              {
+                "answer" : "next",
+                "label" : "Yes, in writing"
+              }
+            ],
+            "at" : "10:00",
+            "every" : {
+              "days" : 1
+            },
+            "question" : "Has the insurer answered in writing?",
+            "waitsOnSomebody" : true
+          },
+          "title" : "Wait for their answer"
         }
       ],
       "description" : "Many policies cap emergency repairs without the insurer's approval. Write your policy's figure, and ask by email before going over it.",
+      "symbol" : "envelope",
       "title" : "Ask in writing before spending more",
       "values" : {
         "cap" : ""
@@ -102,6 +136,7 @@
     },
     {
       "description" : "Write them here. Photograph each receipt into a note.",
+      "symbol" : "doc.text",
       "title" : "Claim number, adjuster and every receipt",
       "values" : {
         "adjuster" : "",
@@ -110,6 +145,7 @@
     },
     {
       "description" : "The plumber, the valve, where a second sensor should go.",
+      "symbol" : "checkmark.seal",
       "title" : "Keep what worked"
     }
   ],

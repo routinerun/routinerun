@@ -12,18 +12,22 @@
     {
       "about" : "Enough to be out of breath before the first round.",
       "minutes" : 3,
+      "symbol" : "flame",
       "title" : "Warm up"
     },
     {
       "minutes" : 0.3333333333333333,
+      "symbol" : "bolt",
       "title" : "Go"
     },
     {
       "minutes" : 0.16666666666666666,
+      "symbol" : "pause",
       "title" : "Rest"
     },
     {
       "minutes" : 2,
+      "symbol" : "figure.walk",
       "title" : "Walk it off"
     }
   ],
