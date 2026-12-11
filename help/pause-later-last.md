@@ -10,7 +10,7 @@ It is on the left of the step's card. About the step:
 |---|---|
 | Later | One place further down. The run moves on. |
 | At the end | After everything else still to come. |
-| Decide later | Stays where it is, with a question about it in In hand. The run moves on and comes back to it at the end. |
+| Decide later | Stays where it is, with a question about it in Inbox. The run moves on and comes back to it at the end. |
 | Come back to it… | To the end, and back at a moment or place you name. |
 | Check in on this step… | To the end, asking until you answer. See [Check-ins](check-ins.md). |
 | Skip | Goes round it, and the record says so. |
@@ -35,11 +35,11 @@ Also **Skip, ask me at the end**. About the run: **Pause**, **Come back to it…
 
 - **The run's list of steps.** Swipe a step to the right: **Do it later** and **Do it last**, or for a step still ahead, **Do it now**, **Do it next** and **Do it last**.
 - **The watch.** The ellipsis on the run: **Do it later**, **Do it last**, **Pause**.
-- **The Lock Screen card** has **Decide later** instead: the step stays where it is, the run moves on, and a question about it waits in In hand.
+- **The Lock Screen card** has **Decide later** instead: the step stays where it is, the run moves on, and a question about it waits in Inbox.
 
 ## Decide later
 
-The step keeps its place. Its bead on the line is hollow with an orange ring, and in the run's list of steps it says **Left for later**. In In hand its question has two answers: **Now** brings the step into your hands straight away, and **Skip** writes it down as skipped.
+The step keeps its place. Its bead on the line is hollow with an orange ring, and in the run's list of steps it says **Left for later**. In Inbox its question has two answers: **Now** brings the step into your hands straight away, and **Skip** writes it down as skipped.
 
 You do not have to answer. When the run reaches its end with steps left for later, it does not finish. It says how many there are and lists them in their own order. The first moves up to after everything you have done, and **Next** starts it there; when that is done, the next one left moves up the same way. **Skip them** ends the run. Of five steps with the second and fourth left, the run ends as 1, 3, 5, 2, 4, which is the order you did them in.
 
@@ -75,7 +75,7 @@ The button is on the step's card, on the Lock Screen and on the watch. A deadlin
 
 A step with a time to be done by that has gone says **Overdue** on the run's page. Tap that line for **Time passed**: **Do it now**, **Change the time…** or **Take the time off**. Where several steps of the run are late, **From tomorrow**, **From next week** or **Choose when the first is due…** moves all of them and keeps the gaps between them. **Count them from a date…** counts them from a date instead, so the next slip is one date moved. See [Dates](dates.md).
 
-In **In hand → Time passed**, swipe a row for **Change the time…** and **Take the time off**. A run with several late steps has one row of its own with **Move all…**. All of these change this run only, and the bar that comes up undoes them.
+In **Inbox → Time passed**, swipe a row for **Change the time…** and **Take the time off**. A run with several late steps has one row of its own with **Move all…**. All of these change this run only, and the bar that comes up undoes them.
 
 !video[A step that is late, in deep orange.](late-step)
 
@@ -83,7 +83,7 @@ In **In hand → Time passed**, swipe a row for **Change the time…** and **Tak
 
 A whole run can have a time too: today's list by nine, a hand-over within three days of starting. Set it on the run under **Settings → By a time of day**, or once for every run of a routine under the routine's **Settings → By a time of day**, where **So long after it starts** is a run's lifetime. Each new run starts with the routine's, and can change its own.
 
-**When it is up** says what happens then. **Ask in In hand**: the run is marked late, **In hand → Time passed** asks, and the count on In hand's mark includes it. **More time…** gives it an hour, a day or a week more, **Carry over** puts what is left into a fresh run and files this one, and **Stop** ends it with everything it gathered, with **Undo** on the bar. **End the run**: for a run worth doing until then and not after, such as two months of a new habit, it ends by itself and goes to History with everything it gathered, where **Reopen** brings it back.
+**When it is up** says what happens then. **Ask in Inbox**: the run is marked late, **Inbox → Time passed** asks, and the count on Inbox's mark includes it. **More time…** gives it an hour, a day or a week more, **Carry over** puts what is left into a fresh run and files this one, and **Stop** ends it with everything it gathered, with **Undo** on the bar. **End the run**: for a run worth doing until then and not after, such as two months of a new habit, it ends by itself and goes to History with everything it gathered, where **Reopen** brings it back.
 
 ## iOS 26
 

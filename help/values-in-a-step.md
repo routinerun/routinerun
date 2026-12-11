@@ -44,7 +44,7 @@ A value can be set:
 
 A value on the routine, or on one of its steps, can belong to every run at once: a total of posts, the last time it was done, whose turn it is. Open the value on the routine's page, or on the routine's step's page, and turn on **Kept across runs**.
 
-From then on, whatever a run does to it is written on the routine: the plus on its row, its page, **Change a value**, **Set Value** in Shortcuts, an assistant. It carries on from where the last run left it, every run going reads the new one, and nothing about it waits for **Keep**. It works for words, moments and yes or no as well as numbers.
+From then on, whatever a run does to it is written on the routine: the plus on its row, its page, **Change a value**, **Set Value** in Shortcuts, an assistant. It carries on from where the last run left it, every run going reads the new one, and nothing about it waits for **Save to routine**. It works for words, moments and yes or no as well as numbers.
 
 For a number, **Count each finished run** adds one each time a run is completed. It is a reaction on the routine, **Completed** then **Count it** on the routine, listed with its other reactions.
 
@@ -58,7 +58,7 @@ On the routine's page there is no run yet, so a value nobody has given reads as 
 
 ## Keep and the band
 
-Filling in a value is not a change to the step. The orange band does not count it, and **Keep** never writes "window 7" into the routine. The value itself is the run's own, like any value, and the band counts that as it always has. See [Keep or Only here](keep-or-only-here.md).
+Filling in a value is not a change to the step. The orange band does not count it, and **Save to routine** never writes "window 7" into the routine. The value itself is the run's own, like any value, and the band counts that as it always has. See [Save to routine or This run only](keep-or-only-here.md).
 
 Renaming the step inside a run is a change. Keep then writes the new name into the routine with its chips, so every later run fills them in for itself.
 

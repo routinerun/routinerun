@@ -4,9 +4,9 @@ The button on the side of an iPhone 15 Pro or later can do one of two things for
 
 ## Show what is going
 
-In the Settings app: **Action Button › Controls**. Tap the control's name, then find **In hand** under Routine Run.
+In the Settings app: **Action Button › Controls**. Tap the control's name, then find **Open Inbox** under Routine Run.
 
-One press opens In hand: what is going, what comes back, and what to start. It never does anything by itself.
+One press opens Inbox: what is going, what comes back, and what to start. It never does anything by itself.
 
 ## Do the one thing
 
@@ -25,11 +25,11 @@ Under **Set off by**, **For the button** says how long the button may do it once
 
 ## Seeing what it will do
 
-The foot of the run's Lock Screen card says what the next press does, such as **Next: Focus** or **2 left**. After a press it says what the button did and when. In hand opens with the same answer under **The Action button now**, including why a press would do nothing.
+The foot of the run's Lock Screen card says what the next press does, such as **Next: Focus** or **2 left**. After a press it says what the button did and when. Inbox opens with the same answer under **The Action button now**, including why a press would do nothing.
 
 ## Putting one action on the button for a while
 
-In In hand, press and hold an action under **Waiting for you**, then choose **Put on the Action button**: for one press, three presses, 15 minutes, or until the step is done. Until then a press does that action and nothing else, even with other runs pinned. **Let go** under **The Action button now** ends it early.
+In Inbox, press and hold an action under **Waiting for you**, then choose **Put on the Action button**: for one press, three presses, 15 minutes, or until the step is done. Until then a press does that action and nothing else, even with other runs pinned. **Let go** under **The Action button now** ends it early.
 
 ## What a press does
 
@@ -37,8 +37,8 @@ In In hand, press and hold an action under **Waiting for you**, then choose **Pu
 |---|---|
 | One pinned run, with something marked | It is done. Nothing opens. |
 | Several pinned runs with something marked | Depends on **More › Action button** in the app: In hand over the screen, a notification with a button per run, the newest run, or the one closest to its deadline |
-| An action is held from In hand | That action is done, whatever else is marked |
-| Nothing pinned, or nothing marked | The app opens at In hand |
+| An action is held from Inbox | That action is done, whatever else is marked |
+| Nothing pinned, or nothing marked | The app opens at Inbox |
 | The action is a link, or its words use the clipboard | The app opens to finish it |
 
 ## On Apple Watch Ultra
@@ -47,7 +47,7 @@ Choose **Do the One Thing** for the watch's Action button. It follows the same r
 
 ## When it goes wrong
 
-**The press opened the app instead.** Nothing was pinned, or the step has nothing marked. A run stops being pinned when its card is swiped off the Lock Screen, and none is pinned while Lock Screen cards are turned off for Routine Run. In hand says "Nothing is pinned, so the Action button leaves these alone" when that is the reason.
+**The press opened the app instead.** Nothing was pinned, or the step has nothing marked. A run stops being pinned when its card is swiped off the Lock Screen, and none is pinned while Lock Screen cards are turned off for Routine Run. Inbox says "Nothing is pinned, so the Action button leaves these alone" when that is the reason.
 
 **It did the wrong run.** Only pinned runs are reached. Unpin the ones you are not watching.
 

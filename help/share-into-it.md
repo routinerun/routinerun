@@ -18,7 +18,7 @@ Not what you need? Press **Describe it…** at the end of the list and say what 
 
 **On the card** shows the button as it will look. Nothing happens when you press **Add**. The button waits on the card until you press it.
 
-A button shared into a run belongs to that run, like any other change. It shows in orange and counts on the band until you choose **Keep** or **Only here**.
+A button shared into a run belongs to that run, like any other change. It shows in orange and counts on the band until you choose **Save to routine** or **This run only**.
 
 ## A value
 

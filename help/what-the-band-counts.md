@@ -24,21 +24,21 @@ A run started from **Something new…** counts exactly one thing: whether the ro
 - **A round itself**, or its own name and number. A change you make to a round is counted.
 - **Values that came with the run** when an event from somewhere else started it.
 - **What arrives in a list that stays open**, such as Inbox or To read.
-- **Anything already answered** with Keep or Only here.
+- **Anything already answered** with Save to routine or This run only.
 - **Anything, once the routine is archived.** There is nothing left to keep it into.
 
 ## Where you see it
 
 - As the band under the title bar, on the run's page, its steps' pages and its list of steps.
 - On Routines, as an orange line under the run: **3 waiting on you**.
-- Once the run has finished, in **In hand**, and in the count on its mark in the middle of the tab bar, until it is answered.
+- Once the run has finished, in **Inbox**, and in the count on its mark in the middle of the tab bar, until it is answered.
 - In the filter at the top left of Routines, as **Waiting on you**.
 
 ## Bringing it to nought
 
-Press **Review** on the band. Everything it counts is listed there, wherever in the run it is, with **Keep** and **Only here** on each. See [Keep or Only here](keep-or-only-here.md).
+Press **Review** on the band. Everything it counts is listed there, wherever in the run it is, with **Save to routine** and **This run only** on each. See [Save to routine or This run only](keep-or-only-here.md).
 
 ## When something goes wrong
 
-- **The number went up and you wrote nothing.** Some presses change the run's own settings. **Quiet this run** on a notification, for example, changes what this run says while it runs. Answer it **Only here**.
+- **The number went up and you wrote nothing.** Some presses change the run's own settings. **Quiet this run** on a notification, for example, changes what this run says while it runs. Answer it **This run only**.
 - **An old run lost its band with things still in it.** Its routine was archived. Take the routine out of the archive to answer them.

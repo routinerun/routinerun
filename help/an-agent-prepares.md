@@ -20,7 +20,7 @@ All three are on the Lock Screen and in the Dynamic Island too: **Approve** in p
 
 A step can be the agent's rather than yours: open it and turn on **Settings → Done by an agent**. When the run gets there it waits for the agent: no **Next** anywhere, **With the agent** on the card, and a clock counting up from when the agent took it. The agent moves it on when it is done. The second step of **AI prepares, I decide** is one.
 
-The agent can be the phone itself. Under **Done by an agent**, write what to make in **The phone's model does it**, such as "Write a two-line reply to {param:brief}". When the run gets there, Apple's cloud model (or the one on your phone, where the cloud one is not available) writes a version from what you wrote and the run's values, signs it **The phone's model** and brings the run to your review. **Request changes** sends it your words with its last version; **Approve** moves the run on. If it cannot answer, the run waits in **In hand** with **Retry**. Nothing goes to anybody but Apple, and Apple's cloud model keeps nothing. If you chose **Only on this phone**, only the model on your phone is asked. In a routine somebody else shares with you, such a step waits in **In hand** until you press **Retry**.
+The agent can be the phone itself. Under **Done by an agent**, write what to make in **The phone's model does it**, such as "Write a two-line reply to {param:brief}". When the run gets there, Apple's cloud model (or the one on your phone, where the cloud one is not available) writes a version from what you wrote and the run's values, signs it **The phone's model** and brings the run to your review. **Request changes** sends it your words with its last version; **Approve** moves the run on. If it cannot answer, the run waits in **Inbox** with **Retry**. Nothing goes to anybody but Apple, and Apple's cloud model keeps nothing. If you chose **Only on this phone**, only the model on your phone is asked. In a routine somebody else shares with you, such a step waits in **Inbox** until you press **Retry**.
 
 An agent can also say it is working on any other step, by writing the value **@working** with a few words, such as "Writing the draft". The run waits for it the same way, with those words on the card.
 
@@ -28,7 +28,7 @@ An agent can also say it is working on any other step, by writing the value **@w
 
 After **Approve** or **Request changes** the run says **With the agent**, counts up how long the agent has had it, and offers nothing to press but **Do it myself**. When the agent has done its part, the run moves on or comes back to the review by itself.
 
-If the agent says what went wrong, or stays quiet longer than it was given, the run shows up in **In hand** under **The agent**:
+If the agent says what went wrong, or stays quiet longer than it was given, the run shows up in **Inbox** under **The agent**:
 
 - **Retry** hands your answer to the agent once more. Nothing is ever retried by itself, because an agent started twice does the work twice.
 - **Do it myself**, a swipe on the row, takes the work back. After **Approve** the run moves on. After **Request changes** it stays on the review, for you to answer your own edit.
@@ -42,7 +42,7 @@ Your answer is written on the run as two values, **@verdict** and **@note**. Two
 - **It reads the run.** An assistant connected to Routine Run, such as Claude with the Routine Run connector, looks at the run and finds the answer there. See [Connect Claude, ChatGPT and others](https://routinerun.com/help/assistants).
 - **A button sends it.** A button on the review step marked to be pressed with **Next** is pressed with every answer, so a webhook to your agent's own address carries `{param:@verdict}` and `{param:@note}` in its body. See [Send to a service](https://routinerun.com/help/send-to-a-service).
 
-The agent answers the same way: it moves the run on, writes a note or a value, or says what went wrong by writing the value **@problem**. Its notes are signed with its name, **In hand → The agent** says what it wrote until you open the run, and when its new version is ready for your review, a notification brings it with **Approve**, **Reject** and a field for what to change.
+The agent answers the same way: it moves the run on, writes a note or a value, or says what went wrong by writing the value **@problem**. Its notes are signed with its name, **Inbox → The agent** says what it wrote until you open the run, and when its new version is ready for your review, a notification brings it with **Approve**, **Reject** and a field for what to change.
 
 ## Waking a Claude Code routine
 

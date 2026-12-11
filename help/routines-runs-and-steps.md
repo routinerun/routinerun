@@ -19,12 +19,12 @@ The same marks appear everywhere, from lists to the Lock Screen and the watch.
 A routine and each of its steps has a page, and so does a run and each of its steps. Every page says what it is, in bold, under its name: **Routine**, **Run** or **Step**. A step's page says whose step it is on the row directly below, with that routine's or that run's own mark. Tap the name to see what the marks beside it mean.
 
 - **A run's page** opens with its name and what it is for, a row to its routine, and the card of the step in hand with **Next**, **Not now…** and **Again**. Under that is every step it is walking. Tap the step's time on the card, or the first of the tabs at the foot of the page, and the step in hand fills the screen with its clock, big enough to read across the room ([the big timer](the-big-timer.md)). The other tabs switch to what the run holds and how it is set up. A routine's page is built the same way, with its steps and no step in hand, and a **Runs** tab while it has runs: what is going, then what has ended, by month.
-- **A step's page** says where the step stands, such as In hand, Done or Still to come. The rows under its name open the run, or the routine, at this step.
+- **A step's page** says where the step stands, such as Current step, Done or Still to come. The rows under its name open the run, or the routine, at this step.
 - **Press and hold** any routine, run, step or row of More to see what it holds before opening it.
 
 ## Where they live
 
-Three places in the bar at the foot. **Routines** is one page for all of it. The app's mark in the middle is **In hand**: everything waiting on you, with a count on it while something does. **More** holds Triggers, Data, History and the settings. The bar slides away while you scroll down a list and comes back when you scroll up; **More › Appearance** turns that off.
+Three places in the bar at the foot. **Routines** is one page for all of it. The app's mark in the middle is **Inbox**: everything waiting on you, with a count on it while something does. **More** holds Triggers, Data, History and the settings. The bar slides away while you scroll down a list and comes back when you scroll up; **More › Appearance** turns that off. To show just the icons, turn off **Show tab labels** in Appearance.
 
 **Routines** has two parts:
 
@@ -38,7 +38,7 @@ The capsule in a routine's row folds its runs away, and **Fold All** and **Unfol
 ## A run follows its routine
 
 - **Change the routine, and runs going now follow.**
-- **Change a step inside a run, and only that run changes.** A new name, a different length, a note or a value written there belongs to this run. It is marked orange and counted by the band at the top. See [Keep or Only here](keep-or-only-here.md). A value the step's name quotes is different: it is filled in where the name is shown, and changes nothing about the step. See [Values in a step's name](values-in-a-step.md).
+- **Change a step inside a run, and only that run changes.** A new name, a different length, a note or a value written there belongs to this run. It is marked orange and counted by the band at the top. See [Save to routine or This run only](keep-or-only-here.md). A value the step's name quotes is different: it is filled in where the name is shown, and changes nothing about the step. See [Values in a step's name](values-in-a-step.md).
 - **A run can have steps of its own.** The plus on the run's page, then **Step**, adds one **Now**, **Next** or **Last**.
 - **A finished run keeps the routine it read.** Delete the routine later, and old runs still show their steps. **Again** on one of them brings the routine back.
 
@@ -56,9 +56,9 @@ The routine's **Settings** has **Allow several at once**.
 
 The plus on Routines makes a routine: **New routine**, a name, **+ Step** for each step, then **Create**, at the top or under the steps, which keeps it and opens it. **Just start it**, beside it, starts a run from the name and keeps nothing until you say so; on an iPad it is also **Run something new…**, under **New** in the corner. Add steps as you go. At the end the band asks one question: whether it was worth keeping. **Keep it as a routine…** turns the run into a routine.
 
-## What In hand offers to start
+## What Inbox offers to start
 
-Under **Start** in In hand, a routine is offered only for a reason, and the row says which:
+Under **Start** in Inbox, a routine is offered only for a reason, and the row says which:
 
 - a start of it is due within the hour
 - what you said in its **Suggest when** holds
@@ -67,9 +67,9 @@ Under **Start** in In hand, a routine is offered only for a reason, and the row 
 - a Focus that names it is on
 - you have started it around this time on this day of the week before
 
-**Suggest when** is in the routine's **Settings**: some days, between two times, at a place, while a Focus is on, or for a while after a moment. Everything you turn on there must hold. When nothing is offered, the section is not shown; **Start a routine…** under the runs in In hand opens the whole list.
+**Suggest when** is in the routine's **Settings**: some days, between two times, at a place, while a Focus is on, or for a while after a moment. Everything you turn on there must hold. When nothing is offered, the section is not shown; **Start a routine…** under the runs in Inbox opens the whole list.
 
-!video[In hand: what is due, what comes back, what to keep.](in-hand)
+!video[Inbox: what is due, what comes back, what to keep.](in-hand)
 
 ## When something goes wrong
 

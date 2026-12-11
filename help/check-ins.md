@@ -27,9 +27,9 @@ Press **Check in**.
 
 - **Mention it**: a card on the Lock Screen and the watch, with the answers on it.
 - **Put it in the day**: each ask is an event in your calendar, with an alert. The event opens the run, where the answers are.
-- **Ask until it is done**: the next ask waits in Reminders until you tick it. Ticking it says you will answer in the app: In hand still asks which answer.
-- **Wake me**: every ask rings like an alarm, through Focus and silent mode, in the hours set in Settings → Alarm hours (a check-in can set its own). An ask outside them waits in In hand and rings when they begin. **Not yet** on the alarm stops it and puts the question off to its next ask, without opening the app. **Answer** opens the run on the step it asks about, where the question and its answers are. Answering on the watch or on a card stops the alarm too.
-- **Only in the app**: nothing is sent. In hand and the run's page say **Due**.
+- **Ask until it is done**: the next ask waits in Reminders until you tick it. Ticking it says you will answer in the app: Inbox still asks which answer.
+- **Wake me**: every ask rings like an alarm, through Focus and silent mode, in the hours set in Settings → Alarm hours (a check-in can set its own). An ask outside them waits in Inbox and rings when they begin. **Not yet** on the alarm stops it and puts the question off to its next ask, without opening the app. **Answer** opens the run on the step it asks about, where the question and its answers are. Answering on the watch or on a card stops the alarm too.
+- **Only in the app**: nothing is sent. Inbox and the run's page say **Due**.
 
 The calendar and Reminders are offered for asks an hour apart or more.
 
@@ -39,17 +39,17 @@ Set a check-in the way you like it and press **Save as a choice…** under the s
 
 ## Answering
 
-Press an answer on the card, in In hand, or on the run's page: a question that is due stands on its step's card, with its answers as the step's buttons. **Not yet** is always there too — a button on the card, and in In hand behind the ⋯ beside the question. Wherever you press it, the question hides and comes back after the whole interval, counted from that press. On **Less often** that interval is twice the last one. With **Only between**, it comes back at the first time inside those hours after that.
+Press an answer on the card, in Inbox, or on the run's page: a question that is due stands on its step's card, with its answers as the step's buttons. **Not yet** is always there too — a button on the card, and in Inbox behind the ⋯ beside the question. Wherever you press it, the question hides and comes back after the whole interval, counted from that press. On **Less often** that interval is twice the last one. With **Only between**, it comes back at the first time inside those hours after that.
 
-![A step's check-in waiting in In hand, with its answers underneath.](check-in)
+![A step's check-in waiting in Inbox, with its answers underneath.](check-in)
 
-**More often** and **Less often**, in In hand and on the run's page, halve or double the gap from now. On the watch they are the last two rows under the answers. The Lock Screen card has no room for them.
+**More often** and **Less often**, in Inbox and on the run's page, halve or double the gap from now. On the watch they are the last two rows under the answers. The Lock Screen card has no room for them.
 
 Once answered, it stops asking and says what it was answered. **Ask again** starts it over.
 
 Doing the step answers it too: **Next** or **Skip** on a step stops its check-in. Go **Back** onto that step, or undo the Next, and the question asks again as it was. An answer you pressed yourself stays answered.
 
-**Decide later**, on the Lock Screen card or under **Not now…**, is a quick one: the step stays where it is, the run moves on past it, and the question waits in In hand, with no card. Its answers are **Now** and **Skip**. Leave it unanswered and nothing is lost: at the end the run comes back for it, after everything you have done. See [Pause, Later and Last](pause-later-last.md).
+**Decide later**, on the Lock Screen card or under **Not now…**, is a quick one: the step stays where it is, the run moves on past it, and the question waits in Inbox, with no card. Its answers are **Now** and **Skip**. Leave it unanswered and nothing is lost: at the end the run comes back for it, after everything you have done. See [Pause, Later and Last](pause-later-last.md).
 
 ## Until a run comes back
 
@@ -58,7 +58,7 @@ Doing the step answers it too: **Next** or **Skip** on a step stops its check-in
 ## On the watch
 
 - A card's answers are the phone's, with **Not yet**.
-- **In hand** lists the check-ins asking, with **More often** and **Less often** under their answers, and the ones still to come under **Check-ins coming**. Open one to answer it early.
+- **Inbox** lists the check-ins asking, with **More often** and **Less often** under their answers, and the ones still to come under **Check-ins coming**. Open one to answer it early.
 - A run's ⋯ has **Check in…**: your saved choices first, then **In 1 hour**, **Tonight**, **Tomorrow**, **In 3 days** and **Next week**. **Then** above them says what it asks on after that; **Other…** is two wheels the Digital Crown turns.
 - The **Next Check-in** card comes up in the Smart Stack as a check-in is about to ask.
 
@@ -83,5 +83,5 @@ A step's own button can answer it too. **Keep asking** and **Start over**, under
 ## When something goes wrong
 
 - **It keeps asking.** **Not yet** is not an answer. Press one of the others.
-- **No card arrives.** **Reaches you** is **Only in the app**, or notifications are off for the app. Look in In hand.
+- **No card arrives.** **Reaches you** is **Only in the app**, or notifications are off for the app. Look in Inbox.
 - **Stop it without answering.** Open it and press **Stop asking**.

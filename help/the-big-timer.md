@@ -7,7 +7,7 @@ To go back to the steps, press the numbered list in the marks at the foot of the
 ## Other ways to it
 
 - **The marks at the foot.** The first of them is the big timer. While a step's time is running it is drawn as a small clock that fills as the time goes, with a hand that ticks.
-- **The card's Timer button.** Its first item is **Show it big**.
+- **The card's Timer button.** Its first item is **Open full-screen timer**.
 - **Routines.** Open the step under a run, and tap its time.
 - **The Lock Screen and the Dynamic Island.** Tap the time on the run's card, whether it counts down or, on a step with no time, counts up. The rest of the card opens the run's page, as before.
 

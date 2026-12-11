@@ -34,7 +34,7 @@ Picking one starts a run straight away. It becomes your routine only if you keep
 
 ## When a run waits
 
-Each time a run stops to wait for a check-in, a screen says who it is waiting on, when it asks and what, and the run's status says **Waiting**. **Don't show this again** turns the screen into a short bar at the foot, with **Undo**. **Again in a month** is a pause instead: the run says **Paused**, since nobody is being waited on. There is nothing to do on that run until then: a card on the Lock Screen asks when it is time, or In hand says so if the check-in only asks in the app. Answering it, pressing **Resume**, or a step's own button that moves on (**Yes, heard back**) sets the run going again. A Shortcuts automation that runs **Next Step** on a run that is Waiting does the same.
+Each time a run stops to wait for a check-in, a screen says who it is waiting on, when it asks and what, and the run's status says **Waiting**. **Don't show this again** turns the screen into a short bar at the foot, with **Undo**. **Again in a month** is a pause instead: the run says **Paused**, since nobody is being waited on. There is nothing to do on that run until then: a card on the Lock Screen asks when it is time, or Inbox says so if the check-in only asks in the app. Answering it, pressing **Resume**, or a step's own button that moves on (**Yes, heard back**) sets the run going again. A Shortcuts automation that runs **Next Step** on a run that is Waiting does the same.
 
 - **Someone else, now** keeps the routine and starts a run for the next person. One routine, a separate run for each.
 - **Keep as a routine** keeps it without starting another.
@@ -44,7 +44,7 @@ Each time a run stops to wait for a check-in, a screen says who it is waiting on
 
 **What's next?** at the top of **Routines** offers **Starter routines**, **New routine** and **Describe it…**. The same three are under **+**. Close it with **×**.
 
-Something not right, or an idea? **Write to us** is at the end of a starter's run and in its **⋯**, at the foot of **In hand**, and in **More**. It opens Mail with what you wrote; nothing is sent until you press Send.
+Something not right, or an idea? **Write to us** is at the end of a starter's run and in its **⋯**, at the foot of **Inbox**, and in **More**. It opens Mail with what you wrote; nothing is sent until you press Send.
 
 ## Walking it
 
@@ -56,14 +56,14 @@ Something not right, or an idea? **Write to us** is at the end of a starter's ru
 
 Next is also on the Lock Screen card, in the Dynamic Island and on the watch. If you leave the run's page, the run is under its routine in **Routines**.
 
-A note you write on the run belongs to this run only, and an orange band at the top counts it. See [Keep or Only here](keep-or-only-here.md).
+A note you write on the run belongs to this run only, and an orange band at the top counts it. See [Save to routine or This run only](keep-or-only-here.md).
 
 ## When it ends
 
 The first time a real run finishes, a screen says what you did and how long it took.
 
 - **Do this again?** For a run you started without a routine: **Keep as a routine** puts it in Routines; **Only once** leaves it as this run.
-- **Keep these changes for next time?** Shown when you changed something on the way: renamed a step, added one. **Keep** updates the routine, so the next run starts that way. **Only here** leaves the routine as it was. Notes and values stay with this run either way. See [Keep or Only here](keep-or-only-here.md).
+- **Save these changes to your routine?** Shown when you changed something on the way: renamed a step, added one. **Save to routine** updates the routine, so the next run starts that way. **This run only** leaves the routine as it was. Notes and values stay with this run either way. See [Save to routine or This run only](keep-or-only-here.md).
 - **Write your own with AI**, and whether the app may send you notifications, so a routine with a time can come and find you.
 
 **Done** closes it, and the routine stays in **Routines** for next time.
@@ -72,7 +72,7 @@ The first time a real run finishes, a screen says what you did and how long it t
 
 - Open the routine and press **Start…** at the foot of its page.
 - Or swipe or hold its row in **Routines**, then **Start…**.
-- Or press **Start a routine…** in **In hand**.
+- Or press **Start a routine…** in **Inbox**.
 
 See [Routines, runs and steps](routines-runs-and-steps.md).
 

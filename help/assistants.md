@@ -59,7 +59,7 @@ A friend, a coach or we can help with a routine without seeing anything else of 
 
 1. They add `https://api.routinerun.com/mcp` to their own assistant, as above, and sign in. The page shows a code. They send you the code.
 2. On your iPhone: **More › Events from elsewhere › Connections**, **Add a connection…**, **Somebody helping you**. Choose the routine, say who it is, type the code, and **Connect**.
-3. They ask their assistant for the change. It arrives as a notification under their name and waits in **In hand**, where **Save** writes it and **Drop** lets it go.
+3. They ask their assistant for the change. It arrives as a notification under their name and waits in **Inbox**, where **Save** writes it and **Drop** lets it go.
 
 They cannot read your other routines, your runs or your notes, and cannot start or move a run, publish or comment. Your phone refuses all of that whatever their assistant asks. A change they suggest is never saved without you, even if you set your own assistant to save without asking. Remove the connection and they are signed out at once. To let them help with a second routine, connect them again and choose it.
 
@@ -77,15 +77,15 @@ They cannot read your other routines, your runs or your notes, and cannot start 
 
 Claude and ChatGPT also list ready-made requests from Routine Run — **Write me a routine**, **Review my week**, **Plan tomorrow**, **A checklist for right now**, **Tidy a routine**, **Where am I?** — in the menu where they keep prompts. **Write me a routine** asks what it is for, looks for one of yours or a ready one that is close, asks at most three questions about a time you have to keep or what you already have, and sends the routine to your phone to look over. The public address offers it too, and there it ends with a link that opens the routine in the app.
 
-A new routine or a change arrives as a notification, and waits under **Suggested** in **In hand** until you answer it. Tap either and the app shows it the way it would be saved; nothing is written until you press **Save**, and **Drop** in In hand lets it go.
+A new routine or a change arrives as a notification, and waits under **Suggested** in **Inbox** until you answer it. Tap either and the app shows it the way it would be saved; nothing is written until you press **Save**, and **Drop** in Inbox lets it go.
 
-A routine an assistant wants to publish at `routinerun.com/c/<code>` asks you first, whatever the assistant was told (from 1.5). It waits under **Suggested** in **In hand**; **Publish…** opens exactly what would be public: the name and description, each step's name, words and minutes, and every button's link, number, address or words to copy. If it would replace a code the assistant published before, it says which. Nothing goes up until you press **Publish** there, and **Drop** says no. The assistant then has the code. Ask it to take the code down, or write to support with it.
+A routine an assistant wants to publish at `routinerun.com/c/<code>` asks you first, whatever the assistant was told (from 1.5). It waits under **Suggested** in **Inbox**; **Publish…** opens exactly what would be public: the name and description, each step's name, words and minutes, and every button's link, number, address or words to copy. If it would replace a code the assistant published before, it says which. Nothing goes up until you press **Publish** there, and **Drop** says no. The assistant then has the code. Ask it to take the code down, or write to support with it.
 
 An assistant can leave a note on a step of a run that has not come up yet (from 1.5): ask it to check the forecast each morning and say so on **Get ready for the walk**, and you are told on the Lock Screen when the run gets to that step, not when it wrote it. The note stays on the step, with the assistant's name, like any note.
 
 An assistant can also leave a **comment** on a routine you share with people, on one of its steps or on a run of it (from 1.5), when you ask it to say something to them. It is signed with your name and marked with the assistant's name as your Connections page shows it, so nobody takes its words for yours. It waits under **Suggested** for **Post** unless you turned on **Save without asking** for that assistant. It cannot read comments: what the people you share with write in comments never reaches an assistant.
 
-**Ask before starting**, on the same page, makes every run it starts or plans wait in **In hand** for **Start**, and its notification opens In hand. Without it a run begins at once — Stop undoes it — but you can still say "ask me first" in the chat, and that one run waits.
+**Ask before starting**, on the same page, makes every run it starts or plans wait in **Inbox** for **Start**, and its notification opens Inbox. Without it a run begins at once — Stop undoes it — but you can still say "ask me first" in the chat, and that one run waits.
 
 An assistant does not see a run's notes and values unless you turn on **Read notes and values** on its page in **More › Events from elsewhere › Connections**.
 

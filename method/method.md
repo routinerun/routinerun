@@ -9,6 +9,10 @@ order, the timing and what happened last time. You do the steps, make the decisi
 after each run say what the routine should keep. Run by run, the routine becomes what the
 work actually is.
 
+**What is the Routine Run method?** Start with the steps you already do and improve them as
+you go. If five minutes of stretching worked better this morning, choose *Save to routine* after your
+run. The next run starts with five minutes.
+
 A checklist is classical music: a score, played as written, the same every time. Routine Run
 is jazz: a tune everybody knows, played the way today needs, and what worked tonight can join
 the tune. *Let your flow fly.*
@@ -23,7 +27,7 @@ it is a study of this app.
 
 1. [The machine holds, you decide.](#the-machine-holds) Hand over the remembering, keep the deciding.
 2. [One routine, many runs.](#one-routine-many-runs) The way it is done, and each time it was done, are two things.
-3. [Built by running.](#built-by-running) Each run tries the routine; Keep and Only here decide what the next run starts with.
+3. [Built by running.](#built-by-running) Each run tries the routine; *Save to routine* and *This run only* decide what the next run starts with.
 4. [Each run takes its own path.](#runs-take-their-own-path) The routine gives a default order; a run takes the order today allows.
 5. [Kept once, reaches every run.](#kept-once-reaches-every-run) A kept change reaches every run still going, for the steps it has not reached yet.
 6. [Only what is going.](#only-what-is-going) About four things fit in mind, so only what is active is in sight.
@@ -110,9 +114,9 @@ improvements, made by the person doing the work, every time through: kaizen, for
 routine.
 
 **For example.** The first "Morning" is not the twelve steps of an ideal morning but the three
-already done every day: kettle, shower, keys. A stretch joins them later. One morning it is cut to five minutes: Only
-here, the day was short. The next it is cut again: Keep, five was enough. After an incident, a new step,
-"check the queue depth before restarting", gets Keep.
+already done every day: kettle, shower, keys. A stretch joins them later. One morning it is cut to five minutes: *This run only*,
+the day was short. The next it is cut again: *Save to routine*, five was enough. After an incident, a new step,
+"check the queue depth before restarting", gets *Save to routine*.
 
 **One step first; split it when a part needs a life of its own.** Something new starts as a
 single step, and what it needs goes into that step as a list: "Pack for the trip", with the
@@ -125,11 +129,11 @@ when it no longer needs spelling out.
 
 **In the app**
 - Anything can be changed for this run: a step's words, its duration, a new step, a note.
-- Each change is marked orange and counted in the band at the top. Keep carries it up to the
-  routine. Only here says it belonged to today, and the mark goes grey.
+- Each change is marked orange and counted in the band at the top. *Save to routine* carries it
+  up to the routine. *This run only* says it belonged to today, and the mark goes grey.
 - One screen lists every unanswered change, so the count can always reach nought.
 - A step holds a description, where such a list lives, and notes, values and links beside it.
-  A part becomes its own step as a change in a run, answered Keep like any other.
+  A part becomes its own step as a change in a run, answered *Save to routine* like any other.
 
 **What the research says**
 - A four-year field study found routines change through people's reflections on earlier
@@ -180,7 +184,7 @@ picks it up, for the steps it has not reached yet. What a run has already done, 
 itself, is never rewritten.
 
 **For example.** On one deal a realtor learns the county's inspectors want the permit history
-in advance, adds a step to send it, and answers Keep. The other deals not yet at inspection now
+in advance, adds a step to send it, and chooses *Save to routine*. The other deals not yet at inspection now
 have the step. The ones past it are left alone.
 
 **In the app**
@@ -215,7 +219,7 @@ other two are swiped off the Lock Screen. They keep their place and come back wh
 - A going run sits on the Lock Screen and in the Dynamic Island as a Live Activity. The system
   shows only a few at a time.
 - The bar at the foot of the app answers one question: what is going.
-- An Inbox waiting for more leaves the bar until something arrives.
+- A Saved for later waiting for more leaves the bar until something arrives.
 
 **What the research says**
 - Adults hold about four chunks in the focus of attention, not seven or nine
@@ -457,13 +461,13 @@ time set aside, what was caught gets sorted. Mixing the two means deciding badly
 pavement, or not catching things at all.
 
 **For example.** Walking to a meeting, you hear of an article and a supplier. Each goes to
-Inbox with one tap. On Sunday evening the Inbox run is walked like any other, one item at a
+Saved for later with one tap. On Sunday evening the Saved for later run is walked like any other, one item at a
 time.
 
 **In the app**
-- A routine can stay open: out of steps, it waits for more. Inbox, To read and To watch come
+- A routine can stay open: out of steps, it waits for more. Saved for later, To read and To watch come
   this way, and whatever is sent to them from the share sheet or the wrist lands as a step.
-- What arrives is answered Only here as it arrives, and the list can say once a day how much
+- What arrives is answered *This run only* as it arrives, and the list can say once a day how much
   is waiting.
 
 **What the research says**
@@ -521,7 +525,8 @@ home comes first.
 **In the app**
 - The routine is the tune. Each run is how it is played today: steps moved with Later and
   At the end, changed or added for this run.
-- What was played well can join the tune with Keep. What was only today's gets Only here.
+- What was played well can join the tune with *Save to routine*.
+  What was only today's gets *This run only*.
 
 **What the research says**
 - Organisation researchers treat improvisation as a matter of degree, never as the absence of
@@ -583,7 +588,7 @@ whose mornings run on the same twelve steps, and who would rather give the atten
 **In the app**
 - Not a planner that lays out your day. It adds to the calendar and Reminders you already use,
   and does what they cannot: the walk from one thing to the next, which none of them holds.
-- A new habit starts as a routine of one step. A run can add the next one, answered Keep, until
+- A new habit starts as a routine of one step. A run can add the next one, answered *Save to routine*, until
   the routine is the whole habit ([3](#built-by-running)).
 - Not a habit tracker. A skipped step is information, not a broken chain.
 - Not an autopilot. It asks before what cannot be undone.
@@ -622,7 +627,7 @@ runbook for an incident that comes twice a year stays fully spelled out.
 **In the app**
 - To habit: start a routine with one or two steps you can do, and add the next once the first
   is done without thinking. Cut a step down to its name, move its details into a note, or fold several steps
-  into one. Keep writes that into the routine. In a run's list, done steps fold into one row.
+  into one. *Save to routine* writes that into the routine. In a run's list, done steps fold into one row.
 - To the machine: a step's action is set off Only when I press it, or When the run arrives. A
   step's timer can Move on by itself when it runs out.
 - Every run records what was done and what was skipped.

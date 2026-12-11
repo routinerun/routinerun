@@ -2,6 +2,8 @@
 
 An app cannot turn on a Focus of your iPhone's by itself. A shortcut can, so a step that turns one on runs a free shortcut of ours, **Focus On via Routine Run**. You add it once, and every routine can use it.
 
+Try it in the [50-minute deep work routine](https://routinerun.com/routines/into-deep-work), which turns on Do Not Disturb before you start the timer.
+
 ## Add the shortcut
 
 1. Open [Focus On via Routine Run](https://www.icloud.com/shortcuts/9d90d53c43dd4c6c9d1e76ab86ae7407) on your iPhone. It opens in Shortcuts.

@@ -32,7 +32,7 @@ When a run starts, it writes the rounds out as separate steps, named like "Stret
 
 A step can carry the same as a button: **Another round**, among what a button can do to this run. Pressed, it writes the next round and takes the run to its first step. **Then** decides what happens after: **Go on now**, or put the run down until a moment, such as the same time tomorrow. **A chapter at a time** ends every chapter with two of these, **Tomorrow** and **Another now**, and calls its rounds chapters: "Read · chapter 3".
 
-Change a step on the routine, and every round made from it follows. Change one round inside a run, say 26 minutes instead of 25, and the band counts it. **Keep** writes it into the step the rounds come from. See [Keep or Only here](keep-or-only-here.md).
+Change a step on the routine, and every round made from it follows. Change one round inside a run, say 26 minutes instead of 25, and the band counts it. **Save to routine** writes it into the step the rounds come from. See [Save to routine or This run only](keep-or-only-here.md).
 
 !video[Five sets, counted for you.](five-sets)
 

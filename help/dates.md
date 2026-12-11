@@ -15,9 +15,9 @@ Each of those lists your dates, and **New date…** makes one without leaving th
 
 ## When the day is not known yet
 
-Choose **Not known yet** under the name and count things from the date all the same. Nothing counted from it has a moment until then: no card, no deadline, no planned start, and the run's page says it waits for the day. When you set the day, all of it is armed at once. Anything the day puts in the past is not done late by itself: In hand asks under **A date moved**, and a planned run that is already due starts.
+Choose **Not known yet** under the name and count things from the date all the same. Nothing counted from it has a moment until then: no card, no deadline, no planned start, and the run's page says it waits for the day. When you set the day, all of it is armed at once. Anything the day puts in the past is not done late by itself: Inbox asks under **A date moved**, and a planned run that is already due starts.
 
-So that the day is not forgotten, the date asks for it, the way a check-in does. Every week at 9:00 unless you say otherwise, and only while anything is still counted from it, **In hand** lists it under **No day yet**, and the count on In hand's mark includes it. The row has **Set the day…** and **Not yet**, which asks again a whole interval later, and its **⋯** changes how often, stops it asking, or archives the date. Under the rows, **Dates with no day** opens every one of them, asking or not, so a day you learn before it asks can be set at once.
+So that the day is not forgotten, the date asks for it, the way a check-in does. Every week at 9:00 unless you say otherwise, and only while anything is still counted from it, **Inbox** lists it under **No day yet**, and the count on Inbox's mark includes it. The row has **Set the day…** and **Not yet**, which asks again a whole interval later, and its **⋯** changes how often, stops it asking, or archives the date. Under the rows, **Dates with no day** opens every one of them, asking or not, so a day you learn before it asks can be set at once.
 
 On the date, **Ask for the day** turns this off, and **Asks** takes any rhythm a check-in can: so many minutes, hours or days, the first two only between some hours if you like. **A card as well** puts it on the Lock Screen at the same moments. Setting the day is the answer: the question stops by itself.
 
@@ -40,11 +40,11 @@ What marks it is listed on the date under **What marks it**, and **Add what mark
 
 Each is a trigger kept under **Triggers**, with the action **Mark a date**. A step of a routine can carry the same action, so reaching **Home** on the walk marks it.
 
-Anything else that happens can mark it through Shortcuts: make an automation for an NFC tag by the door, CarPlay, a Wi-Fi network or an alarm, give it the action **Mark a Date**, and set it to run without asking. **Add a Date** makes one from Shortcuts or Siri.
+Anything else that happens can mark it through Shortcuts: make an automation for an NFC tag by the door, CarPlay, a Wi-Fi network or an alarm, give it the action **Mark a Date**, and set it to run without asking (how, on iOS 26 and 27: [Actions in Shortcuts](actions-in-shortcuts.md)). **Add a Date** makes one from Shortcuts or Siri.
 
-**It happened now** on the date, **Now** on its row in **In hand** under **Moments**, or a swipe on **Dates** marks it by hand. **New moment that happens…** in In hand makes one.
+**It happened now** on the date, **Now** on its row in **Inbox** under **Moments**, or a swipe on **Dates** marks it by hand. **New moment that happens…** in Inbox makes one.
 
-If the phone hears of it late, for example a place reached with no helper shortcut and the app opened an hour later, it is marked at the time it really happened. What was counted after it and has already gone by is asked about in In hand rather than done late.
+If the phone hears of it late, for example a place reached with no helper shortcut and the app opened an hour later, it is marked at the time it really happened. What was counted after it and has already gone by is asked about in Inbox rather than done late.
 
 ## A button that sets a date
 
@@ -72,11 +72,11 @@ The moment often comes with the phone in a bag or at home. On the watch, **In ha
 
 The **Moment** complication puts one moment on the watch face and opens it with one tap. Siri and Shortcuts on the watch have **Mark a Date** and **Add a Date** too.
 
-The time is the time you pressed, not the time the phone heard. If the phone is out of reach, the press waits on the watch and reaches the phone when they are back in touch. Whatever was counted after the moment and has already gone by is asked about in In hand rather than done late.
+The time is the time you pressed, not the time the phone heard. If the phone is out of reach, the press waits on the watch and reaches the phone when they are back in touch. Whatever was counted after the moment and has already gone by is asked about in Inbox rather than done late.
 
 ## When a date stops mattering
 
-Archive it: swipe it on **Dates**, press **Archive** at the foot of the date, or use the row's **⋯** in In hand. An archived date asks nothing, leaves In hand and leaves the list on **Dates**; **Show Archived** in the filter brings the archived ones back into view. Whatever is counted from it keeps waiting, and **Take out** brings it back as it was.
+Archive it: swipe it on **Dates**, press **Archive** at the foot of the date, or use the row's **⋯** in Inbox. An archived date asks nothing, leaves Inbox and leaves the list on **Dates**; **Show Archived** in the filter brings the archived ones back into view. Whatever is counted from it keeps waiting, and **Take out** brings it back as it was.
 
 ## Moving the date
 
@@ -86,7 +86,7 @@ To put a date off, press **A day later**, **A week later**, **A month later** or
 
 The search field at the top of **Dates** finds one by name. The filter beside it narrows the list to the ones with **No day yet**, **With a day** or that **Happens**, and by when they fall: gone by, in the next 7 or 30 days, or further off.
 
-A trigger comes once for each date. If it has already come and you then move the date, it does not come again. If the move puts it in the past before it came, it does not start late by itself: **In hand** shows it under **A date moved**, with **Start** and a swipe to **Skip**.
+A trigger comes once for each date. If it has already come and you then move the date, it does not come again. If the move puts it in the past before it came, it does not start late by itself: **Inbox** shows it under **A date moved**, with **Start** and a swipe to **Skip**.
 
 !video[Steps counted back from the day you leave.](leaving-dates)
 
@@ -94,9 +94,9 @@ A trigger comes once for each date. If it has already come and you then move the
 
 A run counted from the date moves with it: its steps' times, a step put off and the moment it comes back. A time that had already passed and that the move puts ahead again is owed again, alarm and all.
 
-Some steps only count so close to their date: a vet's certificate issued in the ten days before a flight, a test taken in the three days before an appointment. On the step, **Settings → By a time → Counts only within** says how close. If the step is done earlier than that, or the date moves and leaves a step already done outside it, **In hand** asks under **A date moved**, and so do the run's page and the step's page: **Do it again** brings the step back into the run, and a swipe to **Still good** says it counts. It is asked again only if the date moves again.
+Some steps only count so close to their date: a vet's certificate issued in the ten days before a flight, a test taken in the three days before an appointment. On the step, **Settings → By a time → Counts only within** says how close. If the step is done earlier than that, or the date moves and leaves a step already done outside it, **Inbox** asks under **A date moved**, and so do the run's page and the step's page: **Do it again** brings the step back into the run, and a swipe to **Still good** says it counts. It is asked again only if the date moves again.
 
-If the run was started from the date — planned from it, or started by a trigger counted from it — and the date then slips later, the run began before it would begin now. In hand asks under **A date moved**: **Until then** puts the run down until its new start, with everything it has gathered, and it comes back on its own. Swipe for **Keep going** to leave it as it is. Nothing restarts. If the slip is small enough that the new start has already passed too, nothing is asked.
+If the run was started from the date — planned from it, or started by a trigger counted from it — and the date then slips later, the run began before it would begin now. Inbox asks under **A date moved**: **Until then** puts the run down until its new start, with everything it has gathered, and it comes back on its own. Swipe for **Keep going** to leave it as it is. Nothing restarts. If the slip is small enough that the new start has already passed too, nothing is asked.
 
 ## Linking a date to your calendar
 
@@ -106,7 +106,7 @@ Linking needs full access to Calendar or Reminders. Nothing fires from the event
 
 ## When steps are already late
 
-**In hand → Time passed** has **Move all…** for a run with several late steps. **Count them from a date…** keeps each step's time, now counted from the date you pick. From then on, moving that date moves all of them. See [Not now and Pause](pause-later-last.md).
+**Inbox → Time passed** has **Move all…** for a run with several late steps. **Count them from a date…** keeps each step's time, now counted from the date you pick. From then on, moving that date moves all of them. See [Not now and Pause](pause-later-last.md).
 
 ## Sharing and assistants
 

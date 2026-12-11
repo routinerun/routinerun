@@ -1,0 +1,32 @@
+{
+  "catalogue" : {
+    "dependsOn" : [
+
+    ],
+    "firstShelf" : false,
+    "group" : "home",
+    "licence" : "CC-BY-4.0",
+    "number" : 12,
+    "order" : 12,
+    "release" : 4,
+    "shortcuts" : [
+
+    ],
+    "slug" : "saved-for-later",
+    "startsByItself" : false,
+    "web" : "https://routinerun.com/r?w=1&d=lVE9T8MwEP0rJ89RBsYwMSEGPkRHxOA2l8aS4wvnc0NU9b_znC6oTCxO7Ht-Xz67g0Qp6jp3VF5d43rOBw2zBUk4fEirjSEdyYR69pGWYCNFb6wNZU5Gg8pENjLl0WtdmY1Cop0fvIaGnn2IJEo-rSTA4W-eOzqMIpnpXYqFhG9JTWWp907c04Abm0pLj4KBSjmOFIyWilml0AgceZpCKsb3dZT4BPZDBG9uoNdveB8sX29hFzLxNNvaImjyEyPhjR4GevUES667a1w2v-bXmbEzLVwPeM6u-zj_7Qo66MC2FVqedlsp-2ImqaNZOWf4aP4R_8nIq4YTg64yVnWkGzBELGBqaGjVoHiolt42kRf-vi3LNHDtpIbP67SXCNP5q8Bhi7ZayMjS9rIkACxY3Oph9FifdwiajQRmazp3-fxFYurXdigxussP"
+  },
+  "colour" : "grey",
+  "description" : "Anything to deal with later, sent from the share sheet in Safari, Mail or any other app: choose Routine Run, then Saved for later. Go through it when you have a minute; it never closes, and it waits when it is empty.",
+  "name" : "Saved for later",
+  "routineRun" : 2,
+  "staysOpen" : true,
+  "steps" : [
+    {
+      "description" : "Anywhere there is a Share button: press it, choose Routine Run, then Saved for later. It arrives as a step, after whatever is waiting. Press Next when you have tried it.",
+      "symbol" : "square.and.arrow.down",
+      "title" : "Send the first one here"
+    }
+  ],
+  "symbol" : "tray.full"
+}

@@ -17,7 +17,7 @@ Most actions have a **Run** field. Left empty, the action works on the run you s
 | Next Step | Moves to the next step. If the step is not finished, it says why and stays |
 | Repeat | Goes round the step you are on again: its actions run and its timer starts over. Not on a paused run |
 | Put the Step Off | Moves the step later, or last |
-| Decide Later | Leaves the step in hand where it is and moves the run on past it, with a question about it in In hand. The run comes back to it at the end |
+| Decide Later | Leaves the step in hand where it is and moves the run on past it, with a question about it in Inbox. The run comes back to it at the end |
 | Pause the Run, Resume the Run | Pauses the run where it stands, or picks it up again |
 | Come Back To It | Puts the run down for some minutes, then brings it back |
 | Not Any More | Brings a put-down run back now |
@@ -43,6 +43,23 @@ Most actions have a **Run** field. Left empty, the action works on the run you s
 | Tag | Puts a tag on a run or a routine, or takes one off |
 | Set Value, Get Value | Writes or reads a value on a run, a step or a routine |
 | Open Routine Run | Opens the app at a screen or a run |
+
+## Starting a routine from an automation
+
+An automation starts a routine when something happens: an alarm stops, you arrive somewhere, the phone joins CarPlay or touches an NFC tag.
+
+**On iOS 27**
+1. In Shortcuts, open **Library**, then **Automation**, and tap **+**.
+2. Tap **Edit**, then the **Automation** category, and choose the trigger: an **Alarm** set to **Is Stopped**, **Arrive** under Location, and so on.
+3. Open the trigger's arrow and leave **Automation** on. Turn **Notify** off if you do not want a banner each time.
+4. Search for **Routine Run**, add **Start Routine** and pick the routine.
+
+**On iOS 26**
+1. In Shortcuts, tap **Automation**, then **+**.
+2. Choose the trigger and its options, then **Run Immediately**, turn **Notify When Run** off, and tap **Next**.
+3. Tap **New Blank Automation**, then **Add Action**, search for **Routine Run** and add **Start Routine**.
+
+The same works for any action above: **Next Step** on a tag by the door, **Mark a Date** on an alarm (see [Dates](dates.md)).
 
 The actions that write and change routines are on [Siri and the Shortcuts app](siri-and-shortcuts.md).
 

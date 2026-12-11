@@ -23,7 +23,7 @@ Tap anywhere else and the app opens on that run. Press and hold the Dynamic Isla
 | Resume | On a paused run, in place of Next, with Again and Decide later gone |
 | Again, as a new run | On the card a finished run leaves for a few minutes |
 
-**Decide later** leaves the step where it is, moves the run on past it, and puts a question about it in In hand: **Now** or **Skip**. Unanswered, the run comes back for it at the end. See [Pause, Later and Last](pause-later-last.md).
+**Decide later** leaves the step where it is, moves the run on past it, and puts a question about it in Inbox: **Now** or **Skip**. Unanswered, the run comes back for it at the end. See [Pause, Later and Last](pause-later-last.md).
 
 Back and Stop are never on a card. Stop is on the run's page.
 
@@ -33,7 +33,7 @@ Open the routine, then **Settings**. Under **Live Activity**, switch **Next**, *
 
 Turn Next off for a step that something else finishes, such as a shortcut writing a value.
 
-The step's buttons come in the order they are written. To change it, open the step's page and drag a button in **Buttons**, under **Group by**: **By kind**. Or hold a button, there, under **Waiting first** or on the run's card, and press **Arrange buttons…**. On a run the order is that run's own, and **Keep** writes it into the routine.
+The step's buttons come in the order they are written. To change it, open the step's page and drag a button in **Buttons**, under **Group by**: **By kind**. Or hold a button, there, under **Waiting first** or on the run's card, and press **Arrange buttons…**. On a run the order is that run's own, and **Save to routine** writes it into the routine.
 
 A red button was marked to think about first. A small badge means the [Action button](action-button.md) may do it too.
 

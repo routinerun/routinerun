@@ -41,7 +41,7 @@ usual order; the run follows the day. Where the order really matters, the routin
 **6. Put it off, don't drop it.** Can't do a step now? Move it one step on, to the end, to a
 time or to a place. Or **Decide later**, and sort it out when you have a minute.
 
-**7. Catch now, sort later.** On the go, one tap sends a thought to **Inbox**. Twenty quiet
+**7. Catch now, sort later.** On the go, one tap sends a thought to **Saved for later**. Twenty quiet
 minutes on Sunday, and the inbox becomes steps in the right routines.
 
 **8. When there is no date, it asks.** "Has the parcel arrived?" every few hours, until you say

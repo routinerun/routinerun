@@ -76,7 +76,7 @@ plan lives in the tools that already hold your day, and the run is what walks th
 **12 and 13. Put off; on the go and time set aside.** Getting Things Done is the method behind
 this pair: capture, then clarify at a review. Email apps snooze; task managers defer to a
 date. Here a step can be put off one place, to the end, to a time, to a place, or with the
-deciding left for later, and an Inbox is a routine that stays open.
+deciding left for later, and Saved for later is a routine that stays open.
 
 **14. Filter what arrives.** Apple's Focus is the mechanism, and any app can join it. The
 method uses it to let the run through while holding the rest.
