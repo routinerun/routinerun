@@ -24,7 +24,7 @@ A routine and each of its steps has a page, and so does a run and each of its st
 
 ## Where they live
 
-Three places in the bar at the foot. **Routines** is one page for all of it. The app's mark in the middle is **Inbox**: everything waiting on you, with a count on it while something does. **More** holds Triggers, Data, History and the settings. The bar slides away while you scroll down a list and comes back when you scroll up; **More › Appearance** turns that off. To show just the icons, turn off **Show tab labels** in Appearance.
+Three places in the bar at the foot. **Routines** is one page for all of it. The app's mark in the middle is **Inbox** (In hand before 1.7): everything waiting on you, with a count on it while something does. **More** holds Triggers, Data, History and the settings. The bar slides away while you scroll down a list and comes back when you scroll up; **More › Appearance** turns that off. To show just the icons, turn off **Show tab labels** in Appearance.
 
 **Routines** has two parts:
 

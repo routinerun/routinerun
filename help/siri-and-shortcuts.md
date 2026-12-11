@@ -22,7 +22,7 @@ misses; on the watch, say it exactly as written.
 | Add a step to a routine that stays open, like To read | "Add to To read in Routine Run", "Routine Run add to To read", "Add a step in Routine Run" | — |
 | Have a routine written from a sentence | "Write a routine in Routine Run", "Routine Run write me a routine", "Make a routine in Routine Run" | — |
 | Hear what is coming today | "What's coming in Routine Run", "Routine Run what's coming", "What have I got in Routine Run" | — |
-| Hear where you are and what to press next, then see your Inbox | "What do I do here in Routine Run", "Help me in Routine Run", "Where am I in Routine Run", "What's in my inbox in Routine Run", "Open my inbox in Routine Run", "What's waiting in Routine Run", "Show me Routine Run" | — |
+| Hear where you are and what to press next, then see your Inbox (In hand before 1.7) | "What do I do here in Routine Run", "Help me in Routine Run", "Where am I in Routine Run", "What's in my inbox in Routine Run", "Open my inbox in Routine Run", "What's waiting in Routine Run", "Show me Routine Run" | — |
 | Stop the run going | "Stop my run in Routine Run", "Routine Run stop this", "End my run in Routine Run" | — |
 | Press the one thing, as the Action button does | "Routine Run do it", "Do the one thing in Routine Run", "Do what's marked in Routine Run" | "Routine Run do it" |
 

@@ -15,7 +15,7 @@ Each of those lists your dates, and **New date…** makes one without leaving th
 
 ## When the day is not known yet
 
-Choose **Not known yet** under the name and count things from the date all the same. Nothing counted from it has a moment until then: no card, no deadline, no planned start, and the run's page says it waits for the day. When you set the day, all of it is armed at once. Anything the day puts in the past is not done late by itself: Inbox asks under **A date moved**, and a planned run that is already due starts.
+Choose **Not known yet** under the name and count things from the date all the same. Nothing counted from it has a moment until then: no card, no deadline, no planned start, and the run's page says it waits for the day. When you set the day, all of it is armed at once. Anything the day puts in the past is not done late by itself: Inbox (In hand before 1.7) asks under **A date moved**, and a planned run that is already due starts.
 
 So that the day is not forgotten, the date asks for it, the way a check-in does. Every week at 9:00 unless you say otherwise, and only while anything is still counted from it, **Inbox** lists it under **No day yet**, and the count on Inbox's mark includes it. The row has **Set the day…** and **Not yet**, which asks again a whole interval later, and its **⋯** changes how often, stops it asking, or archives the date. Under the rows, **Dates with no day** opens every one of them, asking or not, so a day you learn before it asks can be set at once.
 

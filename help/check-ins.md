@@ -27,7 +27,7 @@ Press **Check in**.
 
 - **Mention it**: a card on the Lock Screen and the watch, with the answers on it.
 - **Put it in the day**: each ask is an event in your calendar, with an alert. The event opens the run, where the answers are.
-- **Ask until it is done**: the next ask waits in Reminders until you tick it. Ticking it says you will answer in the app: Inbox still asks which answer.
+- **Ask until it is done**: the next ask waits in Reminders until you tick it. Ticking it says you will answer in the app: Inbox (In hand before 1.7) still asks which answer.
 - **Wake me**: every ask rings like an alarm, through Focus and silent mode, in the hours set in Settings → Alarm hours (a check-in can set its own). An ask outside them waits in Inbox and rings when they begin. **Not yet** on the alarm stops it and puts the question off to its next ask, without opening the app. **Answer** opens the run on the step it asks about, where the question and its answers are. Answering on the watch or on a card stops the alarm too.
 - **Only in the app**: nothing is sent. Inbox and the run's page say **Due**.
 

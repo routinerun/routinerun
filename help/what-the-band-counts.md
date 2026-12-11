@@ -23,7 +23,7 @@ A run started from **Something new…** counts exactly one thing: whether the ro
 - **A step taken out with Not in this run.** That already is an answer about today.
 - **A round itself**, or its own name and number. A change you make to a round is counted.
 - **Values that came with the run** when an event from somewhere else started it.
-- **What arrives in a list that stays open**, such as Inbox or To read.
+- **What arrives in a list that stays open**, such as Inbox (In hand before 1.7) or To read.
 - **Anything already answered** with Save to routine or This run only.
 - **Anything, once the routine is archived.** There is nothing left to keep it into.
 

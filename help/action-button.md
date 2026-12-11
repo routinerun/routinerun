@@ -6,7 +6,7 @@ The button on the side of an iPhone 15 Pro or later can do one of two things for
 
 In the Settings app: **Action Button › Controls**. Tap the control's name, then find **Open Inbox** under Routine Run.
 
-One press opens Inbox: what is going, what comes back, and what to start. It never does anything by itself.
+One press opens Inbox (In hand before 1.7): what is going, what comes back, and what to start. It never does anything by itself.
 
 ## Do the one thing
 

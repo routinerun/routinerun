@@ -10,7 +10,7 @@ It is on the left of the step's card. About the step:
 |---|---|
 | Later | One place further down. The run moves on. |
 | At the end | After everything else still to come. |
-| Decide later | Stays where it is, with a question about it in Inbox. The run moves on and comes back to it at the end. |
+| Decide later | Stays where it is, with a question about it in Inbox (In hand before 1.7). The run moves on and comes back to it at the end. |
 | Come back to it… | To the end, and back at a moment or place you name. |
 | Check in on this step… | To the end, asking until you answer. See [Check-ins](check-ins.md). |
 | Skip | Goes round it, and the record says so. |

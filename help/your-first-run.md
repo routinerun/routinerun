@@ -34,7 +34,7 @@ Picking one starts a run straight away. It becomes your routine only if you keep
 
 ## When a run waits
 
-Each time a run stops to wait for a check-in, a screen says who it is waiting on, when it asks and what, and the run's status says **Waiting**. **Don't show this again** turns the screen into a short bar at the foot, with **Undo**. **Again in a month** is a pause instead: the run says **Paused**, since nobody is being waited on. There is nothing to do on that run until then: a card on the Lock Screen asks when it is time, or Inbox says so if the check-in only asks in the app. Answering it, pressing **Resume**, or a step's own button that moves on (**Yes, heard back**) sets the run going again. A Shortcuts automation that runs **Next Step** on a run that is Waiting does the same.
+Each time a run stops to wait for a check-in, a screen says who it is waiting on, when it asks and what, and the run's status says **Waiting**. **Don't show this again** turns the screen into a short bar at the foot, with **Undo**. **Again in a month** is a pause instead: the run says **Paused**, since nobody is being waited on. There is nothing to do on that run until then: a card on the Lock Screen asks when it is time, or Inbox (In hand before 1.7) says so if the check-in only asks in the app. Answering it, pressing **Resume**, or a step's own button that moves on (**Yes, heard back**) sets the run going again. A Shortcuts automation that runs **Next Step** on a run that is Waiting does the same.
 
 - **Someone else, now** keeps the routine and starts a run for the next person. One routine, a separate run for each.
 - **Keep as a routine** keeps it without starting another.

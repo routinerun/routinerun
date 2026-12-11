@@ -14,7 +14,7 @@ Whatever a run collects of its own, such as a note, a value or a renamed step, g
 
 ![Review run changes: each step changed for this run, with the two choices under it.](run-review)
 
-Finished runs can be answered too. **Inbox** lists every finished run that still holds something, until it is answered; on Routines, tick **Ended** under **Show** in the **⋯** menu to see the rest.
+Finished runs can be answered too. **Inbox** (In hand before 1.7) lists every finished run that still holds something, until it is answered; on Routines, tick **Ended** under **Show** in the **⋯** menu to see the rest.
 
 !video[A step that took longer, kept for next time.](keep-only)
 
