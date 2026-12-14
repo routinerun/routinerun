@@ -12,6 +12,7 @@ they describe; a page that is wrong is a bug, and an issue is the way to say so.
 | [Routines, runs and steps](routines-runs-and-steps.md) | What is the difference between a routine and a run? |
 | [See the timer from across the room](the-big-timer.md) | How do I make the step's clock fill the screen? |
 | [Save to routine or This run only](keep-or-only-here.md) | What do I do with what a run changed? |
+| [The words it uses](words.md) | What do the words in Routine Run mean? |
 
 ## Setting a routine up
 
