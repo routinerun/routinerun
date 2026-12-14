@@ -65,7 +65,9 @@ In Claude Code, both the server and the skill come with one plugin:
 ```
 
 Both servers are in the [official MCP registry](https://registry.modelcontextprotocol.io) as
-`com.routinerun/routine-run` and `com.routinerun/routine-writer`.
+`com.routinerun/routine-run` and `com.routinerun/routine-writer`, and on Glama as
+[Routine Run](https://glama.ai/mcp/connectors/com.routinerun/routine-run) and
+[Routine Run writer](https://glama.ai/mcp/connectors/com.routinerun/routine-writer).
 
 This repository is where the parts other people build on are kept in the open. The app's
 own code is not here, and that is deliberate.
