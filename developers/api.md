@@ -166,6 +166,8 @@ Reads are answered by the phone, so they need it reachable; a phone that does no
 
 The routine sent to `routine_link` is turned into a link and not kept. 60 calls a minute from one address. Its one prompt, `write_a_routine`, is the signed-in server's, ending with `routine_link` rather than a suggestion on the phone.
 
+Both servers are in the [official MCP registry](https://registry.modelcontextprotocol.io) as `com.routinerun/routine-run` and `com.routinerun/routine-writer`, and on Glama as [Routine Run](https://glama.ai/mcp/connectors/com.routinerun/routine-run) and [Routine Run writer](https://glama.ai/mcp/connectors/com.routinerun/routine-writer).
+
 ## PagerDuty
 
 In PagerDuty, add a Generic Webhook (V3) subscription to the service, with the address followed by `/pagerduty` and a custom header `Authorization` set to `Bearer` and the secret. An incident's title becomes the event's title and its id the event's id, so a page that is sent twice starts one run.
