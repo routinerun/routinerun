@@ -558,6 +558,18 @@ export default {
           "type" : "object"
         },
         {
+          "description" : "shows only routines and runs tagged with this word until this run stops, finishes or is paused, so everything else is out of sight while it goes",
+          "properties" : {
+            "focus" : {
+              "type" : "string"
+            }
+          },
+          "required" : [
+            "focus"
+          ],
+          "type" : "object"
+        },
+        {
           "description" : "sends a request to a server; method is GET, POST, PUT or DELETE, POST if left out",
           "properties" : {
             "webhook" : {
@@ -1434,6 +1446,11 @@ export default {
               },
               {
                 "required" : [
+                  "focus"
+                ]
+              },
+              {
+                "required" : [
                   "webhook"
                 ]
               },
@@ -1629,6 +1646,10 @@ export default {
             },
             "pass" : {
               "$ref" : "#/$defs/pass"
+            },
+            "returns" : {
+              "description" : "Beside \"open\" only: the name of the one value the page may hand back, with routinerun://value?key=<name>&value=<value>, within an hour of the press. It is kept on this step in this run; a name the button did not give is not taken.",
+              "type" : "string"
             },
             "step" : {
               "description" : "With {\"run\": \"step\"}: the number of the step the run goes to.",
@@ -1831,6 +1852,10 @@ export default {
             },
             "pass" : {
               "$ref" : "#/$defs/pass"
+            },
+            "returns" : {
+              "description" : "Beside \"open\" only: the name of the one value the page may hand back, with routinerun://value?key=<name>&value=<value>, within an hour of the press. It is kept on this step in this run; a name the button did not give is not taken.",
+              "type" : "string"
             }
           }
         }

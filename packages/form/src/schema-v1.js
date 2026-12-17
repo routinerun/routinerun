@@ -504,6 +504,18 @@ export default {
           "type" : "object"
         },
         {
+          "description" : "shows only routines and runs tagged with this word until this run stops, finishes or is paused, so everything else is out of sight while it goes",
+          "properties" : {
+            "focus" : {
+              "type" : "string"
+            }
+          },
+          "required" : [
+            "focus"
+          ],
+          "type" : "object"
+        },
+        {
           "description" : "sends a request to a server; method is GET, POST, PUT or DELETE, POST if left out",
           "properties" : {
             "webhook" : {
@@ -1376,6 +1388,11 @@ export default {
               {
                 "required" : [
                   "addLine"
+                ]
+              },
+              {
+                "required" : [
+                  "focus"
                 ]
               },
               {

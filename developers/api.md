@@ -166,6 +166,41 @@ Reads are answered by the phone, so they need it reachable; a phone that does no
 
 The routine sent to `routine_link` is turned into a link and not kept. 60 calls a minute from one address. Its one prompt, `write_a_routine`, is the signed-in server's, ending with `routine_link` rather than a suggestion on the phone.
 
+### A button on your own site
+
+A site that teaches, checks or schedules something can offer its routine to anybody who has the app, with a plain link and nothing else: no script, no key, no request from the reader's browser to us.
+
+1. Write the routine in the written form, with buttons that `open` your own pages, and send it to `routine_link` once, when the site is built.
+2. Put the link it returns on the page:
+
+```html
+<a href="https://routinerun.com/w?d=…">Do this on a schedule in Routine Run</a>
+```
+
+On an iPhone with Routine Run the link opens the app on its review screen, where the person adds the routine, adds and starts it, or starts it once without keeping it. Anywhere else, `routinerun.com/w` draws the routine and says where to get the app. Nothing about the reader is sent anywhere, and the routine travels inside the link.
+
+The routine adds to the site, never stands in front of it: every page a step opens is one anybody can open in a browser. Leave `inApp` off where the site keeps progress or a sign-in in the browser, because a page opened over a step keeps its storage apart from Safari's.
+
+A page can also hand one value back to the run that opened it, such as the score of a check. The button names the value, and a step can wait for it before Next:
+
+```json
+{"title": "Take the check",
+ "buttons": [{"open": "https://example.com/#check", "returns": "score"}],
+ "readiness": {"value": "score"}}
+```
+
+When the check is done, the page links to `routinerun://value?key=score&value=72`. The app keeps 72 on that step, in the run whose button opened the page, and opens the run there. It takes the value only under the name the button gave, and only within an hour of the press. A value that reads as a number is kept as a number. Without the app, or after the hour, the link does nothing. So show the score on the page as well. Builds before 1.7 open the page and take nothing back.
+
+To offer one run of a routine the reader already has, with its values said, link to `https://routinerun.com/s#d=` followed by base64url of:
+
+```json
+{"routineRun": 2, "run": {"of": {"name": "Pattern check", "code": "ab23cd45"}, "values": {"pattern": "hash"}}}
+```
+
+The app finds the routine by its name and asks whether to start one run of it with those values. Nothing starts without Start, and a run already going is not ended. With `code`, a phone that does not have the routine opens the code to add it first. The values stay after the `#`, so they never reach a server. Builds before 1.7 do not read it.
+
+For a poster or a printed page, publish the routine and print its code's QR instead: `routinerun.com/c/<code>` is walked by the App Clip with nothing installed. A code carries the steps and their buttons, and leaves out the routine's times, tags and values.
+
 Both servers are in the [official MCP registry](https://registry.modelcontextprotocol.io) as `com.routinerun/routine-run` and `com.routinerun/routine-writer`, and on Glama as [Routine Run](https://glama.ai/mcp/connectors/com.routinerun/routine-run) and [Routine Run writer](https://glama.ai/mcp/connectors/com.routinerun/routine-writer).
 
 ## PagerDuty
