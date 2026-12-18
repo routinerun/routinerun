@@ -51,4 +51,4 @@ The schema says what a writer should write. The app reads a little more, because
 | An organisation's file | `<path>.json` beside the page, the JSON itself. |
 | `routine_link`, `/w` | The JSON, as the assistant wrote it, deflated onto `https://routinerun.com/w?d=…`. |
 
-A link and a code carry no identity: no `from`, no step `was`. They always arrive as a routine of their own. `from` and `was` are for an assistant changing a routine that is already on the phone.
+A link and a code carry no phone's identity: no `from`, no step `was`; those are for an assistant changing a routine that is already on the phone. A routine handed out by a link or a file can carry an `id` of its author's, the same in every copy, such as `"learn.routinerun.com/algorithms"`: a newer copy under the same `id` is then offered as an update of the one already added rather than added beside it, and its steps keep their places by position, so steps are added at the end. Without an `id`, every link arrives as a routine of its own. Read from the build after 1.7 (468).

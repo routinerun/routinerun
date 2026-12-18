@@ -170,14 +170,19 @@ The routine sent to `routine_link` is turned into a link and not kept. 60 calls 
 
 A site that teaches, checks or schedules something can offer its routine to anybody who has the app, with a plain link and nothing else: no script, no key, no request from the reader's browser to us.
 
-1. Write the routine in the written form, with buttons that `open` your own pages, and send it to `routine_link` once, when the site is built.
-2. Put the link it returns on the page:
+1. Write the routine in the written form, with buttons that `open` your own pages, and give it an `id` of its own, such as `"id": "example.com/practice"`.
+2. Make the link once, when the site is built: the JSON, raw DEFLATE, base64url, after `https://routinerun.com/r?w=1&d=`. `routine_link` checks the routine and tells you what is wrong with it; the `/w` link it returns is the way back to an assistant, and opens the app on the page where an assistant's answer is looked over, so do not put that one on a site.
+3. Put the link on the page:
 
 ```html
-<a href="https://routinerun.com/w?d=…">Do this on a schedule in Routine Run</a>
+<a href="https://routinerun.com/r?w=1&d=…">Do this on a schedule in Routine Run</a>
 ```
 
-On an iPhone with Routine Run the link opens the app on its review screen, where the person adds the routine, adds and starts it, or starts it once without keeping it. Anywhere else, `routinerun.com/w` draws the routine and says where to get the app. Nothing about the reader is sent anywhere, and the routine travels inside the link.
+On an iPhone with Routine Run the link opens the routine's page in the app, where the person adds it, adds and starts it, or starts it once without keeping it. Anywhere else, `routinerun.com/r` draws the routine and says where to get the app. Nothing about the reader is sent anywhere, and the routine travels inside the link.
+
+With an `id`, a newer link of the same routine is offered as an update of the one the person already added (Update and start), not added beside it as a second copy, and runs going on it go on. Its steps keep their places by position, so add steps at the end and never move them. Change the `id` and it is a different routine. Builds up to 1.7 (468) do not read `id` and add a copy.
+
+A published code does not suit a routine like this: a code is for a sign at a counter, and it keeps only links that carry no values, without tags.
 
 The routine adds to the site, never stands in front of it: every page a step opens is one anybody can open in a browser. Leave `inApp` off where the site keeps progress or a sign-in in the browser, because a page opened over a step keeps its storage apart from Safari's.
 
@@ -194,10 +199,10 @@ When the check is done, the page links to `routinerun://value?key=score&value=72
 To offer one run of a routine the reader already has, with its values said, link to `https://routinerun.com/s#d=` followed by base64url of:
 
 ```json
-{"routineRun": 2, "run": {"of": {"name": "Pattern check", "code": "ab23cd45"}, "values": {"pattern": "hash"}}}
+{"routineRun": 2, "run": {"of": {"name": "Pattern check"}, "values": {"pattern": "hash"}}}
 ```
 
-The app finds the routine by its name and asks whether to start one run of it with those values. Nothing starts without Start, and a run already going is not ended. With `code`, a phone that does not have the routine opens the code to add it first. The values stay after the `#`, so they never reach a server. Builds before 1.7 do not read it.
+The app finds the routine by its name and asks whether to start one run of it with those values. Nothing starts without Start, and a run already going is not ended. A phone that does not have the routine says so, so put the link that adds it beside this one. `of` can also say `code`, a published code that adds the routine first. The values stay after the `#`, so they never reach a server. Builds before 1.7 do not read it.
 
 For a poster or a printed page, publish the routine and print its code's QR instead: `routinerun.com/c/<code>` is walked by the App Clip with nothing installed. A code carries the steps and their buttons, and leaves out the routine's times, tags and values.
 

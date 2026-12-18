@@ -2956,6 +2956,11 @@ export default {
       "description" : "Which routine this is, where it already exists on the phone: eight characters of its identifier. Left exactly as it was handed out, and never invented.",
       "type" : "string"
     },
+    "id" : {
+      "description" : "A name of its own that the author gives the routine and keeps the same in every copy handed out, such as \"learn.routinerun.com/algorithms\". A newer copy under the same id is offered as an update of the one already added, rather than added beside it, and keeps its steps' places: add steps at the end, never move them. Only for routines handed out by a link or a file.",
+      "pattern" : "\\S",
+      "type" : "string"
+    },
     "name" : {
       "description" : "What the routine is called.",
       "pattern" : "\\S",
