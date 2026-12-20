@@ -1,6 +1,6 @@
 # What stays free, forever
 
-Everything the app does is in Free. What Free limits is how many routines you keep: 3. Past that is Pro.
+Everything the app does is in Free, except sharing a routine with people. What Free limits is how many routines you keep: 3. Past that is Pro.
 
 ## What Free holds
 

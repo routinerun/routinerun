@@ -1,6 +1,6 @@
 # What Pro adds
 
-More routines. Pro holds as many as you like, and every feature is the same in both. From version 1.5 there is one more thing: sharing a routine with the people who run it with you, which takes Pro on your side only. They join, run it and comment for free.
+More routines, and sharing. Pro holds as many routines as you like and lets you share one with the people who run it with you. Every other feature is the same in both. Sharing takes Pro on your side only: they join, run it and comment for free.
 
 ## The price
 
