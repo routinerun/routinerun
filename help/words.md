@@ -30,7 +30,7 @@ A **routine** is the list you keep in Routine Run, a **run** is one time through
 | **Save to routine** | Moves something a run collected, such as a note, a value or a renamed step, onto the routine, so every run after this one starts with it. [Save to routine or This run only](keep-or-only-here.md) |
 | **This run only** | Says that something belonged to this run. Nothing moves, and the orange band stops counting it. |
 | **The orange band** | The number at the top of a run: what this run holds of its own that nobody has answered with Save to routine or This run only yet. [What the band counts](what-the-band-counts.md) |
-| **Inbox** (In hand before 1.7) | The app's mark in the middle of the bar at the foot. It lists everything waiting on you, such as a check-in that is due, a run coming back or a finished run still holding something, with a count on it while anything does. |
+| **Inbox** | The app's mark in the middle of the bar at the foot. It lists everything waiting on you, such as a check-in that is due, a run coming back or a finished run still holding something, with a count on it while anything does. |
 | **Archive** | Puts a routine out of the way without deleting it. **Delete** works only on something archived, and keeps it in Recently Deleted for 30 days. [Recently Deleted](recently-deleted.md) |
 
 ## What starts it and what asks
