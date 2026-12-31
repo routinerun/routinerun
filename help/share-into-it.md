@@ -24,6 +24,19 @@ A button shared into a run belongs to that run, like any other change. It shows 
 
 Choose **A value of the run**, **of the step** or **of the routine**. A date or a number on its own is kept as a date or a number. You can change what the value is called under **Called**. A step's name, a link or a message that says `{param:` and the name `}` reads it. [Values in a step's name](values-in-a-step.md) explains how.
 
+## What the page says
+
+**Soon in 1.8.**
+
+In Safari, select **Share**, then **Routine Run**, and the sheet offers two things to take: **Link**, or **Page text**. The text is the page as it stood in front of you, signed in and all, so an order, a booking or an article behind a subscription comes across whole. Menus, buttons and what is typed into fields are left out.
+
+- **Only a part of it?** Select it on the page first, then share. The choice says **Selected text**, and that is what is taken.
+- **Look before you add it.** The first lines and the number of words are on the sheet, and a tap shows all of it. **Claude will see this** means that an assistant you let read notes and values can read it once it is on the run. A value kept on a routine or its step can be read by any assistant that reads the routine.
+- **Where it goes.** As a note it has the page's name and address over it. As a value it goes under the name the step is waiting for. When a step's button sent you to the page and the step waits for a value, the sheet opens on that run with **Page text** chosen, and **Add** is all there is to press.
+- **A very long page** is cut at about 5,000 words, and the sheet says so.
+
+It works in Safari. Other browsers and PDFs give the link. No setting to turn on, and Routine Run reads a page only when you pick it in **Share** there.
+
 ## A new step
 
 When you add a link as a step, the step opens it, as it always has. Under **Pressing it** you can choose the search instead, or **Nothing to press**.

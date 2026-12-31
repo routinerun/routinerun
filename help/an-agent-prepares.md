@@ -55,7 +55,7 @@ A Claude Code routine with an API trigger is an agent that runs in Anthropic's c
 
 3. In Routine Run, on the review step or the agent's own step, add a button that calls a webhook: **Call a webhook**, then **Send to a service…** and **Claude Code**. Turn on **Next presses it too**, and press **Add the secret…** for each of the two keys.
 
-From then on every answer on the review, and every arrival at the agent's step, starts the routine once, with the run's id, the step, your answer and your note. The wake goes from your phone to Anthropic, not through Routine Run's server, and the token can start that one routine and read nothing. The agent then reads and moves the run through the Routine Run connector you added, as any connected assistant does. The trigger is a research preview of Anthropic's.
+From then on every answer on the review, and every arrival at the agent's step, starts the routine once, with the run's id, the step, your answer and your note. On the agent's step nobody presses anything: your phone sends it as the run reaches the step. If an assistant wrote the button for you, it is sent only once you have allowed it, and until then it waits on the step for your **Allow** and your press. The wake goes from your phone to Anthropic, not through Routine Run's server, and the token can start that one routine and read nothing. The agent then reads and moves the run through the Routine Run connector you added, as any connected assistant does. The trigger is a research preview of Anthropic's.
 
 
 ## Starting a workflow on GitHub
@@ -91,7 +91,7 @@ jobs:
 
 Then:
 
-1. Give the workflow a key for this routine's runs alone: in Routine Run, **More › Events from elsewhere › Connections › Add a connection… › An agent for one routine**, and pick the routine. Put the second address on its page, the one for a script, and its secret in the repository's secrets as `RR_ADDRESS` and `RR_TOKEN`. The key can read this routine's runs, their notes and values included, write notes and values on them and move them on, and nothing else: no Start, no other routine. It does not expire. Every workflow in the repository can use it, and so can anyone who can push to it, so use a repository only you write to. If it ever leaks, remove the connection and it stops working at once.
+1. Give the workflow a key for this routine's runs alone: in Routine Run, **More › Connections › Add a connection… › An agent for one routine** (before 1.8: More › Events from elsewhere › Connections), and pick the routine. Put the second address on its page, the one for a script, and its secret in the repository's secrets as `RR_ADDRESS` and `RR_TOKEN`. The key can read this routine's runs, their notes and values included, write notes and values on them and move them on, and nothing else: no Start, no other routine. It does not expire. Every workflow in the repository can use it, and so can anyone who can push to it, so use a repository only you write to. If it ever leaks, remove the connection and it stops working at once.
 2. Make a fine-grained token on GitHub for this repository only, with **Actions: Read and write** and nothing else. It can start, cancel and read the repository's workflow runs, and cannot change its code.
 3. On the step, add a button that calls a webhook: **Call a webhook**, **Send to a service…**, **GitHub Actions**. Turn on **Next presses it too**, and add the two keys: the repository as owner/name, and the token.
 

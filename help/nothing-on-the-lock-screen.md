@@ -14,7 +14,7 @@ A going run should put a card on the Lock Screen and in the Dynamic Island. If i
 - **You swiped the card away.** That is taken as your answer. Pin the run to put it back.
 - **The run is paused.** Pausing a run does not bring a card back. A card already up stays, with **Resume** on it.
 - **The run is planned for later.** The card comes when the run begins.
-- **The run has no steps yet,** or it has finished. A finished run leaves its card for a few minutes, with **Again** on it.
+- **The run has no steps yet,** or it has finished. A finished run leaves its card for a couple of minutes, with **Again** on it.
 
 ## iOS would not put another card up
 

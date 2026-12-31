@@ -21,7 +21,7 @@ Tap anywhere else and the app opens on that run. Press and hold the Dynamic Isla
 | Again | Where the step is done more than once: a count, or something it does each time it is reached. On a timed step, when you turn on **Again on this timer** |
 | Decide later | While the run is going |
 | Resume | On a paused run, in place of Next, with Again and Decide later gone |
-| Again, as a new run | On the card a finished run leaves for a few minutes |
+| Again, as a new run | On the card a finished run leaves for a couple of minutes |
 
 **Decide later** leaves the step where it is, moves the run on past it, and puts a question about it in Inbox: **Now** or **Skip**. Unanswered, the run comes back for it at the end. See [Pause, Later and Last](pause-later-last.md).
 

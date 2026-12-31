@@ -2,6 +2,10 @@
 
 Publish puts one routine under a short code, for a sign, a sticker or a QR at a door. Anyone with the code opens the steps on an iPhone: in the App Clip, with nothing to install, or in Routine Run if they have it.
 
+## Try one first
+
+Open one of ours on an iPhone, and you see what a visitor gets: [Tonight, for the sitter](https://routinerun.com/c/babysat2), what a family would leave on the fridge, or [Routine Run in two minutes](https://routinerun.com/c/trynext2), which shows the Lock Screen, the buttons and Later. On a computer, the same links walk them in the browser.
+
 ## Where to find it
 
 A routine's page, the ellipsis, **Publish for a code**. Nothing is published until you press **Publish**.

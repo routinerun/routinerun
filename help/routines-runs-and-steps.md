@@ -14,6 +14,8 @@ The same marks appear everywhere, from lists to the Lock Screen and the watch.
 
 !video[A routine, a run of it, and the step in hand.](three-shapes)
 
+The picture inside is yours to choose, with its colour: tap the mark at the top of a routine's or a run's page. It can be an icon, and from version 1.8 an emoji or a Genmoji instead. The icon stays under the emoji and is what shows in one-colour places, such as a watch face or a tinted Home Screen. A Genmoji shows on your own devices; on the watch and on anybody else's phone it is the emoji, or the icon.
+
 ## Which page you are on
 
 A routine and each of its steps has a page, and so does a run and each of its steps. Every page says what it is, in bold, under its name: **Routine**, **Run** or **Step**. A step's page says whose step it is on the row directly below, with that routine's or that run's own mark. Tap the name to see what the marks beside it mean.

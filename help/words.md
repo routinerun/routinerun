@@ -39,5 +39,5 @@ A **routine** is the list you keep in Routine Run, a **run** is one time through
 |---|---|
 | **Trigger** | What starts or moves a routine without you pressing anything: a time of day, every so often, arriving somewhere, or a message from another system. Triggers are listed under **More**. |
 | **Check-in** | A question the app keeps asking until you answer it, such as "Ready for “Pack the car”?" every thirty minutes. Its answers are buttons, and pressing one ends it. [Check-ins](check-ins.md) |
-| **Connection** | An address another system, such as a pager or a script of your own, can send to so it starts or moves a routine on your phone. Nothing goes through our relay until you make one. [Connections](connections.md) |
+| **Connection** | An address another system, such as a pager or a script of your own, can send to so it starts or moves a routine on your phone or, if you let it, runs one of your shortcuts. Nothing goes through our relay until you make one. [Connections](connections.md) |
 | **Code** | A short address for one published routine, for a sign, a sticker or a QR code. Anyone with it opens the steps on an iPhone, in the App Clip or in the app. [Publish for a code](publish.md) |

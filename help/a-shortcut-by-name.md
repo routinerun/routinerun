@@ -32,6 +32,12 @@ Make it in Shortcuts as usual. What matters is the name: the step and Shortcuts 
 
 To put one on a step: on the step's page press the plus, choose **Button**, then **Run a shortcut**, and pick it or type its name.
 
+**Soon in 1.8.**
+
+**Hands over** says what the shortcut gets as its input. A new button hands over nothing. Choose **The run**, **Text** or **Values** when the shortcut reads something.
+
+To do more in the same press, tap **Add another action…** under it. The actions are done from the top down. Tap one to set it up right there, and tap it again to fold it. To change the order, tap **Arrange actions…** and drag them by the handles. A button with no name and mark of its own takes them from whichever action is first.
+
 ## When you press it
 
 Shortcuts opens for a moment, runs it, and Routine Run comes back. With [the bridge](in-the-background.md) on iOS 27, a step can run it without Shortcuts coming forward.

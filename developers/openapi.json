@@ -501,6 +501,360 @@
         }
       }
     },
+    "/runs/{run}/steps": {
+      "post": {
+        "summary": "Add a step to a run that is going",
+        "operationId": "addStepToRun",
+        "parameters": [
+          {
+            "name": "run",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "description": "The run's id."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "description": "The step's name. Needed unless `step` is given."
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "step": {
+                    "type": "object",
+                    "description": "The whole step in the written form, in place of `title` and `description`."
+                  },
+                  "at": {
+                    "type": "string",
+                    "enum": [
+                      "last",
+                      "next"
+                    ],
+                    "description": "At the end, which is the usual, or right after the step in hand."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Handed to Apple for the phone. Not yet done.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Accepted"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "410": {
+            "$ref": "#/components/responses/Error"
+          },
+          "413": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/runs/{run}/steps/{step}": {
+      "patch": {
+        "summary": "Change a step of a run that is going",
+        "operationId": "changeStepOfRun",
+        "description": "Only what is different, in the words of the written form. For this run alone. From 1.8.",
+        "parameters": [
+          {
+            "name": "run",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "description": "The run's id."
+          },
+          {
+            "name": "step",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "The step's id, its number in the run, or its title."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "minProperties": 1,
+                "additionalProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  "minutes": {
+                    "type": "number",
+                    "nullable": true
+                  },
+                  "symbol": {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  "repeats": {
+                    "type": "integer",
+                    "nullable": true
+                  },
+                  "values": {
+                    "type": "object",
+                    "nullable": true,
+                    "description": "Merged key by key; null takes one away."
+                  },
+                  "does": {
+                    "type": "array",
+                    "items": {},
+                    "nullable": true
+                  },
+                  "buttons": {
+                    "type": "array",
+                    "items": {},
+                    "nullable": true
+                  },
+                  "showsDescriptionInFull": {
+                    "type": "boolean"
+                  },
+                  "controls": {
+                    "description": "As the written form says it."
+                  },
+                  "counting": {
+                    "type": "string",
+                    "enum": [
+                      "eachVisit",
+                      "wholeRun"
+                    ]
+                  },
+                  "occasion": {
+                    "description": "As the written form says it."
+                  },
+                  "readiness": {
+                    "description": "As the written form says it."
+                  },
+                  "keepsScreenAwake": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Handed to Apple for the phone. Not yet done.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Accepted"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "410": {
+            "$ref": "#/components/responses/Error"
+          },
+          "413": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Take a step out of a run that is going",
+        "operationId": "removeStepFromRun",
+        "description": "The routine keeps it. From 1.8.",
+        "parameters": [
+          {
+            "name": "run",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "description": "The run's id."
+          },
+          {
+            "name": "step",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "The step's id, its number in the run, or its title."
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Handed to Apple for the phone. Not yet done.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Accepted"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "410": {
+            "$ref": "#/components/responses/Error"
+          },
+          "413": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/runs/{run}/save": {
+      "post": {
+        "summary": "Save from a run into its routine",
+        "operationId": "saveFromRun",
+        "description": "Waits for the person's Save in Inbox, unless they turned on Save without asking and Read notes and values and share the routine with nobody. From 1.8.",
+        "parameters": [
+          {
+            "name": "run",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "description": "The run's id."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "save": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Ids from the run's `waiting`, to save."
+                  },
+                  "everything": {
+                    "type": "boolean",
+                    "description": "Save everything that is waiting."
+                  },
+                  "thisRunOnly": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Ids from `waiting` that belong to this run alone."
+                  },
+                  "name": {
+                    "type": "string",
+                    "maxLength": 80,
+                    "description": "What the new routine is called, for a run that has none."
+                  },
+                  "without": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Steps the routine goes on without: from `takenOut` for a routine there is already, any step for a new one."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Handed to Apple for the phone. Not yet done.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Accepted"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "410": {
+            "$ref": "#/components/responses/Error"
+          },
+          "413": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
     "/routines/{routine}/steps": {
       "post": {
         "summary": "Add a step to a list that stays open",
@@ -566,6 +920,189 @@
           },
           "429": {
             "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/shortcuts/run": {
+      "post": {
+        "summary": "Ask to run one of the person's shortcuts",
+        "operationId": "runShortcut",
+        "description": "The phone shows the person the shortcut and its input, and runs it only when they allow it, or at once for one they always allow this address. What came of it is at /commands/{command}. The person turns this on for the address first.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "maxLength": 200,
+                    "description": "The shortcut's name, as GET /shortcuts gives it or the person spells it."
+                  },
+                  "input": {
+                    "description": "Text to hand the shortcut, up to 4,000 characters. Anything that is not text is handed over as its JSON."
+                  },
+                  "then": {
+                    "type": "object",
+                    "required": [
+                      "app",
+                      "from"
+                    ],
+                    "description": "An answer to wait for once the shortcut has run: the first notification from that app with that name at its head.",
+                    "properties": {
+                      "app": {
+                        "type": "string",
+                        "description": "The app, as the iPhone calls it.",
+                        "maxLength": 60
+                      },
+                      "from": {
+                        "type": "string",
+                        "description": "The name at the head of its notification.",
+                        "maxLength": 80
+                      },
+                      "minutes": {
+                        "type": "number",
+                        "minimum": 1,
+                        "maximum": 1440,
+                        "default": 60
+                      }
+                    }
+                  },
+                  "back": {
+                    "type": "object",
+                    "description": "How the person finds their way back when it is over; shown in Inbox with what came.",
+                    "properties": {
+                      "title": {
+                        "type": "string",
+                        "description": "What asked, in a few words.",
+                        "maxLength": 80
+                      },
+                      "link": {
+                        "type": "string",
+                        "description": "An https address to open.",
+                        "format": "uri",
+                        "maxLength": 500
+                      },
+                      "about": {
+                        "type": "string",
+                        "description": "What was waited for and what to do with it.",
+                        "maxLength": 400
+                      },
+                      "signal": {
+                        "type": "string",
+                        "description": "A name you make up. A line is left at /v1/signals/<name> when the request ends.",
+                        "pattern": "^[A-Za-z0-9_-]{32,64}$"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Handed to Apple for the phone. Not yet done.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Accepted"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "410": {
+            "$ref": "#/components/responses/Error"
+          },
+          "413": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/shortcuts": {
+      "get": {
+        "summary": "List the person's shortcuts by name",
+        "operationId": "listShortcuts",
+        "parameters": [
+          {
+            "name": "match",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Part of a name"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The phone's answer",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "shortcuts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "readAt": {
+                      "type": "string",
+                      "format": "date-time",
+                      "description": "When the phone last read the list. Left out where it never has."
+                    },
+                    "runs": {
+                      "type": "string",
+                      "enum": [
+                        "inBackground",
+                        "inShortcuts"
+                      ],
+                      "description": "Where an allowed one runs. inShortcuts: the person's yes opens Shortcuts, and a name that is not in the list can be asked for."
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "504": {
+            "description": "The phone did not answer in time"
           }
         }
       }
@@ -984,6 +1521,33 @@
                 "schema": {
                   "type": "object",
                   "properties": {
+                    "answer": {
+                      "type": "object",
+                      "description": "The answer a shortcut's request waits for. title and text only where the person lets this address read them.",
+                      "properties": {
+                        "app": {
+                          "type": "string"
+                        },
+                        "from": {
+                          "type": "string"
+                        },
+                        "until": {
+                          "type": "string"
+                        },
+                        "at": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "text": {
+                          "type": "string"
+                        },
+                        "withheld": {
+                          "type": "boolean"
+                        }
+                      }
+                    },
                     "command": {
                       "type": "string"
                     },
@@ -996,8 +1560,64 @@
                         "tooOld",
                         "runHadMoved",
                         "alreadyDone",
-                        "notFound"
+                        "notFound",
+                        "alreadyGoing",
+                        "daySet",
+                        "linked",
+                        "wrongKind",
+                        "asked",
+                        "running",
+                        "ran",
+                        "listening",
+                        "heard",
+                        "heardNothing",
+                        "failed",
+                        "unfinished",
+                        "notStarted",
+                        "switchedOff",
+                        "noBridge",
+                        "busy"
                       ]
+                    },
+                    "run": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "The run it started or found, where there is one."
+                    },
+                    "result": {
+                      "type": "object",
+                      "description": "What a shortcut that ran gave back. Missing with `ran` when the phone did not answer in time: ask again.",
+                      "properties": {
+                        "text": {
+                          "type": "string"
+                        },
+                        "cut": {
+                          "type": "boolean",
+                          "description": "There was more than 20,000 characters."
+                        },
+                        "files": {
+                          "type": "array",
+                          "description": "Pictures and other files, which stay on the phone.",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "name": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "type": "string"
+                              },
+                              "bytes": {
+                                "type": "integer"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "why": {
+                      "type": "string",
+                      "description": "With `failed`: why the shortcut failed, where the phone knows."
                     }
                   }
                 }
@@ -1005,6 +1625,21 @@
             }
           },
           "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "410": {
             "$ref": "#/components/responses/Error"
           }
         }
@@ -1440,6 +2075,10 @@
         "properties": {
           "error": {
             "type": "string"
+          },
+          "error_description": {
+            "type": "string",
+            "description": "A sentence for whoever reads the log, on some refusals."
           }
         }
       },

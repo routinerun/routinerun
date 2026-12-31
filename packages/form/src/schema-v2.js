@@ -36,7 +36,7 @@ export default {
           "type" : "object"
         },
         {
-          "description" : "opens a link",
+          "description" : "opens a link; to show where to press on a web page, end its address with #:~:text= and words exactly as they stand there, URL-encoded (#:~:text=Start%20a%20return), and Safari scrolls to them and marks them",
           "properties" : {
             "open" : {
               "pattern" : "^[A-Za-z][A-Za-z0-9+.-]*:",
@@ -2950,6 +2950,11 @@ export default {
     },
     "description" : {
       "description" : "What it is for, in Markdown.",
+      "type" : "string"
+    },
+    "emoji" : {
+      "description" : "One emoji, drawn as the mark in place of the symbol, which is still what a watch face draws.",
+      "pattern" : "\\S",
       "type" : "string"
     },
     "from" : {
